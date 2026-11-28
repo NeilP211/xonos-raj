@@ -1,29 +1,6 @@
 {
-  "updated_at": "2026-11-28T11:14:19.415Z",
+  "updated_at": "2026-11-28T19:25:37.505Z",
   "plays": [
-    {
-      "played_at": "2026-09-18T15:35:15.343Z",
-      "name": "RATHER LIE (with The Weeknd)",
-      "artists": [
-        "Playboi Carti",
-        "The Weeknd"
-      ],
-      "album": "MUSIC",
-      "image": "https://i.scdn.co/image/ab67616d0000b2736b219c8d8462bfe254a20469",
-      "uri": "spotify:track:68qeaZhtMZ6abrJCYt6nQn",
-      "duration_ms": 209680
-    },
-    {
-      "played_at": "2026-09-18T15:37:20.389Z",
-      "name": "Hardcore",
-      "artists": [
-        "Ken Carson"
-      ],
-      "album": "A Great Chaos",
-      "image": "https://i.scdn.co/image/ab67616d0000b273bc2fbaa359030887a9a60d7e",
-      "uri": "spotify:track:39xDX63yonTblgoHdTKLtI",
-      "duration_ms": 124567
-    },
     {
       "played_at": "2026-09-18T15:41:04.448Z",
       "name": "Hoe Shit",
@@ -22990,6 +22967,28 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273533fd0b248052d04e6b732c0",
       "uri": "spotify:track:51YZAJhOwIC5Gg3jMbAmhZ",
       "duration_ms": 309973
+    },
+    {
+      "played_at": "2026-11-28T06:24:23.321Z",
+      "name": "Take It",
+      "artists": [
+        "Staind"
+      ],
+      "album": "Break the Cycle",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738d148a015881b0f52cb9f99b",
+      "uri": "spotify:track:38DpmNjN5AK8sJUnB4FPLA",
+      "duration_ms": 215706
+    },
+    {
+      "played_at": "2026-11-28T18:24:02.299Z",
+      "name": "Chris",
+      "artists": [
+        "C418"
+      ],
+      "album": "Minecraft - Volume Alpha",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a6f6056c9ded5242ca245c56",
+      "uri": "spotify:track:6DWDh2228j0yXcDQBQtq2t",
+      "duration_ms": 87750
     }
   ]
 }
