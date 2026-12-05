@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:16:05.454Z",
+  "generated_at": "2026-12-05T05:35:20.122Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -133,18 +133,6 @@
         },
         {
           "rank": 11,
-          "name": "Whiplash",
-          "artists": [
-            "Hank Levy"
-          ],
-          "album": "Whiplash (Original Motion Picture Soundtrack) [Deluxe Edition]",
-          "image": "https://i.scdn.co/image/ab67616d0000b27328f451bf3da884c829bbf7c1",
-          "uri": "spotify:track:6CADo4yKQAVpBcTxRfZDjX",
-          "url": "https://open.spotify.com/track/6CADo4yKQAVpBcTxRfZDjX",
-          "duration_ms": 115295
-        },
-        {
-          "rank": 12,
           "name": "Bands (feat. OhGeesy, Fenix Flexin & Master Kato)",
           "artists": [
             "Shoreline Mafia",
@@ -160,16 +148,28 @@
           "duration_ms": 174335
         },
         {
-          "rank": 13,
-          "name": "Coffin",
+          "rank": 12,
+          "name": "repeat - Slowed",
           "artists": [
-            "Lil Yachty"
+            "DJ ZUP RAlii"
           ],
-          "album": "Lil Boat 3.5",
-          "image": "https://i.scdn.co/image/ab67616d0000b273789e7bbd2cc0ae4085b4d59f",
-          "uri": "spotify:track:5vDNippoMr52KpXBO9b9KQ",
-          "url": "https://open.spotify.com/track/5vDNippoMr52KpXBO9b9KQ",
-          "duration_ms": 89535
+          "album": "repeat",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b183657fe2c30a06dd5c92d6",
+          "uri": "spotify:track:7KJM8DID0ddM8mCmkqfdO9",
+          "url": "https://open.spotify.com/track/7KJM8DID0ddM8mCmkqfdO9",
+          "duration_ms": 91977
+        },
+        {
+          "rank": 13,
+          "name": "Whiplash",
+          "artists": [
+            "Hank Levy"
+          ],
+          "album": "Whiplash (Original Motion Picture Soundtrack) [Deluxe Edition]",
+          "image": "https://i.scdn.co/image/ab67616d0000b27328f451bf3da884c829bbf7c1",
+          "uri": "spotify:track:6CADo4yKQAVpBcTxRfZDjX",
+          "url": "https://open.spotify.com/track/6CADo4yKQAVpBcTxRfZDjX",
+          "duration_ms": 115295
         },
         {
           "rank": 14,
@@ -185,6 +185,30 @@
         },
         {
           "rank": 15,
+          "name": "Destination Unknown - From \"Top Gun\" Original Soundtrack",
+          "artists": [
+            "Marietta Waters"
+          ],
+          "album": "TOP GUN/SOUNDTRACK",
+          "image": "https://i.scdn.co/image/ab67616d0000b27354c5478cbb4de237fecf5e54",
+          "uri": "spotify:track:2joErlW4ikQCOYgG6xm8By",
+          "url": "https://open.spotify.com/track/2joErlW4ikQCOYgG6xm8By",
+          "duration_ms": 224666
+        },
+        {
+          "rank": 16,
+          "name": "Coffin",
+          "artists": [
+            "Lil Yachty"
+          ],
+          "album": "Lil Boat 3.5",
+          "image": "https://i.scdn.co/image/ab67616d0000b273789e7bbd2cc0ae4085b4d59f",
+          "uri": "spotify:track:5vDNippoMr52KpXBO9b9KQ",
+          "url": "https://open.spotify.com/track/5vDNippoMr52KpXBO9b9KQ",
+          "duration_ms": 89535
+        },
+        {
+          "rank": 17,
           "name": "Yung Nigga Shit",
           "artists": [
             "2wo2imes",
@@ -197,7 +221,7 @@
           "duration_ms": 135510
         },
         {
-          "rank": 16,
+          "rank": 18,
           "name": "Money Twërk",
           "artists": [
             "Yeat"
@@ -209,19 +233,7 @@
           "duration_ms": 139311
         },
         {
-          "rank": 17,
-          "name": "repeat - Slowed",
-          "artists": [
-            "DJ ZUP RAlii"
-          ],
-          "album": "repeat",
-          "image": "https://i.scdn.co/image/ab67616d0000b273b183657fe2c30a06dd5c92d6",
-          "uri": "spotify:track:7KJM8DID0ddM8mCmkqfdO9",
-          "url": "https://open.spotify.com/track/7KJM8DID0ddM8mCmkqfdO9",
-          "duration_ms": 91977
-        },
-        {
-          "rank": 18,
+          "rank": 19,
           "name": "Blueberry Faygo",
           "artists": [
             "Lil Mosey"
@@ -233,7 +245,7 @@
           "duration_ms": 162546
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "40 - Dj Ess Mix",
           "artists": [
             "evilgiane",
@@ -248,7 +260,7 @@
           "duration_ms": 81658
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "Armed And Dangerous",
           "artists": [
             "Juice WRLD"
@@ -260,7 +272,7 @@
           "duration_ms": 169999
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "It's Such a Good Night (From \"Breaking Bad\")",
           "artists": [
             "Heisenberg & The Albuquerque Kingpins"
@@ -270,18 +282,6 @@
           "uri": "spotify:track:7I4OmzcINbMoPBCJHBI49Q",
           "url": "https://open.spotify.com/track/7I4OmzcINbMoPBCJHBI49Q",
           "duration_ms": 157888
-        },
-        {
-          "rank": 22,
-          "name": "Good Looking",
-          "artists": [
-            "Suki Waterhouse"
-          ],
-          "album": "Good Looking",
-          "image": "https://i.scdn.co/image/ab67616d0000b27310542e1524cbfe41bdb82ad3",
-          "uri": "spotify:track:026wpXkLAjImiWOzzcJBHj",
-          "url": "https://open.spotify.com/track/026wpXkLAjImiWOzzcJBHj",
-          "duration_ms": 214800
         },
         {
           "rank": 23,
@@ -297,6 +297,18 @@
         },
         {
           "rank": 24,
+          "name": "Good Looking",
+          "artists": [
+            "Suki Waterhouse"
+          ],
+          "album": "Good Looking",
+          "image": "https://i.scdn.co/image/ab67616d0000b27310542e1524cbfe41bdb82ad3",
+          "uri": "spotify:track:026wpXkLAjImiWOzzcJBHj",
+          "url": "https://open.spotify.com/track/026wpXkLAjImiWOzzcJBHj",
+          "duration_ms": 214800
+        },
+        {
+          "rank": 25,
           "name": "Working for the Weekend",
           "artists": [
             "Loverboy"
@@ -308,7 +320,7 @@
           "duration_ms": 221000
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "Kung Fu Panda",
           "artists": [
             "Young Yayo",
@@ -321,7 +333,7 @@
           "duration_ms": 111699
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "Hang on Little Tomato",
           "artists": [
             "Pink Martini"
@@ -333,7 +345,7 @@
           "duration_ms": 196893
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "Dark Knight Dummo (feat. Travis Scott)",
           "artists": [
             "Trippie Redd",
@@ -344,18 +356,6 @@
           "uri": "spotify:track:1pfwOQKJsRRBf6NdYO4Qog",
           "url": "https://open.spotify.com/track/1pfwOQKJsRRBf6NdYO4Qog",
           "duration_ms": 256161
-        },
-        {
-          "rank": 28,
-          "name": "Destination Unknown - From \"Top Gun\" Original Soundtrack",
-          "artists": [
-            "Marietta Waters"
-          ],
-          "album": "TOP GUN/SOUNDTRACK",
-          "image": "https://i.scdn.co/image/ab67616d0000b27354c5478cbb4de237fecf5e54",
-          "uri": "spotify:track:2joErlW4ikQCOYgG6xm8By",
-          "url": "https://open.spotify.com/track/2joErlW4ikQCOYgG6xm8By",
-          "duration_ms": 224666
         },
         {
           "rank": 29,
@@ -383,6 +383,18 @@
         },
         {
           "rank": 31,
+          "name": "KITTY RALLY TWO - SLOW",
+          "artists": [
+            "drexxst"
+          ],
+          "album": "KITTY RALLY TWO",
+          "image": "https://i.scdn.co/image/ab67616d0000b273be10d6f6f42c79183cb3563d",
+          "uri": "spotify:track:7d7ZEFb2vbrsjaS1Nab396",
+          "url": "https://open.spotify.com/track/7d7ZEFb2vbrsjaS1Nab396",
+          "duration_ms": 182243
+        },
+        {
+          "rank": 32,
           "name": "Flight's Booked",
           "artists": [
             "Drake"
@@ -394,7 +406,7 @@
           "duration_ms": 254407
         },
         {
-          "rank": 32,
+          "rank": 33,
           "name": "Rosemary",
           "artists": [
             "Deftones"
@@ -406,7 +418,7 @@
           "duration_ms": 413346
         },
         {
-          "rank": 33,
+          "rank": 34,
           "name": "Take It Easy - Live at The Forum, Los Angeles, CA, 10/20-22/1976",
           "artists": [
             "Eagles"
@@ -418,7 +430,7 @@
           "duration_ms": 287533
         },
         {
-          "rank": 34,
+          "rank": 35,
           "name": "Magic Johnson",
           "artists": [
             "ian"
@@ -430,7 +442,7 @@
           "duration_ms": 137158
         },
         {
-          "rank": 35,
+          "rank": 36,
           "name": "Samba Dees Days",
           "artists": [
             "Stan Getz",
@@ -443,7 +455,7 @@
           "duration_ms": 212320
         },
         {
-          "rank": 36,
+          "rank": 37,
           "name": "U could tëll",
           "artists": [
             "Yeat"
@@ -455,7 +467,7 @@
           "duration_ms": 148793
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "Rich Nigga Shit (feat. Young Thug)",
           "artists": [
             "21 Savage",
@@ -469,7 +481,7 @@
           "duration_ms": 190331
         },
         {
-          "rank": 38,
+          "rank": 39,
           "name": "Passionfruit",
           "artists": [
             "Drake"
@@ -479,18 +491,6 @@
           "uri": "spotify:track:5mCPDVBb16L4XQwDdbRUpz",
           "url": "https://open.spotify.com/track/5mCPDVBb16L4XQwDdbRUpz",
           "duration_ms": 298940
-        },
-        {
-          "rank": 39,
-          "name": "KITTY RALLY TWO - SLOW",
-          "artists": [
-            "drexxst"
-          ],
-          "album": "KITTY RALLY TWO",
-          "image": "https://i.scdn.co/image/ab67616d0000b273be10d6f6f42c79183cb3563d",
-          "uri": "spotify:track:7d7ZEFb2vbrsjaS1Nab396",
-          "url": "https://open.spotify.com/track/7d7ZEFb2vbrsjaS1Nab396",
-          "duration_ms": 182243
         },
         {
           "rank": 40,
@@ -649,19 +649,19 @@
         },
         {
           "rank": 3,
-          "name": "Shoreline Mafia",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb0e61917e00b5ca7882477c1c",
-          "genres": [],
-          "uri": "spotify:artist:4tYSBptyGeVyZsk8JC4JHZ",
-          "url": "https://open.spotify.com/artist/4tYSBptyGeVyZsk8JC4JHZ"
-        },
-        {
-          "rank": 4,
           "name": "Yeat",
           "image": "https://i.scdn.co/image/ab6761610000e5ebfc759f7938b4c65bfe41c4ff",
           "genres": [],
           "uri": "spotify:artist:3qiHUAX7zY4Qnjx8TNUzVx",
           "url": "https://open.spotify.com/artist/3qiHUAX7zY4Qnjx8TNUzVx"
+        },
+        {
+          "rank": 4,
+          "name": "Shoreline Mafia",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb0e61917e00b5ca7882477c1c",
+          "genres": [],
+          "uri": "spotify:artist:4tYSBptyGeVyZsk8JC4JHZ",
+          "url": "https://open.spotify.com/artist/4tYSBptyGeVyZsk8JC4JHZ"
         },
         {
           "rank": 5,
@@ -681,19 +681,19 @@
         },
         {
           "rank": 7,
-          "name": "Ken Carson",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb35033cc5f61a8529cb15f1de",
-          "genres": [],
-          "uri": "spotify:artist:3gBZUcNeVumkeeJ19CY2sX",
-          "url": "https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX"
-        },
-        {
-          "rank": 8,
           "name": "Alice In Chains",
           "image": "https://i.scdn.co/image/ab6761610000e5eb6114a63659d0d5c0a801f733",
           "genres": [],
           "uri": "spotify:artist:64tNsm6TnZe2zpcMVMOoHL",
           "url": "https://open.spotify.com/artist/64tNsm6TnZe2zpcMVMOoHL"
+        },
+        {
+          "rank": 8,
+          "name": "Ken Carson",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb35033cc5f61a8529cb15f1de",
+          "genres": [],
+          "uri": "spotify:artist:3gBZUcNeVumkeeJ19CY2sX",
+          "url": "https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX"
         },
         {
           "rank": 9,
@@ -705,14 +705,6 @@
         },
         {
           "rank": 10,
-          "name": "Deftones",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebe3ac5eb948e78d9285d1dbdb",
-          "genres": [],
-          "uri": "spotify:artist:6Ghvu1VvMGScGpOUJBAHNH",
-          "url": "https://open.spotify.com/artist/6Ghvu1VvMGScGpOUJBAHNH"
-        },
-        {
-          "rank": 11,
           "name": "Van Halen",
           "image": "https://i.scdn.co/image/ab6761610000e5ebd8475001d2700686e1008dfb",
           "genres": [],
@@ -720,12 +712,20 @@
           "url": "https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "name": "Stevie Ray Vaughan",
           "image": "https://i.scdn.co/image/1de60c936683320769a1bfb6fba7f75902859085",
           "genres": [],
           "uri": "spotify:artist:5fsDcuclIe8ZiBD5P787K1",
           "url": "https://open.spotify.com/artist/5fsDcuclIe8ZiBD5P787K1"
+        },
+        {
+          "rank": 12,
+          "name": "Deftones",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebe3ac5eb948e78d9285d1dbdb",
+          "genres": [],
+          "uri": "spotify:artist:6Ghvu1VvMGScGpOUJBAHNH",
+          "url": "https://open.spotify.com/artist/6Ghvu1VvMGScGpOUJBAHNH"
         },
         {
           "rank": 13,
@@ -737,6 +737,14 @@
         },
         {
           "rank": 14,
+          "name": "Bon Jovi",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb52aade0d2ea19706074da4b9",
+          "genres": [],
+          "uri": "spotify:artist:58lV9VcRSjABbAbfWS6skp",
+          "url": "https://open.spotify.com/artist/58lV9VcRSjABbAbfWS6skp"
+        },
+        {
+          "rank": 15,
           "name": "Stan Getz",
           "image": "https://i.scdn.co/image/ab6761610000e5eb45dd470659deedf47618968e",
           "genres": [],
@@ -744,20 +752,12 @@
           "url": "https://open.spotify.com/artist/0FMucZsEnCxs5pqBjHjIc8"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "AC/DC",
           "image": "https://i.scdn.co/image/ab6761610000e5ebc4c77549095c86acb4e77b37",
           "genres": [],
           "uri": "spotify:artist:711MCceyCBcFnzjGY4Q7Un",
           "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un"
-        },
-        {
-          "rank": 16,
-          "name": "Bon Jovi",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb52aade0d2ea19706074da4b9",
-          "genres": [],
-          "uri": "spotify:artist:58lV9VcRSjABbAbfWS6skp",
-          "url": "https://open.spotify.com/artist/58lV9VcRSjABbAbfWS6skp"
         },
         {
           "rank": 17,
@@ -1331,6 +1331,18 @@
         },
         {
           "rank": 36,
+          "name": "Out thë way",
+          "artists": [
+            "Yeat"
+          ],
+          "album": "Lyfë",
+          "image": "https://i.scdn.co/image/ab67616d0000b2738373f87eba4f2880e92fb962",
+          "uri": "spotify:track:6IyoLWzljeR3ldQo4KWHT6",
+          "url": "https://open.spotify.com/track/6IyoLWzljeR3ldQo4KWHT6",
+          "duration_ms": 150241
+        },
+        {
+          "rank": 37,
           "name": "CORONA CHRONICLES (feat. Seiji Oda)",
           "artists": [
             "lil ricefield",
@@ -1343,7 +1355,7 @@
           "duration_ms": 106666
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "Hoe Shit",
           "artists": [
             "Shoreline Mafia",
@@ -1356,7 +1368,7 @@
           "duration_ms": 168000
         },
         {
-          "rank": 38,
+          "rank": 39,
           "name": "Nun Major",
           "artists": [
             "Shoreline Mafia"
@@ -1368,7 +1380,7 @@
           "duration_ms": 151836
         },
         {
-          "rank": 39,
+          "rank": 40,
           "name": "Whuss the Deal",
           "artists": [
             "Shoreline Mafia"
@@ -1378,18 +1390,6 @@
           "uri": "spotify:track:64FxpKdU055iIaMDY441Qc",
           "url": "https://open.spotify.com/track/64FxpKdU055iIaMDY441Qc",
           "duration_ms": 195636
-        },
-        {
-          "rank": 40,
-          "name": "Out thë way",
-          "artists": [
-            "Yeat"
-          ],
-          "album": "Lyfë",
-          "image": "https://i.scdn.co/image/ab67616d0000b2738373f87eba4f2880e92fb962",
-          "uri": "spotify:track:6IyoLWzljeR3ldQo4KWHT6",
-          "url": "https://open.spotify.com/track/6IyoLWzljeR3ldQo4KWHT6",
-          "duration_ms": 150241
         },
         {
           "rank": 41,
@@ -1555,19 +1555,19 @@
         },
         {
           "rank": 5,
-          "name": "Yeat",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebfc759f7938b4c65bfe41c4ff",
-          "genres": [],
-          "uri": "spotify:artist:3qiHUAX7zY4Qnjx8TNUzVx",
-          "url": "https://open.spotify.com/artist/3qiHUAX7zY4Qnjx8TNUzVx"
-        },
-        {
-          "rank": 6,
           "name": "Metallica",
           "image": "https://i.scdn.co/image/ab6761610000e5eb69ca98dd3083f1082d740e44",
           "genres": [],
           "uri": "spotify:artist:2ye2Wgw4gimLv2eAKyk1NB",
           "url": "https://open.spotify.com/artist/2ye2Wgw4gimLv2eAKyk1NB"
+        },
+        {
+          "rank": 6,
+          "name": "Yeat",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebfc759f7938b4c65bfe41c4ff",
+          "genres": [],
+          "uri": "spotify:artist:3qiHUAX7zY4Qnjx8TNUzVx",
+          "url": "https://open.spotify.com/artist/3qiHUAX7zY4Qnjx8TNUzVx"
         },
         {
           "rank": 7,
@@ -1763,19 +1763,19 @@
         },
         {
           "rank": 31,
-          "name": "Lil Uzi Vert",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb0eb7019b6bb9ce078a9ac03b",
-          "genres": [],
-          "uri": "spotify:artist:4O15NlyKLIASxsJ0PrXPfz",
-          "url": "https://open.spotify.com/artist/4O15NlyKLIASxsJ0PrXPfz"
-        },
-        {
-          "rank": 32,
           "name": "Bon Jovi",
           "image": "https://i.scdn.co/image/ab6761610000e5eb52aade0d2ea19706074da4b9",
           "genres": [],
           "uri": "spotify:artist:58lV9VcRSjABbAbfWS6skp",
           "url": "https://open.spotify.com/artist/58lV9VcRSjABbAbfWS6skp"
+        },
+        {
+          "rank": 32,
+          "name": "Lil Uzi Vert",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb0eb7019b6bb9ce078a9ac03b",
+          "genres": [],
+          "uri": "spotify:artist:4O15NlyKLIASxsJ0PrXPfz",
+          "url": "https://open.spotify.com/artist/4O15NlyKLIASxsJ0PrXPfz"
         },
         {
           "rank": 33,
