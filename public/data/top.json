@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:13:40.012Z",
+  "generated_at": "2026-12-06T05:14:58.227Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -197,6 +197,18 @@
         },
         {
           "rank": 16,
+          "name": "Money Twërk",
+          "artists": [
+            "Yeat"
+          ],
+          "album": "4L",
+          "image": "https://i.scdn.co/image/ab67616d0000b273c3b6e029c7313c6d0f9ccc4b",
+          "uri": "spotify:track:5swUIbecpzLt2yR8gTsx0b",
+          "url": "https://open.spotify.com/track/5swUIbecpzLt2yR8gTsx0b",
+          "duration_ms": 139311
+        },
+        {
+          "rank": 17,
           "name": "Yung Nigga Shit",
           "artists": [
             "2wo2imes",
@@ -207,18 +219,6 @@
           "uri": "spotify:track:1UsARqNRpvwChZb4ZOrF35",
           "url": "https://open.spotify.com/track/1UsARqNRpvwChZb4ZOrF35",
           "duration_ms": 135510
-        },
-        {
-          "rank": 17,
-          "name": "Money Twërk",
-          "artists": [
-            "Yeat"
-          ],
-          "album": "4L",
-          "image": "https://i.scdn.co/image/ab67616d0000b273c3b6e029c7313c6d0f9ccc4b",
-          "uri": "spotify:track:5swUIbecpzLt2yR8gTsx0b",
-          "url": "https://open.spotify.com/track/5swUIbecpzLt2yR8gTsx0b",
-          "duration_ms": 139311
         },
         {
           "rank": 18,
@@ -249,18 +249,6 @@
         },
         {
           "rank": 20,
-          "name": "Armed And Dangerous",
-          "artists": [
-            "Juice WRLD"
-          ],
-          "album": "Goodbye & Good Riddance",
-          "image": "https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4",
-          "uri": "spotify:track:5wujBwqG7INdStqGd4tRMX",
-          "url": "https://open.spotify.com/track/5wujBwqG7INdStqGd4tRMX",
-          "duration_ms": 169999
-        },
-        {
-          "rank": 21,
           "name": "It's Such a Good Night (From \"Breaking Bad\")",
           "artists": [
             "Heisenberg & The Albuquerque Kingpins"
@@ -272,7 +260,7 @@
           "duration_ms": 157888
         },
         {
-          "rank": 22,
+          "rank": 21,
           "name": "For Whom The Bell Tolls - Remastered",
           "artists": [
             "Metallica"
@@ -284,7 +272,7 @@
           "duration_ms": 309973
         },
         {
-          "rank": 23,
+          "rank": 22,
           "name": "Good Looking",
           "artists": [
             "Suki Waterhouse"
@@ -296,7 +284,7 @@
           "duration_ms": 214800
         },
         {
-          "rank": 24,
+          "rank": 23,
           "name": "Working for the Weekend",
           "artists": [
             "Loverboy"
@@ -308,20 +296,7 @@
           "duration_ms": 221000
         },
         {
-          "rank": 25,
-          "name": "Kung Fu Panda",
-          "artists": [
-            "Young Yayo",
-            "We$"
-          ],
-          "album": "Kung Fu Panda",
-          "image": "https://i.scdn.co/image/ab67616d0000b273089b07dd773eef337cbb1c8a",
-          "uri": "spotify:track:0FSC21k8ZDEFenJb1H8tHN",
-          "url": "https://open.spotify.com/track/0FSC21k8ZDEFenJb1H8tHN",
-          "duration_ms": 111699
-        },
-        {
-          "rank": 26,
+          "rank": 24,
           "name": "Hang on Little Tomato",
           "artists": [
             "Pink Martini"
@@ -333,7 +308,19 @@
           "duration_ms": 196893
         },
         {
-          "rank": 27,
+          "rank": 25,
+          "name": "Armed And Dangerous",
+          "artists": [
+            "Juice WRLD"
+          ],
+          "album": "Goodbye & Good Riddance",
+          "image": "https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4",
+          "uri": "spotify:track:5wujBwqG7INdStqGd4tRMX",
+          "url": "https://open.spotify.com/track/5wujBwqG7INdStqGd4tRMX",
+          "duration_ms": 169999
+        },
+        {
+          "rank": 26,
           "name": "Whiplash",
           "artists": [
             "Hank Levy"
@@ -345,7 +332,7 @@
           "duration_ms": 115295
         },
         {
-          "rank": 28,
+          "rank": 27,
           "name": "Dark Knight Dummo (feat. Travis Scott)",
           "artists": [
             "Trippie Redd",
@@ -358,7 +345,7 @@
           "duration_ms": 256161
         },
         {
-          "rank": 29,
+          "rank": 28,
           "name": "Gonna Fly Now - Theme From \"Rocky\"",
           "artists": [
             "Bill Conti"
@@ -370,7 +357,7 @@
           "duration_ms": 167533
         },
         {
-          "rank": 30,
+          "rank": 29,
           "name": "Blind",
           "artists": [
             "Korn"
@@ -382,7 +369,7 @@
           "duration_ms": 258266
         },
         {
-          "rank": 31,
+          "rank": 30,
           "name": "KITTY RALLY TWO - SLOW",
           "artists": [
             "drexxst"
@@ -394,19 +381,7 @@
           "duration_ms": 182243
         },
         {
-          "rank": 32,
-          "name": "Flight's Booked",
-          "artists": [
-            "Drake"
-          ],
-          "album": "Honestly, Nevermind",
-          "image": "https://i.scdn.co/image/ab67616d0000b27322dfcfcc0742f339986d20cb",
-          "uri": "spotify:track:23Z3bbYcl1PdcPJemLa4zc",
-          "url": "https://open.spotify.com/track/23Z3bbYcl1PdcPJemLa4zc",
-          "duration_ms": 254407
-        },
-        {
-          "rank": 33,
+          "rank": 31,
           "name": "Rosemary",
           "artists": [
             "Deftones"
@@ -418,7 +393,7 @@
           "duration_ms": 413346
         },
         {
-          "rank": 34,
+          "rank": 32,
           "name": "Take It Easy - Live at The Forum, Los Angeles, CA, 10/20-22/1976",
           "artists": [
             "Eagles"
@@ -430,7 +405,7 @@
           "duration_ms": 287533
         },
         {
-          "rank": 35,
+          "rank": 33,
           "name": "Magic Johnson",
           "artists": [
             "ian"
@@ -442,7 +417,7 @@
           "duration_ms": 137158
         },
         {
-          "rank": 36,
+          "rank": 34,
           "name": "Samba Dees Days",
           "artists": [
             "Stan Getz",
@@ -455,7 +430,19 @@
           "duration_ms": 212320
         },
         {
-          "rank": 37,
+          "rank": 35,
+          "name": "Holy Wars...The Punishment Due - 2004 Remix",
+          "artists": [
+            "Megadeth"
+          ],
+          "album": "Rust In Peace (2004 Remix / Expanded Edition)",
+          "image": "https://i.scdn.co/image/ab67616d0000b273be9fa5a89479b6af481938a0",
+          "uri": "spotify:track:5LyRtsQLhcXmy50VXhQXXS",
+          "url": "https://open.spotify.com/track/5LyRtsQLhcXmy50VXhQXXS",
+          "duration_ms": 392600
+        },
+        {
+          "rank": 36,
           "name": "U could tëll",
           "artists": [
             "Yeat"
@@ -465,6 +452,19 @@
           "uri": "spotify:track:4QDkb8jDDi2M9MWyQbF6UL",
           "url": "https://open.spotify.com/track/4QDkb8jDDi2M9MWyQbF6UL",
           "duration_ms": 148793
+        },
+        {
+          "rank": 37,
+          "name": "P4RTY G1RL",
+          "artists": [
+            "Boy Fantasy",
+            "g0r3c0r3"
+          ],
+          "album": "BOY FANTASY",
+          "image": "https://i.scdn.co/image/ab67616d0000b2735154a3168e7a8d702a90a369",
+          "uri": "spotify:track:3fuOB5lP0WjTgzFC6JS8si",
+          "url": "https://open.spotify.com/track/3fuOB5lP0WjTgzFC6JS8si",
+          "duration_ms": 131552
         },
         {
           "rank": 38,
@@ -482,18 +482,6 @@
         },
         {
           "rank": 39,
-          "name": "Passionfruit",
-          "artists": [
-            "Drake"
-          ],
-          "album": "More Life",
-          "image": "https://i.scdn.co/image/ab67616d0000b2734f0fd9dad63977146e685700",
-          "uri": "spotify:track:5mCPDVBb16L4XQwDdbRUpz",
-          "url": "https://open.spotify.com/track/5mCPDVBb16L4XQwDdbRUpz",
-          "duration_ms": 298940
-        },
-        {
-          "rank": 40,
           "name": "Moves Like Jagger - Studio Recording From \"The Voice\" Performance",
           "artists": [
             "Maroon 5",
@@ -504,6 +492,19 @@
           "uri": "spotify:track:7pYfyrMNPn3wtoCyqcTVoI",
           "url": "https://open.spotify.com/track/7pYfyrMNPn3wtoCyqcTVoI",
           "duration_ms": 201493
+        },
+        {
+          "rank": 40,
+          "name": "Kung Fu Panda",
+          "artists": [
+            "Young Yayo",
+            "We$"
+          ],
+          "album": "Kung Fu Panda",
+          "image": "https://i.scdn.co/image/ab67616d0000b273089b07dd773eef337cbb1c8a",
+          "uri": "spotify:track:0FSC21k8ZDEFenJb1H8tHN",
+          "url": "https://open.spotify.com/track/0FSC21k8ZDEFenJb1H8tHN",
+          "duration_ms": 111699
         },
         {
           "rank": 41,
@@ -519,18 +520,6 @@
         },
         {
           "rank": 42,
-          "name": "Holy Wars...The Punishment Due - 2004 Remix",
-          "artists": [
-            "Megadeth"
-          ],
-          "album": "Rust In Peace (2004 Remix / Expanded Edition)",
-          "image": "https://i.scdn.co/image/ab67616d0000b273be9fa5a89479b6af481938a0",
-          "uri": "spotify:track:5LyRtsQLhcXmy50VXhQXXS",
-          "url": "https://open.spotify.com/track/5LyRtsQLhcXmy50VXhQXXS",
-          "duration_ms": 392600
-        },
-        {
-          "rank": 43,
           "name": "Harvester of Sorrow",
           "artists": [
             "Metallica"
@@ -542,7 +531,7 @@
           "duration_ms": 345283
         },
         {
-          "rank": 44,
+          "rank": 43,
           "name": "I Was Doing All Right",
           "artists": [
             "Stan Getz",
@@ -555,7 +544,7 @@
           "duration_ms": 246506
         },
         {
-          "rank": 45,
+          "rank": 44,
           "name": "Faneto",
           "artists": [
             "Chief Keef"
@@ -565,6 +554,18 @@
           "uri": "spotify:track:6fL8iaSdwmSTQiUv9K6L4h",
           "url": "https://open.spotify.com/track/6fL8iaSdwmSTQiUv9K6L4h",
           "duration_ms": 206654
+        },
+        {
+          "rank": 45,
+          "name": "Broken Wings",
+          "artists": [
+            "Mr. Mister"
+          ],
+          "album": "Welcome To The Real World",
+          "image": "https://i.scdn.co/image/ab67616d0000b273cfccabf39d00d34235d5bcd6",
+          "uri": "spotify:track:78FHUZRbFDCG6VkRAQdFLm",
+          "url": "https://open.spotify.com/track/78FHUZRbFDCG6VkRAQdFLm",
+          "duration_ms": 343933
         },
         {
           "rank": 46,
@@ -582,6 +583,18 @@
         },
         {
           "rank": 47,
+          "name": "Flight's Booked",
+          "artists": [
+            "Drake"
+          ],
+          "album": "Honestly, Nevermind",
+          "image": "https://i.scdn.co/image/ab67616d0000b27322dfcfcc0742f339986d20cb",
+          "uri": "spotify:track:23Z3bbYcl1PdcPJemLa4zc",
+          "url": "https://open.spotify.com/track/23Z3bbYcl1PdcPJemLa4zc",
+          "duration_ms": 254407
+        },
+        {
+          "rank": 48,
           "name": "ss",
           "artists": [
             "Ken Carson"
@@ -591,19 +604,6 @@
           "uri": "spotify:track:26QJuQfM8PVAWkIm1JRyqq",
           "url": "https://open.spotify.com/track/26QJuQfM8PVAWkIm1JRyqq",
           "duration_ms": 184375
-        },
-        {
-          "rank": 48,
-          "name": "Fair Trade (with Travis Scott)",
-          "artists": [
-            "Drake",
-            "Travis Scott"
-          ],
-          "album": "Certified Lover Boy",
-          "image": "https://i.scdn.co/image/ab67616d0000b273cd945b4e3de57edd28481a3f",
-          "uri": "spotify:track:40iJIUlhi6renaREYGeIDS",
-          "url": "https://open.spotify.com/track/40iJIUlhi6renaREYGeIDS",
-          "duration_ms": 291175
         },
         {
           "rank": 49,
@@ -665,19 +665,19 @@
         },
         {
           "rank": 5,
-          "name": "Drake",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
-          "genres": [],
-          "uri": "spotify:artist:3TVXtAsR1Inumwj472S9r4",
-          "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
-        },
-        {
-          "rank": 6,
           "name": "Playboi Carti",
           "image": "https://i.scdn.co/image/ab6761610000e5ebba50ca67ffc3097f6ea1710a",
           "genres": [],
           "uri": "spotify:artist:699OTQXzgjhIYAHMy9RyPD",
           "url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
+        },
+        {
+          "rank": 6,
+          "name": "Drake",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
+          "genres": [],
+          "uri": "spotify:artist:3TVXtAsR1Inumwj472S9r4",
+          "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
         },
         {
           "rank": 7,
