@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:03:20.408Z",
+  "generated_at": "2026-12-09T08:58:17.892Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -496,18 +496,6 @@
         },
         {
           "rank": 40,
-          "name": "Faneto",
-          "artists": [
-            "Chief Keef"
-          ],
-          "album": "Back from the Dead 2",
-          "image": "https://i.scdn.co/image/ab67616d0000b273589138eb4f42c9abcf848ba0",
-          "uri": "spotify:track:6fL8iaSdwmSTQiUv9K6L4h",
-          "url": "https://open.spotify.com/track/6fL8iaSdwmSTQiUv9K6L4h",
-          "duration_ms": 206654
-        },
-        {
-          "rank": 41,
           "name": "Broken Wings",
           "artists": [
             "Mr. Mister"
@@ -519,7 +507,7 @@
           "duration_ms": 343933
         },
         {
-          "rank": 42,
+          "rank": 41,
           "name": "Return to Zero Возвращайся Beztebya - Super Slowed Reverb",
           "artists": [
             "Marc Acardipane",
@@ -533,7 +521,7 @@
           "duration_ms": 163200
         },
         {
-          "rank": 43,
+          "rank": 42,
           "name": "ss",
           "artists": [
             "Ken Carson"
@@ -545,7 +533,7 @@
           "duration_ms": 184375
         },
         {
-          "rank": 44,
+          "rank": 43,
           "name": "Magic Johnson",
           "artists": [
             "ian"
@@ -557,7 +545,7 @@
           "duration_ms": 137158
         },
         {
-          "rank": 45,
+          "rank": 44,
           "name": "OLYMPIAN",
           "artists": [
             "Playboi Carti"
@@ -569,7 +557,7 @@
           "duration_ms": 174733
         },
         {
-          "rank": 46,
+          "rank": 45,
           "name": "Rotten Apple",
           "artists": [
             "Alice In Chains"
@@ -581,7 +569,7 @@
           "duration_ms": 418466
         },
         {
-          "rank": 47,
+          "rank": 46,
           "name": "Bumble Bee - Slowed + Reverb",
           "artists": [
             "Velocite"
@@ -593,7 +581,7 @@
           "duration_ms": 227831
         },
         {
-          "rank": 48,
+          "rank": 47,
           "name": "Nun Major",
           "artists": [
             "Shoreline Mafia"
@@ -603,6 +591,18 @@
           "uri": "spotify:track:18pwD0HrweX8oCgIkayRb4",
           "url": "https://open.spotify.com/track/18pwD0HrweX8oCgIkayRb4",
           "duration_ms": 151836
+        },
+        {
+          "rank": 48,
+          "name": "Take It Easy - Live at The Forum, Los Angeles, CA, 10/20-22/1976",
+          "artists": [
+            "Eagles"
+          ],
+          "album": "Hotel California (40th Anniversary Expanded Edition)",
+          "image": "https://i.scdn.co/image/ab67616d0000b273d666181ad183bf7efc7f4105",
+          "uri": "spotify:track:3vtyxtDrkeiayOBUcKqdhS",
+          "url": "https://open.spotify.com/track/3vtyxtDrkeiayOBUcKqdhS",
+          "duration_ms": 287533
         },
         {
           "rank": 49,
@@ -618,15 +618,15 @@
         },
         {
           "rank": 50,
-          "name": "Take It Easy - Live at The Forum, Los Angeles, CA, 10/20-22/1976",
+          "name": "ICEWHORE! SLOWED",
           "artists": [
-            "Eagles"
+            "Lumi Athena"
           ],
-          "album": "Hotel California (40th Anniversary Expanded Edition)",
-          "image": "https://i.scdn.co/image/ab67616d0000b273d666181ad183bf7efc7f4105",
-          "uri": "spotify:track:3vtyxtDrkeiayOBUcKqdhS",
-          "url": "https://open.spotify.com/track/3vtyxtDrkeiayOBUcKqdhS",
-          "duration_ms": 287533
+          "album": "ICEWHORE!",
+          "image": "https://i.scdn.co/image/ab67616d0000b2739339fed17d9b71ce89ee2d63",
+          "uri": "spotify:track:01A9Xt0XyeYIzC9K7MSvua",
+          "url": "https://open.spotify.com/track/01A9Xt0XyeYIzC9K7MSvua",
+          "duration_ms": 123062
         }
       ],
       "artists": [
@@ -1112,6 +1112,18 @@
         },
         {
           "rank": 19,
+          "name": "OLYMPIAN",
+          "artists": [
+            "Playboi Carti"
+          ],
+          "album": "MUSIC",
+          "image": "https://i.scdn.co/image/ab67616d0000b2736b219c8d8462bfe254a20469",
+          "uri": "spotify:track:4uoADk7q83CHvXHW3k1etM",
+          "url": "https://open.spotify.com/track/4uoADk7q83CHvXHW3k1etM",
+          "duration_ms": 174733
+        },
+        {
+          "rank": 20,
           "name": "ball hard",
           "artists": [
             "ksuuvi"
@@ -1123,7 +1135,7 @@
           "duration_ms": 160731
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "Beach leak",
           "artists": [
             "Nettspend"
@@ -1135,7 +1147,7 @@
           "duration_ms": 106169
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "ORANGE SODA",
           "artists": [
             "Baby Keem"
@@ -1145,18 +1157,6 @@
           "uri": "spotify:track:5FkoSXiJPKTNyYgALRJFhD",
           "url": "https://open.spotify.com/track/5FkoSXiJPKTNyYgALRJFhD",
           "duration_ms": 129882
-        },
-        {
-          "rank": 22,
-          "name": "OLYMPIAN",
-          "artists": [
-            "Playboi Carti"
-          ],
-          "album": "MUSIC",
-          "image": "https://i.scdn.co/image/ab67616d0000b2736b219c8d8462bfe254a20469",
-          "uri": "spotify:track:4uoADk7q83CHvXHW3k1etM",
-          "url": "https://open.spotify.com/track/4uoADk7q83CHvXHW3k1etM",
-          "duration_ms": 174733
         },
         {
           "rank": 23,
@@ -1818,6 +1818,14 @@
         },
         {
           "rank": 39,
+          "name": "Red Hot Chili Peppers",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebc33cc15260b767ddec982ce8",
+          "genres": [],
+          "uri": "spotify:artist:0L8ExT028jH3ddEcZwqJJ5",
+          "url": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5"
+        },
+        {
+          "rank": 40,
           "name": "Charles Mingus",
           "image": "https://i.scdn.co/image/ab6761610000e5ebe43b629d257d42a86c71323d",
           "genres": [],
@@ -1825,20 +1833,12 @@
           "url": "https://open.spotify.com/artist/1W8TbFzNS15VwsempfY12H"
         },
         {
-          "rank": 40,
+          "rank": 41,
           "name": "The Dave Brubeck Quartet",
           "image": "https://i.scdn.co/image/b6f7dc3c16f95e6df120af205d4007f518b01e0e",
           "genres": [],
           "uri": "spotify:artist:4iRZAbYvBqnxrbs6K25aJ7",
           "url": "https://open.spotify.com/artist/4iRZAbYvBqnxrbs6K25aJ7"
-        },
-        {
-          "rank": 41,
-          "name": "Red Hot Chili Peppers",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebc33cc15260b767ddec982ce8",
-          "genres": [],
-          "uri": "spotify:artist:0L8ExT028jH3ddEcZwqJJ5",
-          "url": "https://open.spotify.com/artist/0L8ExT028jH3ddEcZwqJJ5"
         },
         {
           "rank": 42,
@@ -2173,6 +2173,18 @@
         },
         {
           "rank": 20,
+          "name": "OLYMPIAN",
+          "artists": [
+            "Playboi Carti"
+          ],
+          "album": "MUSIC",
+          "image": "https://i.scdn.co/image/ab67616d0000b2736b219c8d8462bfe254a20469",
+          "uri": "spotify:track:4uoADk7q83CHvXHW3k1etM",
+          "url": "https://open.spotify.com/track/4uoADk7q83CHvXHW3k1etM",
+          "duration_ms": 174733
+        },
+        {
+          "rank": 21,
           "name": "Whuss the Deal",
           "artists": [
             "Shoreline Mafia"
@@ -2184,7 +2196,7 @@
           "duration_ms": 195636
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "#CERTIFIED (feat. DJ Ess) - DJ Ess Mixx",
           "artists": [
             "BabyTron",
@@ -2197,7 +2209,7 @@
           "duration_ms": 122012
         },
         {
-          "rank": 22,
+          "rank": 23,
           "name": "Tree On The Hill (Lunch Break Freestyle)",
           "artists": [
             "Lyrical Lemonade",
@@ -2210,7 +2222,7 @@
           "duration_ms": 100871
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "Everything BoZ (feat. Coi Leray)",
           "artists": [
             "Trippie Redd",
@@ -2223,7 +2235,7 @@
           "duration_ms": 205701
         },
         {
-          "rank": 24,
+          "rank": 25,
           "name": "Too Many Nights (feat. Don Toliver & with Future)",
           "artists": [
             "Metro Boomin",
@@ -2235,18 +2247,6 @@
           "uri": "spotify:track:2Hh3ETdQKrmSI3QS0hme7g",
           "url": "https://open.spotify.com/track/2Hh3ETdQKrmSI3QS0hme7g",
           "duration_ms": 199920
-        },
-        {
-          "rank": 25,
-          "name": "OLYMPIAN",
-          "artists": [
-            "Playboi Carti"
-          ],
-          "album": "MUSIC",
-          "image": "https://i.scdn.co/image/ab67616d0000b2736b219c8d8462bfe254a20469",
-          "uri": "spotify:track:4uoADk7q83CHvXHW3k1etM",
-          "url": "https://open.spotify.com/track/4uoADk7q83CHvXHW3k1etM",
-          "duration_ms": 174733
         },
         {
           "rank": 26,
@@ -2728,19 +2728,19 @@
         },
         {
           "rank": 22,
-          "name": "Engelbert Humperdinck",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb0f3aa6415854de11e7d9c532",
-          "genres": [],
-          "uri": "spotify:artist:17XXKfRBMCWvLrqGoNkJXm",
-          "url": "https://open.spotify.com/artist/17XXKfRBMCWvLrqGoNkJXm"
-        },
-        {
-          "rank": 23,
           "name": "Van Halen",
           "image": "https://i.scdn.co/image/ab6761610000e5ebd8475001d2700686e1008dfb",
           "genres": [],
           "uri": "spotify:artist:2cnMpRsOVqtPMfq7YiFE6K",
           "url": "https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K"
+        },
+        {
+          "rank": 23,
+          "name": "Engelbert Humperdinck",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb0f3aa6415854de11e7d9c532",
+          "genres": [],
+          "uri": "spotify:artist:17XXKfRBMCWvLrqGoNkJXm",
+          "url": "https://open.spotify.com/artist/17XXKfRBMCWvLrqGoNkJXm"
         },
         {
           "rank": 24,
