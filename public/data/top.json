@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T02:02:00.411Z",
+  "generated_at": "2026-12-12T17:36:52.822Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -2062,6 +2062,19 @@
         },
         {
           "rank": 12,
+          "name": "Dark Knight Dummo (feat. Travis Scott)",
+          "artists": [
+            "Trippie Redd",
+            "Travis Scott"
+          ],
+          "album": "LIFE'S A TRIP",
+          "image": "https://i.scdn.co/image/ab67616d0000b273e71ccb392305961631deb63b",
+          "uri": "spotify:track:1pfwOQKJsRRBf6NdYO4Qog",
+          "url": "https://open.spotify.com/track/1pfwOQKJsRRBf6NdYO4Qog",
+          "duration_ms": 256161
+        },
+        {
+          "rank": 13,
           "name": "Pressure (feat. OhGeesy & Fenix Flexin)",
           "artists": [
             "Shoreline Mafia",
@@ -2075,7 +2088,7 @@
           "duration_ms": 164400
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Recover Artist",
           "artists": [
             "devLfg"
@@ -2087,7 +2100,7 @@
           "duration_ms": 127477
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Touch Down",
           "artists": [
             "Shoreline Mafia",
@@ -2101,7 +2114,7 @@
           "duration_ms": 203428
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "ZEZE (feat. Travis Scott & Offset)",
           "artists": [
             "Kodak Black",
@@ -2113,19 +2126,6 @@
           "uri": "spotify:track:0FZ4Dmg8jJJAPJnvBIzD9z",
           "url": "https://open.spotify.com/track/0FZ4Dmg8jJJAPJnvBIzD9z",
           "duration_ms": 228759
-        },
-        {
-          "rank": 16,
-          "name": "Dark Knight Dummo (feat. Travis Scott)",
-          "artists": [
-            "Trippie Redd",
-            "Travis Scott"
-          ],
-          "album": "LIFE'S A TRIP",
-          "image": "https://i.scdn.co/image/ab67616d0000b273e71ccb392305961631deb63b",
-          "uri": "spotify:track:1pfwOQKJsRRBf6NdYO4Qog",
-          "url": "https://open.spotify.com/track/1pfwOQKJsRRBf6NdYO4Qog",
-          "duration_ms": 256161
         },
         {
           "rank": 17,
