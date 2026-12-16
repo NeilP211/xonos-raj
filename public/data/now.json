@@ -1,14 +1,15 @@
 {
-  "updated_at": "2026-12-16T08:17:57.133Z",
-  "is_playing": false,
+  "updated_at": "2026-12-16T19:14:08.644Z",
+  "is_playing": true,
   "track": {
-    "name": "サスケのテーマ",
+    "name": "Blessings",
     "artists": [
-      "Toshio Masuda"
+      "Calvin Harris",
+      "Clementine Douglas"
     ],
-    "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
-    "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
-    "uri": "spotify:track:3EJhFCuGZf23tMqhMQeLNL"
+    "album": "Blessings",
+    "image": "https://i.scdn.co/image/ab67616d0000b273ff86507cb1a9c7645a330314",
+    "uri": "spotify:track:78nx0HDJIFD5xDq2L5420Z"
   },
-  "played_at": "2026-12-16T03:32:09.227Z"
+  "played_at": "2026-12-16T19:14:08.644Z"
 }
