@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:51:25.593Z",
+  "generated_at": "2026-12-18T21:29:12.003Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -29,15 +29,16 @@
         },
         {
           "rank": 3,
-          "name": "Coffin",
+          "name": "試練",
           "artists": [
-            "Lil Yachty"
+            "Yasuharu Takanashi",
+            "YAIBA"
           ],
-          "album": "Lil Boat 3.5",
-          "image": "https://i.scdn.co/image/ab67616d0000b273789e7bbd2cc0ae4085b4d59f",
-          "uri": "spotify:track:5vDNippoMr52KpXBO9b9KQ",
-          "url": "https://open.spotify.com/track/5vDNippoMr52KpXBO9b9KQ",
-          "duration_ms": 89535
+          "album": "NARUTO-ナルト- 疾風伝　オリジナル・サウンドトラック Ⅱ",
+          "image": "https://i.scdn.co/image/ab67616d0000b273f9f0edfe58bbb6e3c44e574f",
+          "uri": "spotify:track:132tA4wNQIihOaINm3nl7d",
+          "url": "https://open.spotify.com/track/132tA4wNQIihOaINm3nl7d",
+          "duration_ms": 91760
         },
         {
           "rank": 4,
@@ -91,18 +92,6 @@
         },
         {
           "rank": 8,
-          "name": "Good Looking",
-          "artists": [
-            "Suki Waterhouse"
-          ],
-          "album": "Good Looking",
-          "image": "https://i.scdn.co/image/ab67616d0000b27310542e1524cbfe41bdb82ad3",
-          "uri": "spotify:track:026wpXkLAjImiWOzzcJBHj",
-          "url": "https://open.spotify.com/track/026wpXkLAjImiWOzzcJBHj",
-          "duration_ms": 214800
-        },
-        {
-          "rank": 9,
           "name": "Money Twërk",
           "artists": [
             "Yeat"
@@ -114,7 +103,31 @@
           "duration_ms": 139311
         },
         {
+          "rank": 9,
+          "name": "Good Looking",
+          "artists": [
+            "Suki Waterhouse"
+          ],
+          "album": "Good Looking",
+          "image": "https://i.scdn.co/image/ab67616d0000b27310542e1524cbfe41bdb82ad3",
+          "uri": "spotify:track:026wpXkLAjImiWOzzcJBHj",
+          "url": "https://open.spotify.com/track/026wpXkLAjImiWOzzcJBHj",
+          "duration_ms": 214800
+        },
+        {
           "rank": 10,
+          "name": "Coffin",
+          "artists": [
+            "Lil Yachty"
+          ],
+          "album": "Lil Boat 3.5",
+          "image": "https://i.scdn.co/image/ab67616d0000b273789e7bbd2cc0ae4085b4d59f",
+          "uri": "spotify:track:5vDNippoMr52KpXBO9b9KQ",
+          "url": "https://open.spotify.com/track/5vDNippoMr52KpXBO9b9KQ",
+          "duration_ms": 89535
+        },
+        {
+          "rank": 11,
           "name": "KITTY RALLY TWO - SLOW",
           "artists": [
             "drexxst"
@@ -124,22 +137,6 @@
           "uri": "spotify:track:7d7ZEFb2vbrsjaS1Nab396",
           "url": "https://open.spotify.com/track/7d7ZEFb2vbrsjaS1Nab396",
           "duration_ms": 182243
-        },
-        {
-          "rank": 11,
-          "name": "Bands (feat. OhGeesy, Fenix Flexin & Master Kato)",
-          "artists": [
-            "Shoreline Mafia",
-            "Rob Vicious",
-            "OHGEESY",
-            "Fenix Flexin",
-            "Master Kato"
-          ],
-          "album": "Shoreline Mafia Presents Rob Vicious: Traplantic",
-          "image": "https://i.scdn.co/image/ab67616d0000b273125adb02782b04813d5bfef5",
-          "uri": "spotify:track:1n8wr8tRHs5jmBxNWXedcn",
-          "url": "https://open.spotify.com/track/1n8wr8tRHs5jmBxNWXedcn",
-          "duration_ms": 174335
         },
         {
           "rank": 12,
@@ -155,18 +152,6 @@
         },
         {
           "rank": 13,
-          "name": "Holy Wars...The Punishment Due - 2004 Remix",
-          "artists": [
-            "Megadeth"
-          ],
-          "album": "Rust In Peace (2004 Remix / Expanded Edition)",
-          "image": "https://i.scdn.co/image/ab67616d0000b273be9fa5a89479b6af481938a0",
-          "uri": "spotify:track:5LyRtsQLhcXmy50VXhQXXS",
-          "url": "https://open.spotify.com/track/5LyRtsQLhcXmy50VXhQXXS",
-          "duration_ms": 392600
-        },
-        {
-          "rank": 14,
           "name": "Yung Nigga Shit",
           "artists": [
             "2wo2imes",
@@ -179,7 +164,31 @@
           "duration_ms": 135510
         },
         {
+          "rank": 14,
+          "name": "Holy Wars...The Punishment Due - 2004 Remix",
+          "artists": [
+            "Megadeth"
+          ],
+          "album": "Rust In Peace (2004 Remix / Expanded Edition)",
+          "image": "https://i.scdn.co/image/ab67616d0000b273be9fa5a89479b6af481938a0",
+          "uri": "spotify:track:5LyRtsQLhcXmy50VXhQXXS",
+          "url": "https://open.spotify.com/track/5LyRtsQLhcXmy50VXhQXXS",
+          "duration_ms": 392600
+        },
+        {
           "rank": 15,
+          "name": "ひとり",
+          "artists": [
+            "Toshio Masuda"
+          ],
+          "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
+          "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
+          "uri": "spotify:track:0gF8bDtPONdYsx7sI6TgUY",
+          "url": "https://open.spotify.com/track/0gF8bDtPONdYsx7sI6TgUY",
+          "duration_ms": 102973
+        },
+        {
+          "rank": 16,
           "name": "ss",
           "artists": [
             "Ken Carson"
@@ -191,19 +200,23 @@
           "duration_ms": 184375
         },
         {
-          "rank": 16,
-          "name": "Sultans Of Swing",
+          "rank": 17,
+          "name": "Bands (feat. OhGeesy, Fenix Flexin & Master Kato)",
           "artists": [
-            "Dire Straits"
+            "Shoreline Mafia",
+            "Rob Vicious",
+            "OHGEESY",
+            "Fenix Flexin",
+            "Master Kato"
           ],
-          "album": "Dire Straits",
-          "image": "https://i.scdn.co/image/ab67616d0000b273b49d49cc95564aede7998bb8",
-          "uri": "spotify:track:37Tmv4NnfQeb0ZgUC4fOJj",
-          "url": "https://open.spotify.com/track/37Tmv4NnfQeb0ZgUC4fOJj",
-          "duration_ms": 348400
+          "album": "Shoreline Mafia Presents Rob Vicious: Traplantic",
+          "image": "https://i.scdn.co/image/ab67616d0000b273125adb02782b04813d5bfef5",
+          "uri": "spotify:track:1n8wr8tRHs5jmBxNWXedcn",
+          "url": "https://open.spotify.com/track/1n8wr8tRHs5jmBxNWXedcn",
+          "duration_ms": 174335
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "Armed And Dangerous",
           "artists": [
             "Juice WRLD"
@@ -213,18 +226,6 @@
           "uri": "spotify:track:5wujBwqG7INdStqGd4tRMX",
           "url": "https://open.spotify.com/track/5wujBwqG7INdStqGd4tRMX",
           "duration_ms": 169999
-        },
-        {
-          "rank": 18,
-          "name": "ひとり",
-          "artists": [
-            "Toshio Masuda"
-          ],
-          "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
-          "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
-          "uri": "spotify:track:0gF8bDtPONdYsx7sI6TgUY",
-          "url": "https://open.spotify.com/track/0gF8bDtPONdYsx7sI6TgUY",
-          "duration_ms": 102973
         },
         {
           "rank": 19,
@@ -240,19 +241,6 @@
         },
         {
           "rank": 20,
-          "name": "Definition",
-          "artists": [
-            "2wo2imes",
-            "Glokk40Spaz"
-          ],
-          "album": "Glokk Files",
-          "image": "https://i.scdn.co/image/ab67616d0000b273efd63eb1ebcac50669974463",
-          "uri": "spotify:track:08GNAA4fM4BEZ8yG9opdFy",
-          "url": "https://open.spotify.com/track/08GNAA4fM4BEZ8yG9opdFy",
-          "duration_ms": 162560
-        },
-        {
-          "rank": 21,
           "name": "P4RTY G1RL",
           "artists": [
             "Boy Fantasy",
@@ -265,20 +253,7 @@
           "duration_ms": 131552
         },
         {
-          "rank": 22,
-          "name": "I Don't Like",
-          "artists": [
-            "Chief Keef",
-            "Lil Reese"
-          ],
-          "album": "Finally Rich (Deluxe)",
-          "image": "https://i.scdn.co/image/ab67616d0000b273029545e1d5351a3b98451577",
-          "uri": "spotify:track:4BQBWee4CryVK8YOB4yp0Z",
-          "url": "https://open.spotify.com/track/4BQBWee4CryVK8YOB4yp0Z",
-          "duration_ms": 293840
-        },
-        {
-          "rank": 23,
+          "rank": 21,
           "name": "Rosemary",
           "artists": [
             "Deftones"
@@ -290,32 +265,19 @@
           "duration_ms": 413346
         },
         {
-          "rank": 24,
-          "name": "試練",
+          "rank": 22,
+          "name": "Sultans Of Swing",
           "artists": [
-            "Yasuharu Takanashi",
-            "YAIBA"
+            "Dire Straits"
           ],
-          "album": "NARUTO-ナルト- 疾風伝　オリジナル・サウンドトラック Ⅱ",
-          "image": "https://i.scdn.co/image/ab67616d0000b273f9f0edfe58bbb6e3c44e574f",
-          "uri": "spotify:track:132tA4wNQIihOaINm3nl7d",
-          "url": "https://open.spotify.com/track/132tA4wNQIihOaINm3nl7d",
-          "duration_ms": 91760
+          "album": "Dire Straits",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b49d49cc95564aede7998bb8",
+          "uri": "spotify:track:37Tmv4NnfQeb0ZgUC4fOJj",
+          "url": "https://open.spotify.com/track/37Tmv4NnfQeb0ZgUC4fOJj",
+          "duration_ms": 348400
         },
         {
-          "rank": 25,
-          "name": "Moonlight on the River",
-          "artists": [
-            "Mac DeMarco"
-          ],
-          "album": "This Old Dog",
-          "image": "https://i.scdn.co/image/ab67616d0000b2733f7561fb0914fb1f5f101f0a",
-          "uri": "spotify:track:2OXn0rzeFW9h2BUViGlW3A",
-          "url": "https://open.spotify.com/track/2OXn0rzeFW9h2BUViGlW3A",
-          "duration_ms": 422613
-        },
-        {
-          "rank": 26,
+          "rank": 23,
           "name": "Bands",
           "artists": [
             "Comethazine"
@@ -327,19 +289,31 @@
           "duration_ms": 98734
         },
         {
-          "rank": 27,
-          "name": "Breathe (In the Air)",
+          "rank": 24,
+          "name": "サスケのテーマ",
           "artists": [
-            "Pink Floyd"
+            "Toshio Masuda"
           ],
-          "album": "The Dark Side of the Moon",
-          "image": "https://i.scdn.co/image/ab67616d0000b273db216ca805faf5fe35df4ee6",
-          "uri": "spotify:track:2ctvdKmETyOzPb2GiJJT53",
-          "url": "https://open.spotify.com/track/2ctvdKmETyOzPb2GiJJT53",
-          "duration_ms": 169560
+          "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
+          "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
+          "uri": "spotify:track:3EJhFCuGZf23tMqhMQeLNL",
+          "url": "https://open.spotify.com/track/3EJhFCuGZf23tMqhMQeLNL",
+          "duration_ms": 111120
         },
         {
-          "rank": 28,
+          "rank": 25,
+          "name": "対峙",
+          "artists": [
+            "Toshio Masuda"
+          ],
+          "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
+          "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
+          "uri": "spotify:track:79ptkzszTGY2idfmaz9cxZ",
+          "url": "https://open.spotify.com/track/79ptkzszTGY2idfmaz9cxZ",
+          "duration_ms": 117720
+        },
+        {
+          "rank": 26,
           "name": "Return to Zero Возвращайся Beztebya - Super Slowed Reverb",
           "artists": [
             "Marc Acardipane",
@@ -353,7 +327,7 @@
           "duration_ms": 163200
         },
         {
-          "rank": 29,
+          "rank": 27,
           "name": "Jumpstyle Bootleg - Slowed",
           "artists": [
             "ilyhiryu"
@@ -365,7 +339,7 @@
           "duration_ms": 243855
         },
         {
-          "rank": 30,
+          "rank": 28,
           "name": "On tha linë",
           "artists": [
             "Yeat"
@@ -377,7 +351,7 @@
           "duration_ms": 154786
         },
         {
-          "rank": 31,
+          "rank": 29,
           "name": "Make No Sense",
           "artists": [
             "YoungBoy Never Broke Again"
@@ -389,7 +363,7 @@
           "duration_ms": 148629
         },
         {
-          "rank": 32,
+          "rank": 30,
           "name": "For Whom The Bell Tolls - Remastered",
           "artists": [
             "Metallica"
@@ -401,7 +375,7 @@
           "duration_ms": 309973
         },
         {
-          "rank": 33,
+          "rank": 31,
           "name": "Harvest Moon",
           "artists": [
             "Neil Young"
@@ -413,7 +387,7 @@
           "duration_ms": 303213
         },
         {
-          "rank": 34,
+          "rank": 32,
           "name": "Bumble Bee - Slowed + Reverb",
           "artists": [
             "Velocite"
@@ -425,7 +399,20 @@
           "duration_ms": 227831
         },
         {
-          "rank": 35,
+          "rank": 33,
+          "name": "Definition",
+          "artists": [
+            "2wo2imes",
+            "Glokk40Spaz"
+          ],
+          "album": "Glokk Files",
+          "image": "https://i.scdn.co/image/ab67616d0000b273efd63eb1ebcac50669974463",
+          "uri": "spotify:track:08GNAA4fM4BEZ8yG9opdFy",
+          "url": "https://open.spotify.com/track/08GNAA4fM4BEZ8yG9opdFy",
+          "duration_ms": 162560
+        },
+        {
+          "rank": 34,
           "name": "Faneto",
           "artists": [
             "Chief Keef"
@@ -437,7 +424,7 @@
           "duration_ms": 206654
         },
         {
-          "rank": 36,
+          "rank": 35,
           "name": "Pain Dweller",
           "artists": [
             "Doomsday"
@@ -449,7 +436,7 @@
           "duration_ms": 246517
         },
         {
-          "rank": 37,
+          "rank": 36,
           "name": "Magnolia",
           "artists": [
             "Playboi Carti"
@@ -459,6 +446,18 @@
           "uri": "spotify:track:1e1JKLEDKP7hEQzJfNAgPl",
           "url": "https://open.spotify.com/track/1e1JKLEDKP7hEQzJfNAgPl",
           "duration_ms": 181812
+        },
+        {
+          "rank": 37,
+          "name": "サバイバル試験",
+          "artists": [
+            "Toshio Masuda"
+          ],
+          "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
+          "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
+          "uri": "spotify:track:1lgMmr3g9508sArzW63EyH",
+          "url": "https://open.spotify.com/track/1lgMmr3g9508sArzW63EyH",
+          "duration_ms": 104866
         },
         {
           "rank": 38,
@@ -488,15 +487,15 @@
         },
         {
           "rank": 40,
-          "name": "サバイバル試験",
+          "name": "Breathe (In the Air)",
           "artists": [
-            "Toshio Masuda"
+            "Pink Floyd"
           ],
-          "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
-          "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
-          "uri": "spotify:track:1lgMmr3g9508sArzW63EyH",
-          "url": "https://open.spotify.com/track/1lgMmr3g9508sArzW63EyH",
-          "duration_ms": 104866
+          "album": "The Dark Side of the Moon",
+          "image": "https://i.scdn.co/image/ab67616d0000b273db216ca805faf5fe35df4ee6",
+          "uri": "spotify:track:2ctvdKmETyOzPb2GiJJT53",
+          "url": "https://open.spotify.com/track/2ctvdKmETyOzPb2GiJJT53",
+          "duration_ms": 169560
         },
         {
           "rank": 41,
@@ -512,20 +511,6 @@
         },
         {
           "rank": 42,
-          "name": "Too Many Nights (feat. Don Toliver & with Future)",
-          "artists": [
-            "Metro Boomin",
-            "Future",
-            "Don Toliver"
-          ],
-          "album": "HEROES & VILLAINS",
-          "image": "https://i.scdn.co/image/ab67616d0000b273c4fee55d7b51479627c31f89",
-          "uri": "spotify:track:2Hh3ETdQKrmSI3QS0hme7g",
-          "url": "https://open.spotify.com/track/2Hh3ETdQKrmSI3QS0hme7g",
-          "duration_ms": 199920
-        },
-        {
-          "rank": 43,
           "name": "Ski",
           "artists": [
             "Young Stoner Life",
@@ -537,6 +522,18 @@
           "uri": "spotify:track:6755DFiZ7CWe2WMdTGW5C1",
           "url": "https://open.spotify.com/track/6755DFiZ7CWe2WMdTGW5C1",
           "duration_ms": 152333
+        },
+        {
+          "rank": 43,
+          "name": "Loving Machine",
+          "artists": [
+            "TV Girl"
+          ],
+          "album": "Who Really Cares",
+          "image": "https://i.scdn.co/image/ab67616d0000b27332f5fec7a879ed6ef28f0dfd",
+          "uri": "spotify:track:7JEzAlwHhCD2M1cYE6BeqJ",
+          "url": "https://open.spotify.com/track/7JEzAlwHhCD2M1cYE6BeqJ",
+          "duration_ms": 227000
         },
         {
           "rank": 44,
@@ -620,15 +617,15 @@
         },
         {
           "rank": 50,
-          "name": "Psychosocial",
+          "name": "Moonlight on the River",
           "artists": [
-            "Slipknot"
+            "Mac DeMarco"
           ],
-          "album": "All Hope Is Gone (10th Anniversary)",
-          "image": "https://i.scdn.co/image/ab67616d0000b273e7fbc0883149094912559f2c",
-          "uri": "spotify:track:3RAFcUBrCNaboRXoP3S5t1",
-          "url": "https://open.spotify.com/track/3RAFcUBrCNaboRXoP3S5t1",
-          "duration_ms": 284120
+          "album": "This Old Dog",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733f7561fb0914fb1f5f101f0a",
+          "uri": "spotify:track:2OXn0rzeFW9h2BUViGlW3A",
+          "url": "https://open.spotify.com/track/2OXn0rzeFW9h2BUViGlW3A",
+          "duration_ms": 422613
         }
       ],
       "artists": [
@@ -650,6 +647,14 @@
         },
         {
           "rank": 3,
+          "name": "Toshio Masuda",
+          "image": "https://i.scdn.co/image/ab6761610000e5eba497ff569ac0bb5ab6fa023d",
+          "genres": [],
+          "uri": "spotify:artist:78JmbZfna6DOfhSoxccZZw",
+          "url": "https://open.spotify.com/artist/78JmbZfna6DOfhSoxccZZw"
+        },
+        {
+          "rank": 4,
           "name": "Shoreline Mafia",
           "image": "https://i.scdn.co/image/ab6761610000e5eb0e61917e00b5ca7882477c1c",
           "genres": [],
@@ -657,7 +662,7 @@
           "url": "https://open.spotify.com/artist/4tYSBptyGeVyZsk8JC4JHZ"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "name": "YoungBoy Never Broke Again",
           "image": "https://i.scdn.co/image/ab6761610000e5eb776e469c846c205685141317",
           "genres": [],
@@ -665,7 +670,7 @@
           "url": "https://open.spotify.com/artist/7wlFDEWiM5OoIAt8RSli8b"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "name": "Playboi Carti",
           "image": "https://i.scdn.co/image/ab6761610000e5ebba50ca67ffc3097f6ea1710a",
           "genres": [],
@@ -673,20 +678,12 @@
           "url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
         },
         {
-          "rank": 6,
+          "rank": 7,
           "name": "Metallica",
           "image": "https://i.scdn.co/image/ab6761610000e5eb69ca98dd3083f1082d740e44",
           "genres": [],
           "uri": "spotify:artist:2ye2Wgw4gimLv2eAKyk1NB",
           "url": "https://open.spotify.com/artist/2ye2Wgw4gimLv2eAKyk1NB"
-        },
-        {
-          "rank": 7,
-          "name": "Drake",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
-          "genres": [],
-          "uri": "spotify:artist:3TVXtAsR1Inumwj472S9r4",
-          "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
         },
         {
           "rank": 8,
@@ -698,19 +695,19 @@
         },
         {
           "rank": 9,
+          "name": "Drake",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
+          "genres": [],
+          "uri": "spotify:artist:3TVXtAsR1Inumwj472S9r4",
+          "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
+        },
+        {
+          "rank": 10,
           "name": "Ken Carson",
           "image": "https://i.scdn.co/image/ab6761610000e5eb35033cc5f61a8529cb15f1de",
           "genres": [],
           "uri": "spotify:artist:3gBZUcNeVumkeeJ19CY2sX",
           "url": "https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX"
-        },
-        {
-          "rank": 10,
-          "name": "Toshio Masuda",
-          "image": "https://i.scdn.co/image/ab6761610000e5eba497ff569ac0bb5ab6fa023d",
-          "genres": [],
-          "uri": "spotify:artist:78JmbZfna6DOfhSoxccZZw",
-          "url": "https://open.spotify.com/artist/78JmbZfna6DOfhSoxccZZw"
         },
         {
           "rank": 11,
@@ -770,14 +767,6 @@
         },
         {
           "rank": 18,
-          "name": "Mac DeMarco",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebc9aca5b6d4c528caf75e8a1d",
-          "genres": [],
-          "uri": "spotify:artist:3Sz7ZnJQBIHsXLUSo0OQtM",
-          "url": "https://open.spotify.com/artist/3Sz7ZnJQBIHsXLUSo0OQtM"
-        },
-        {
-          "rank": 19,
           "name": "Lil Uzi Vert",
           "image": "https://i.scdn.co/image/ab6761610000e5eb0eb7019b6bb9ce078a9ac03b",
           "genres": [],
@@ -785,7 +774,7 @@
           "url": "https://open.spotify.com/artist/4O15NlyKLIASxsJ0PrXPfz"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "name": "AC/DC",
           "image": "https://i.scdn.co/image/ab6761610000e5ebc4c77549095c86acb4e77b37",
           "genres": [],
@@ -793,15 +782,15 @@
           "url": "https://open.spotify.com/artist/711MCceyCBcFnzjGY4Q7Un"
         },
         {
-          "rank": 21,
-          "name": "Calvin Harris",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb8ebba5e60113b48de8c11f6b",
+          "rank": 20,
+          "name": "MUSASHI PROJECT",
+          "image": "https://i.scdn.co/image/ab67616d0000b2736d1c1a631e1b46ccc32eaee2",
           "genres": [],
-          "uri": "spotify:artist:7CajNmpbOovFoOoasH2HaY",
-          "url": "https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY"
+          "uri": "spotify:artist:1HNngbrg0LENVuq56iQo0m",
+          "url": "https://open.spotify.com/artist/1HNngbrg0LENVuq56iQo0m"
         },
         {
-          "rank": 22,
+          "rank": 21,
           "name": "Alice In Chains",
           "image": "https://i.scdn.co/image/ab6761610000e5eb6114a63659d0d5c0a801f733",
           "genres": [],
@@ -809,12 +798,20 @@
           "url": "https://open.spotify.com/artist/64tNsm6TnZe2zpcMVMOoHL"
         },
         {
-          "rank": 23,
+          "rank": 22,
           "name": "Deftones",
           "image": "https://i.scdn.co/image/ab6761610000e5ebe3ac5eb948e78d9285d1dbdb",
           "genres": [],
           "uri": "spotify:artist:6Ghvu1VvMGScGpOUJBAHNH",
           "url": "https://open.spotify.com/artist/6Ghvu1VvMGScGpOUJBAHNH"
+        },
+        {
+          "rank": 23,
+          "name": "Mac DeMarco",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebc9aca5b6d4c528caf75e8a1d",
+          "genres": [],
+          "uri": "spotify:artist:3Sz7ZnJQBIHsXLUSo0OQtM",
+          "url": "https://open.spotify.com/artist/3Sz7ZnJQBIHsXLUSo0OQtM"
         },
         {
           "rank": 24,
@@ -826,6 +823,14 @@
         },
         {
           "rank": 25,
+          "name": "Calvin Harris",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb8ebba5e60113b48de8c11f6b",
+          "genres": [],
+          "uri": "spotify:artist:7CajNmpbOovFoOoasH2HaY",
+          "url": "https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY"
+        },
+        {
+          "rank": 26,
           "name": "Nirvana",
           "image": "https://i.scdn.co/image/84282c28d851a700132356381fcfbadc67ff498b",
           "genres": [],
@@ -833,7 +838,7 @@
           "url": "https://open.spotify.com/artist/6olE6TJLqED3rqDCT0FyPh"
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "Slipknot",
           "image": "https://i.scdn.co/image/ab6761610000e5ebf5bd8b1496eb4fb7ca5031ad",
           "genres": [],
@@ -841,20 +846,12 @@
           "url": "https://open.spotify.com/artist/05fG473iIaoy82BF1aGhL8"
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "Staind",
           "image": "https://i.scdn.co/image/ab6761610000e5eb7a19def33a77c8eae897e38b",
           "genres": [],
           "uri": "spotify:artist:5KDIH2gF0VpelTqyQS7udb",
           "url": "https://open.spotify.com/artist/5KDIH2gF0VpelTqyQS7udb"
-        },
-        {
-          "rank": 28,
-          "name": "Stevie Ray Vaughan",
-          "image": "https://i.scdn.co/image/1de60c936683320769a1bfb6fba7f75902859085",
-          "genres": [],
-          "uri": "spotify:artist:5fsDcuclIe8ZiBD5P787K1",
-          "url": "https://open.spotify.com/artist/5fsDcuclIe8ZiBD5P787K1"
         },
         {
           "rank": 29,
@@ -2071,6 +2068,18 @@
         },
         {
           "rank": 13,
+          "name": "Location",
+          "artists": [
+            "Playboi Carti"
+          ],
+          "album": "Playboi Carti",
+          "image": "https://i.scdn.co/image/ab67616d0000b273e31a279d267f3b3d8912e6f1",
+          "uri": "spotify:track:3yk7PJnryiJ8mAPqsrujzf",
+          "url": "https://open.spotify.com/track/3yk7PJnryiJ8mAPqsrujzf",
+          "duration_ms": 168783
+        },
+        {
+          "rank": 14,
           "name": "Touch Down",
           "artists": [
             "Shoreline Mafia",
@@ -2084,7 +2093,7 @@
           "duration_ms": 203428
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Pressure (feat. OhGeesy & Fenix Flexin)",
           "artists": [
             "Shoreline Mafia",
@@ -2096,18 +2105,6 @@
           "uri": "spotify:track:7oW5YZZVeesParmVY7gx6s",
           "url": "https://open.spotify.com/track/7oW5YZZVeesParmVY7gx6s",
           "duration_ms": 164400
-        },
-        {
-          "rank": 15,
-          "name": "Location",
-          "artists": [
-            "Playboi Carti"
-          ],
-          "album": "Playboi Carti",
-          "image": "https://i.scdn.co/image/ab67616d0000b273e31a279d267f3b3d8912e6f1",
-          "uri": "spotify:track:3yk7PJnryiJ8mAPqsrujzf",
-          "url": "https://open.spotify.com/track/3yk7PJnryiJ8mAPqsrujzf",
-          "duration_ms": 168783
         },
         {
           "rank": 16,
@@ -2189,19 +2186,6 @@
         },
         {
           "rank": 22,
-          "name": "Tree On The Hill (Lunch Break Freestyle)",
-          "artists": [
-            "Lyrical Lemonade",
-            "Nino Paid"
-          ],
-          "album": "Tree On The Hill (Lunch Break Freestyle)",
-          "image": "https://i.scdn.co/image/ab67616d0000b27380221f36d766d17b3e507720",
-          "uri": "spotify:track:6FPZlhHqrtCi3C4IBCHAy6",
-          "url": "https://open.spotify.com/track/6FPZlhHqrtCi3C4IBCHAy6",
-          "duration_ms": 100871
-        },
-        {
-          "rank": 23,
           "name": "Everything BoZ (feat. Coi Leray)",
           "artists": [
             "Trippie Redd",
@@ -2214,20 +2198,7 @@
           "duration_ms": 205701
         },
         {
-          "rank": 24,
-          "name": "#CERTIFIED (feat. DJ Ess) - DJ Ess Mixx",
-          "artists": [
-            "BabyTron",
-            "DJ Ess"
-          ],
-          "album": "#CERTIFIED (DJ Ess Mixx) [feat. DJ Ess]",
-          "image": "https://i.scdn.co/image/ab67616d0000b2735050f0c952746fd90c62d318",
-          "uri": "spotify:track:2QxYsn2ygOrfJ70JItrlCO",
-          "url": "https://open.spotify.com/track/2QxYsn2ygOrfJ70JItrlCO",
-          "duration_ms": 122012
-        },
-        {
-          "rank": 25,
+          "rank": 23,
           "name": "Too Many Nights (feat. Don Toliver & with Future)",
           "artists": [
             "Metro Boomin",
@@ -2239,6 +2210,32 @@
           "uri": "spotify:track:2Hh3ETdQKrmSI3QS0hme7g",
           "url": "https://open.spotify.com/track/2Hh3ETdQKrmSI3QS0hme7g",
           "duration_ms": 199920
+        },
+        {
+          "rank": 24,
+          "name": "Tree On The Hill (Lunch Break Freestyle)",
+          "artists": [
+            "Lyrical Lemonade",
+            "Nino Paid"
+          ],
+          "album": "Tree On The Hill (Lunch Break Freestyle)",
+          "image": "https://i.scdn.co/image/ab67616d0000b27380221f36d766d17b3e507720",
+          "uri": "spotify:track:6FPZlhHqrtCi3C4IBCHAy6",
+          "url": "https://open.spotify.com/track/6FPZlhHqrtCi3C4IBCHAy6",
+          "duration_ms": 100871
+        },
+        {
+          "rank": 25,
+          "name": "#CERTIFIED (feat. DJ Ess) - DJ Ess Mixx",
+          "artists": [
+            "BabyTron",
+            "DJ Ess"
+          ],
+          "album": "#CERTIFIED (DJ Ess Mixx) [feat. DJ Ess]",
+          "image": "https://i.scdn.co/image/ab67616d0000b2735050f0c952746fd90c62d318",
+          "uri": "spotify:track:2QxYsn2ygOrfJ70JItrlCO",
+          "url": "https://open.spotify.com/track/2QxYsn2ygOrfJ70JItrlCO",
+          "duration_ms": 122012
         },
         {
           "rank": 26,
@@ -2440,18 +2437,6 @@
         },
         {
           "rank": 42,
-          "name": "hakuna matata",
-          "artists": [
-            "Gunna"
-          ],
-          "album": "One of Wun",
-          "image": "https://i.scdn.co/image/ab67616d0000b2739a0cbe7c93bc691f48f356ed",
-          "uri": "spotify:track:32TTewBmtmhUmYxS1ajqaJ",
-          "url": "https://open.spotify.com/track/32TTewBmtmhUmYxS1ajqaJ",
-          "duration_ms": 127853
-        },
-        {
-          "rank": 43,
           "name": "ss",
           "artists": [
             "Ken Carson"
@@ -2461,6 +2446,18 @@
           "uri": "spotify:track:26QJuQfM8PVAWkIm1JRyqq",
           "url": "https://open.spotify.com/track/26QJuQfM8PVAWkIm1JRyqq",
           "duration_ms": 184375
+        },
+        {
+          "rank": 43,
+          "name": "hakuna matata",
+          "artists": [
+            "Gunna"
+          ],
+          "album": "One of Wun",
+          "image": "https://i.scdn.co/image/ab67616d0000b2739a0cbe7c93bc691f48f356ed",
+          "uri": "spotify:track:32TTewBmtmhUmYxS1ajqaJ",
+          "url": "https://open.spotify.com/track/32TTewBmtmhUmYxS1ajqaJ",
+          "duration_ms": 127853
         },
         {
           "rank": 44,
@@ -2816,6 +2813,14 @@
         },
         {
           "rank": 34,
+          "name": "Toshio Masuda",
+          "image": "https://i.scdn.co/image/ab6761610000e5eba497ff569ac0bb5ab6fa023d",
+          "genres": [],
+          "uri": "spotify:artist:78JmbZfna6DOfhSoxccZZw",
+          "url": "https://open.spotify.com/artist/78JmbZfna6DOfhSoxccZZw"
+        },
+        {
+          "rank": 35,
           "name": "Juice WRLD",
           "image": "https://i.scdn.co/image/ab6761610000e5eb23a60030944f7853c21565ef",
           "genres": [],
@@ -2823,7 +2828,7 @@
           "url": "https://open.spotify.com/artist/4MCBfE4596Uoi2O4DtmEMz"
         },
         {
-          "rank": 35,
+          "rank": 36,
           "name": "Michael Jackson",
           "image": "https://i.scdn.co/image/ab6761610000e5eb997cc9a4aec335d46c9481fd",
           "genres": [],
@@ -2831,7 +2836,7 @@
           "url": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
         },
         {
-          "rank": 36,
+          "rank": 37,
           "name": "Lil Uzi Vert",
           "image": "https://i.scdn.co/image/ab6761610000e5eb0eb7019b6bb9ce078a9ac03b",
           "genres": [],
@@ -2839,7 +2844,7 @@
           "url": "https://open.spotify.com/artist/4O15NlyKLIASxsJ0PrXPfz"
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "Dion & The Belmonts",
           "image": "https://i.scdn.co/image/ab67616d0000b2737a609132064a415169a915cc",
           "genres": [],
@@ -2847,7 +2852,7 @@
           "url": "https://open.spotify.com/artist/2loYllWFfoWpoxC5YrJKc4"
         },
         {
-          "rank": 38,
+          "rank": 39,
           "name": "Ski Mask The Slump God",
           "image": "https://i.scdn.co/image/ab6761610000e5ebd9531e79636e5bfa61817e43",
           "genres": [],
@@ -2855,7 +2860,7 @@
           "url": "https://open.spotify.com/artist/2rhFzFmezpnW82MNqEKVry"
         },
         {
-          "rank": 39,
+          "rank": 40,
           "name": "Bobby Darin",
           "image": "https://i.scdn.co/image/ab6772690000c46c92f83e9f6b9f4b89c56c5811",
           "genres": [],
@@ -2863,7 +2868,7 @@
           "url": "https://open.spotify.com/artist/0EodhzA6yW1bIdD5B4tcmJ"
         },
         {
-          "rank": 40,
+          "rank": 41,
           "name": "Megadeth",
           "image": "https://i.scdn.co/image/ab6761610000e5ebd5233fdc8cad84de5b366f1b",
           "genres": [],
@@ -2871,7 +2876,7 @@
           "url": "https://open.spotify.com/artist/1Yox196W7bzVNZI7RBaPnf"
         },
         {
-          "rank": 41,
+          "rank": 42,
           "name": "Nettspend",
           "image": "https://i.scdn.co/image/ab6761610000e5eb707e9168855338707cb1ce4a",
           "genres": [],
@@ -2879,7 +2884,7 @@
           "url": "https://open.spotify.com/artist/2jl4qd6UbzeCmImT4nWbtA"
         },
         {
-          "rank": 42,
+          "rank": 43,
           "name": "Kenny Loggins",
           "image": "https://i.scdn.co/image/ab6761610000e5ebe5ade0d346536449c7a75b48",
           "genres": [],
@@ -2887,20 +2892,12 @@
           "url": "https://open.spotify.com/artist/3Y3xIwWyq5wnNHPp5gPjOW"
         },
         {
-          "rank": 43,
+          "rank": 44,
           "name": "phreshboyswag",
           "image": "https://i.scdn.co/image/ab6761610000e5eb2c02a9af1a85a1d5c1318b99",
           "genres": [],
           "uri": "spotify:artist:0t9kdK9L3xwr7T2xt8G80H",
           "url": "https://open.spotify.com/artist/0t9kdK9L3xwr7T2xt8G80H"
-        },
-        {
-          "rank": 44,
-          "name": "Toshio Masuda",
-          "image": "https://i.scdn.co/image/ab6761610000e5eba497ff569ac0bb5ab6fa023d",
-          "genres": [],
-          "uri": "spotify:artist:78JmbZfna6DOfhSoxccZZw",
-          "url": "https://open.spotify.com/artist/78JmbZfna6DOfhSoxccZZw"
         },
         {
           "rank": 45,
