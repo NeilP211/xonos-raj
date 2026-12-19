@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:47:07.178Z",
+  "generated_at": "2026-12-19T23:40:35.621Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -17,18 +17,6 @@
         },
         {
           "rank": 2,
-          "name": "Chris",
-          "artists": [
-            "C418"
-          ],
-          "album": "Minecraft - Volume Alpha",
-          "image": "https://i.scdn.co/image/ab67616d0000b273a6f6056c9ded5242ca245c56",
-          "uri": "spotify:track:6DWDh2228j0yXcDQBQtq2t",
-          "url": "https://open.spotify.com/track/6DWDh2228j0yXcDQBQtq2t",
-          "duration_ms": 87750
-        },
-        {
-          "rank": 3,
           "name": "試練",
           "artists": [
             "Yasuharu Takanashi",
@@ -39,6 +27,18 @@
           "uri": "spotify:track:132tA4wNQIihOaINm3nl7d",
           "url": "https://open.spotify.com/track/132tA4wNQIihOaINm3nl7d",
           "duration_ms": 91760
+        },
+        {
+          "rank": 3,
+          "name": "Chris",
+          "artists": [
+            "C418"
+          ],
+          "album": "Minecraft - Volume Alpha",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a6f6056c9ded5242ca245c56",
+          "uri": "spotify:track:6DWDh2228j0yXcDQBQtq2t",
+          "url": "https://open.spotify.com/track/6DWDh2228j0yXcDQBQtq2t",
+          "duration_ms": 87750
         },
         {
           "rank": 4,
@@ -128,6 +128,18 @@
         },
         {
           "rank": 11,
+          "name": "サバイバル試験",
+          "artists": [
+            "Toshio Masuda"
+          ],
+          "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
+          "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
+          "uri": "spotify:track:1lgMmr3g9508sArzW63EyH",
+          "url": "https://open.spotify.com/track/1lgMmr3g9508sArzW63EyH",
+          "duration_ms": 104866
+        },
+        {
+          "rank": 12,
           "name": "Coffin",
           "artists": [
             "Lil Yachty"
@@ -139,7 +151,7 @@
           "duration_ms": 89535
         },
         {
-          "rank": 12,
+          "rank": 13,
           "name": "KITTY RALLY TWO - SLOW",
           "artists": [
             "drexxst"
@@ -151,7 +163,7 @@
           "duration_ms": 182243
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Destination Unknown - From \"Top Gun\" Original Soundtrack",
           "artists": [
             "Marietta Waters"
@@ -163,7 +175,7 @@
           "duration_ms": 224666
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Yung Nigga Shit",
           "artists": [
             "2wo2imes",
@@ -176,7 +188,7 @@
           "duration_ms": 135510
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "Holy Wars...The Punishment Due - 2004 Remix",
           "artists": [
             "Megadeth"
@@ -188,7 +200,7 @@
           "duration_ms": 392600
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "ss",
           "artists": [
             "Ken Carson"
@@ -200,7 +212,7 @@
           "duration_ms": 184375
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "Bands (feat. OhGeesy, Fenix Flexin & Master Kato)",
           "artists": [
             "Shoreline Mafia",
@@ -216,7 +228,7 @@
           "duration_ms": 174335
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "Armed And Dangerous",
           "artists": [
             "Juice WRLD"
@@ -228,7 +240,7 @@
           "duration_ms": 169999
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "U could tëll",
           "artists": [
             "Yeat"
@@ -240,7 +252,7 @@
           "duration_ms": 148793
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "P4RTY G1RL",
           "artists": [
             "Boy Fantasy",
@@ -253,7 +265,7 @@
           "duration_ms": 131552
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "Rosemary",
           "artists": [
             "Deftones"
@@ -265,7 +277,7 @@
           "duration_ms": 413346
         },
         {
-          "rank": 22,
+          "rank": 23,
           "name": "Sultans Of Swing",
           "artists": [
             "Dire Straits"
@@ -277,7 +289,7 @@
           "duration_ms": 348400
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "Bands",
           "artists": [
             "Comethazine"
@@ -289,7 +301,7 @@
           "duration_ms": 98734
         },
         {
-          "rank": 24,
+          "rank": 25,
           "name": "サスケのテーマ",
           "artists": [
             "Toshio Masuda"
@@ -301,7 +313,7 @@
           "duration_ms": 111120
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "対峙",
           "artists": [
             "Toshio Masuda"
@@ -313,7 +325,7 @@
           "duration_ms": 117720
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "Return to Zero Возвращайся Beztebya - Super Slowed Reverb",
           "artists": [
             "Marc Acardipane",
@@ -327,7 +339,7 @@
           "duration_ms": 163200
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "Jumpstyle Bootleg - Slowed",
           "artists": [
             "ilyhiryu"
@@ -339,7 +351,7 @@
           "duration_ms": 243855
         },
         {
-          "rank": 28,
+          "rank": 29,
           "name": "On tha linë",
           "artists": [
             "Yeat"
@@ -351,7 +363,7 @@
           "duration_ms": 154786
         },
         {
-          "rank": 29,
+          "rank": 30,
           "name": "Make No Sense",
           "artists": [
             "YoungBoy Never Broke Again"
@@ -363,7 +375,7 @@
           "duration_ms": 148629
         },
         {
-          "rank": 30,
+          "rank": 31,
           "name": "For Whom The Bell Tolls - Remastered",
           "artists": [
             "Metallica"
@@ -375,7 +387,7 @@
           "duration_ms": 309973
         },
         {
-          "rank": 31,
+          "rank": 32,
           "name": "Harvest Moon",
           "artists": [
             "Neil Young"
@@ -387,7 +399,7 @@
           "duration_ms": 303213
         },
         {
-          "rank": 32,
+          "rank": 33,
           "name": "Bumble Bee - Slowed + Reverb",
           "artists": [
             "Velocite"
@@ -399,7 +411,7 @@
           "duration_ms": 227831
         },
         {
-          "rank": 33,
+          "rank": 34,
           "name": "Definition",
           "artists": [
             "2wo2imes",
@@ -412,7 +424,7 @@
           "duration_ms": 162560
         },
         {
-          "rank": 34,
+          "rank": 35,
           "name": "Hardcore",
           "artists": [
             "Ken Carson"
@@ -424,7 +436,7 @@
           "duration_ms": 124567
         },
         {
-          "rank": 35,
+          "rank": 36,
           "name": "Faneto",
           "artists": [
             "Chief Keef"
@@ -436,7 +448,7 @@
           "duration_ms": 206654
         },
         {
-          "rank": 36,
+          "rank": 37,
           "name": "Pain Dweller",
           "artists": [
             "Doomsday"
@@ -448,7 +460,7 @@
           "duration_ms": 246517
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "Magnolia",
           "artists": [
             "Playboi Carti"
@@ -458,18 +470,6 @@
           "uri": "spotify:track:1e1JKLEDKP7hEQzJfNAgPl",
           "url": "https://open.spotify.com/track/1e1JKLEDKP7hEQzJfNAgPl",
           "duration_ms": 181812
-        },
-        {
-          "rank": 38,
-          "name": "サバイバル試験",
-          "artists": [
-            "Toshio Masuda"
-          ],
-          "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
-          "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
-          "uri": "spotify:track:1lgMmr3g9508sArzW63EyH",
-          "url": "https://open.spotify.com/track/1lgMmr3g9508sArzW63EyH",
-          "duration_ms": 104866
         },
         {
           "rank": 39,

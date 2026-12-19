@@ -1,67 +1,6 @@
 {
-  "updated_at": "2026-12-19T20:47:07.353Z",
+  "updated_at": "2026-12-19T23:40:35.849Z",
   "plays": [
-    {
-      "played_at": "2026-10-09T17:53:47.854Z",
-      "name": "Coffin",
-      "artists": [
-        "Lil Yachty"
-      ],
-      "album": "Lil Boat 3.5",
-      "image": "https://i.scdn.co/image/ab67616d0000b273789e7bbd2cc0ae4085b4d59f",
-      "uri": "spotify:track:5vDNippoMr52KpXBO9b9KQ",
-      "duration_ms": 89535
-    },
-    {
-      "played_at": "2026-10-09T17:55:06.289Z",
-      "name": "Everything BoZ (feat. Coi Leray)",
-      "artists": [
-        "Trippie Redd",
-        "Coi Leray"
-      ],
-      "album": "!",
-      "image": "https://i.scdn.co/image/ab67616d0000b273da0e5478a5892a16818a13b5",
-      "uri": "spotify:track:7uWJbF2gmQlcuhLrFnxGsV",
-      "duration_ms": 205701
-    },
-    {
-      "played_at": "2026-10-09T18:11:58.646Z",
-      "name": "Everything BoZ (feat. Coi Leray)",
-      "artists": [
-        "Trippie Redd",
-        "Coi Leray"
-      ],
-      "album": "!",
-      "image": "https://i.scdn.co/image/ab67616d0000b273da0e5478a5892a16818a13b5",
-      "uri": "spotify:track:7uWJbF2gmQlcuhLrFnxGsV",
-      "duration_ms": 205701
-    },
-    {
-      "played_at": "2026-10-09T18:15:09.441Z",
-      "name": "Rich Nigga Shit (feat. Young Thug)",
-      "artists": [
-        "21 Savage",
-        "Metro Boomin",
-        "Young Thug"
-      ],
-      "album": "SAVAGE MODE II",
-      "image": "https://i.scdn.co/image/ab67616d0000b2736a7e6ceda5e779fbb6ec1ba8",
-      "uri": "spotify:track:3ruoIF2UnoXdzK8mR61ebq",
-      "duration_ms": 190331
-    },
-    {
-      "played_at": "2026-10-09T18:19:30.072Z",
-      "name": "Perc Popper",
-      "artists": [
-        "Shoreline Mafia",
-        "OHGEESY",
-        "Fenix Flexin"
-      ],
-      "album": "Perc Popper",
-      "image": "https://i.scdn.co/image/ab67616d0000b27321d7d4bf60cb60c4f7abcb0e",
-      "uri": "spotify:track:6EeMWRDPBFpboU5DjA7Jrl",
-      "duration_ms": 120857
-    },
     {
       "played_at": "2026-10-09T18:35:07.416Z",
       "name": "Don't Dream It's Over",
@@ -22856,6 +22795,62 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273f9f0edfe58bbb6e3c44e574f",
       "uri": "spotify:track:132tA4wNQIihOaINm3nl7d",
       "duration_ms": 91760
+    },
+    {
+      "played_at": "2026-12-19T20:16:46.181Z",
+      "name": "試練",
+      "artists": [
+        "Yasuharu Takanashi",
+        "YAIBA"
+      ],
+      "album": "NARUTO-ナルト- 疾風伝　オリジナル・サウンドトラック Ⅱ",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f9f0edfe58bbb6e3c44e574f",
+      "uri": "spotify:track:132tA4wNQIihOaINm3nl7d",
+      "duration_ms": 91760
+    },
+    {
+      "played_at": "2026-12-19T22:45:58.828Z",
+      "name": "沸き上がる闘志",
+      "artists": [
+        "MUSASHI PROJECT"
+      ],
+      "album": "NARUTO -ナルト-　オリジナルサウンドトラック",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736d1c1a631e1b46ccc32eaee2",
+      "uri": "spotify:track:7k9D5GUqhn0Jf3kBnfgQJ6",
+      "duration_ms": 96613
+    },
+    {
+      "played_at": "2026-12-19T22:49:59.448Z",
+      "name": "Lead Me On - From \"Top Gun\" Original Soundtrack",
+      "artists": [
+        "Teena Marie"
+      ],
+      "album": "Emerald City (Expanded Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e1fb4e1270fbdf04f94b242f",
+      "uri": "spotify:track:3dTI1IBvXCD6DOwcDZTDD4",
+      "duration_ms": 228280
+    },
+    {
+      "played_at": "2026-12-19T22:54:53.661Z",
+      "name": "Dreams",
+      "artists": [
+        "Van Halen"
+      ],
+      "album": "5150",
+      "image": "https://i.scdn.co/image/ab67616d0000b27381e66f0aa00989cbe6030d57",
+      "uri": "spotify:track:2APxH5XbOLDTmW9X5yi6Hw",
+      "duration_ms": 294000
+    },
+    {
+      "played_at": "2026-12-19T23:04:41.314Z",
+      "name": "Panama - 2015 Remaster",
+      "artists": [
+        "Van Halen"
+      ],
+      "album": "1984 (Remastered)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
+      "uri": "spotify:track:05RgAMGypEvqhNs5hPCbMS",
+      "duration_ms": 210226
     }
   ]
 }
