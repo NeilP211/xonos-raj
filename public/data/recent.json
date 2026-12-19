@@ -1,271 +1,6 @@
 {
-  "updated_at": "2026-12-18T21:29:12.393Z",
+  "updated_at": "2026-12-19T03:28:47.317Z",
   "plays": [
-    {
-      "played_at": "2026-10-08T16:59:26.412Z",
-      "name": "Special",
-      "artists": [
-        "xaviersobased"
-      ],
-      "album": "Keep it goin xav",
-      "image": "https://i.scdn.co/image/ab67616d0000b273beb7e537258a5ad2acd19d30",
-      "uri": "spotify:track:0OmWHmUFbHC2xHNNsSHHKN",
-      "duration_ms": 104650
-    },
-    {
-      "played_at": "2026-10-08T17:10:43.056Z",
-      "name": "Can't Tell Me Nothing",
-      "artists": [
-        "Kanye West"
-      ],
-      "album": "Graduation",
-      "image": "https://i.scdn.co/image/ab67616d0000b27326f7f19c7f0381e56156c94a",
-      "uri": "spotify:track:0mEdbdeRFQwBhN4xfyIeUM",
-      "duration_ms": 271600
-    },
-    {
-      "played_at": "2026-10-08T17:13:38.389Z",
-      "name": "Talk",
-      "artists": [
-        "Yeat"
-      ],
-      "album": "Talk",
-      "image": "https://i.scdn.co/image/ab67616d0000b273904651e3012cc098c7d77b6c",
-      "uri": "spotify:track:0ypjMI7vHiDP4sLB1C0Qna",
-      "duration_ms": 174857
-    },
-    {
-      "played_at": "2026-10-08T17:16:16.652Z",
-      "name": "Gët Busy",
-      "artists": [
-        "Yeat"
-      ],
-      "album": "Up 2 Më",
-      "image": "https://i.scdn.co/image/ab67616d0000b273fb6da6fd52ffda0dba216b66",
-      "uri": "spotify:track:0SHO7NVnp3U5NFc9YWkPCR",
-      "duration_ms": 157779
-    },
-    {
-      "played_at": "2026-10-08T17:18:54.840Z",
-      "name": "GUMMO",
-      "artists": [
-        "6ix9ine"
-      ],
-      "album": "Day69: Graduation Day",
-      "image": "https://i.scdn.co/image/ab67616d0000b2734ab8b1c3369c5fc82d63ac79",
-      "uri": "spotify:track:2HBtd9MYDd2xDVu8Zc6pwt",
-      "duration_ms": 157643
-    },
-    {
-      "played_at": "2026-10-08T17:20:36.189Z",
-      "name": "Tree On The Hill (Lunch Break Freestyle)",
-      "artists": [
-        "Lyrical Lemonade",
-        "Nino Paid"
-      ],
-      "album": "Tree On The Hill (Lunch Break Freestyle)",
-      "image": "https://i.scdn.co/image/ab67616d0000b27380221f36d766d17b3e507720",
-      "uri": "spotify:track:6FPZlhHqrtCi3C4IBCHAy6",
-      "duration_ms": 100871
-    },
-    {
-      "played_at": "2026-10-08T17:23:13.142Z",
-      "name": "3.5",
-      "artists": [
-        "ian"
-      ],
-      "album": "Goodbye Horses",
-      "image": "https://i.scdn.co/image/ab67616d0000b273c213d06355de005be245b29c",
-      "uri": "spotify:track:6YvCWIlMBJgQEm6i0POVbZ",
-      "duration_ms": 156444
-    },
-    {
-      "played_at": "2026-10-08T17:24:52.645Z",
-      "name": "Five Nights",
-      "artists": [
-        "Blamian"
-      ],
-      "album": "Five Nights",
-      "image": "https://i.scdn.co/image/ab67616d0000b273b4bcd29d571ac885d40cc880",
-      "uri": "spotify:track:6mDwvYzcukRoRIXkvDG9sM",
-      "duration_ms": 98962
-    },
-    {
-      "played_at": "2026-10-08T17:31:07.105Z",
-      "name": "Succubus",
-      "artists": [
-        "Ken Carson"
-      ],
-      "album": "A Great Chaos",
-      "image": "https://i.scdn.co/image/ab67616d0000b273bc2fbaa359030887a9a60d7e",
-      "uri": "spotify:track:2pcv4nUQqaZnJk1kYvCfXV",
-      "duration_ms": 149892
-    },
-    {
-      "played_at": "2026-10-08T17:34:17.931Z",
-      "name": "Rich Nigga Shit (feat. Young Thug)",
-      "artists": [
-        "21 Savage",
-        "Metro Boomin",
-        "Young Thug"
-      ],
-      "album": "SAVAGE MODE II",
-      "image": "https://i.scdn.co/image/ab67616d0000b2736a7e6ceda5e779fbb6ec1ba8",
-      "uri": "spotify:track:3ruoIF2UnoXdzK8mR61ebq",
-      "duration_ms": 190331
-    },
-    {
-      "played_at": "2026-10-08T17:38:34.528Z",
-      "name": "Dark Knight Dummo (feat. Travis Scott)",
-      "artists": [
-        "Trippie Redd",
-        "Travis Scott"
-      ],
-      "album": "LIFE'S A TRIP",
-      "image": "https://i.scdn.co/image/ab67616d0000b273e71ccb392305961631deb63b",
-      "uri": "spotify:track:1pfwOQKJsRRBf6NdYO4Qog",
-      "duration_ms": 256161
-    },
-    {
-      "played_at": "2026-10-08T17:42:01.925Z",
-      "name": "In The Air",
-      "artists": [
-        "Destroy Lonely"
-      ],
-      "album": "In The Air",
-      "image": "https://i.scdn.co/image/ab67616d0000b273a36ff1ccb437954a2e7554b0",
-      "uri": "spotify:track:3y67OmsYWyCevujkT4N6q1",
-      "duration_ms": 206878
-    },
-    {
-      "played_at": "2026-10-08T17:44:57.235Z",
-      "name": "OLYMPIAN",
-      "artists": [
-        "Playboi Carti"
-      ],
-      "album": "MUSIC",
-      "image": "https://i.scdn.co/image/ab67616d0000b2736b219c8d8462bfe254a20469",
-      "uri": "spotify:track:4uoADk7q83CHvXHW3k1etM",
-      "duration_ms": 174733
-    },
-    {
-      "played_at": "2026-10-08T17:46:27.220Z",
-      "name": "Coffin",
-      "artists": [
-        "Lil Yachty"
-      ],
-      "album": "Lil Boat 3.5",
-      "image": "https://i.scdn.co/image/ab67616d0000b273789e7bbd2cc0ae4085b4d59f",
-      "uri": "spotify:track:5vDNippoMr52KpXBO9b9KQ",
-      "duration_ms": 89535
-    },
-    {
-      "played_at": "2026-10-08T17:48:37.419Z",
-      "name": "ROCKIN",
-      "artists": [
-        "Shoreline Mafia",
-        "OHGEESY",
-        "Fenix Flexin"
-      ],
-      "album": "ROCKIN",
-      "image": "https://i.scdn.co/image/ab67616d0000b27335b588e9e25ed47ffda85274",
-      "uri": "spotify:track:6m5cyVx8qLqu69MFiBVnMI",
-      "duration_ms": 129722
-    },
-    {
-      "played_at": "2026-10-08T17:50:45.408Z",
-      "name": "Recover Artist",
-      "artists": [
-        "devLfg"
-      ],
-      "album": "Recover Artist",
-      "image": "https://i.scdn.co/image/ab67616d0000b2734c2c637dc7e4daeea8874dfe",
-      "uri": "spotify:track:18QWiiCbP3Y5s4Xn4OB74O",
-      "duration_ms": 127477
-    },
-    {
-      "played_at": "2026-10-08T18:04:14.058Z",
-      "name": "RATHER LIE (with The Weeknd)",
-      "artists": [
-        "Playboi Carti",
-        "The Weeknd"
-      ],
-      "album": "MUSIC",
-      "image": "https://i.scdn.co/image/ab67616d0000b2736b219c8d8462bfe254a20469",
-      "uri": "spotify:track:68qeaZhtMZ6abrJCYt6nQn",
-      "duration_ms": 209680
-    },
-    {
-      "played_at": "2026-10-08T18:21:02.073Z",
-      "name": "Work",
-      "artists": [
-        "Shoreline Mafia",
-        "OHGEESY",
-        "Fenix Flexin"
-      ],
-      "album": "Work",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d640d0a07c0630bd36fe59c5",
-      "uri": "spotify:track:0qtj507DWXEbfJpIxAMtB9",
-      "duration_ms": 135861
-    },
-    {
-      "played_at": "2026-10-08T18:24:15.484Z",
-      "name": "Quickest Routes",
-      "artists": [
-        "Shoreline Mafia",
-        "Disco Lines",
-        "OHGEESY",
-        "Fenix Flexin"
-      ],
-      "album": "Disco Mafia Pack",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d8cf41977c96786bee8de4b3",
-      "uri": "spotify:track:0HNYsGGjrvPQsaXR6sFnVB",
-      "duration_ms": 134400
-    },
-    {
-      "played_at": "2026-10-09T00:03:51.892Z",
-      "name": "I Know",
-      "artists": [
-        "Blamian"
-      ],
-      "album": "I Know",
-      "image": "https://i.scdn.co/image/ab67616d0000b2731cc8a381faba2ef36692a980",
-      "uri": "spotify:track:3nIHklEFYmTfavzIKMJheZ",
-      "duration_ms": 119314
-    },
-    {
-      "played_at": "2026-10-09T00:05:39.672Z",
-      "name": "Take It",
-      "artists": [
-        "Staind"
-      ],
-      "album": "Break the Cycle",
-      "image": "https://i.scdn.co/image/ab67616d0000b2738d148a015881b0f52cb9f99b",
-      "uri": "spotify:track:38DpmNjN5AK8sJUnB4FPLA",
-      "duration_ms": 215706
-    },
-    {
-      "played_at": "2026-10-09T00:38:41.556Z",
-      "name": "Take It Easy - Live at The Forum, Los Angeles, CA, 10/20-22/1976",
-      "artists": [
-        "Eagles"
-      ],
-      "album": "Hotel California (40th Anniversary Expanded Edition)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d666181ad183bf7efc7f4105",
-      "uri": "spotify:track:3vtyxtDrkeiayOBUcKqdhS",
-      "duration_ms": 287533
-    },
-    {
-      "played_at": "2026-10-09T01:25:35.204Z",
-      "name": "The Struggle Within (Remastered)",
-      "artists": [
-        "Metallica"
-      ],
-      "album": "Metallica (Remastered)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2731f9edf15e43f4c2f4938b869",
-      "uri": "spotify:track:4r0gODFlBlIZ12NsNf38qf",
-      "duration_ms": 232648
-    },
     {
       "played_at": "2026-10-09T02:21:43.691Z",
       "name": "The Struggle Within (Remastered)",
@@ -22859,6 +22594,270 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
       "uri": "spotify:track:0gF8bDtPONdYsx7sI6TgUY",
       "duration_ms": 102973
+    },
+    {
+      "played_at": "2026-12-18T20:45:01.242Z",
+      "name": "Mrs Magic (Strings Version)",
+      "artists": [
+        "Strawberry Guy"
+      ],
+      "album": "F Song & Mrs Magic (Strings Versions)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273534aa32cffc253c433d99e7c",
+      "uri": "spotify:track:4iVj0UxqLlgrFWNdOnCwFS",
+      "duration_ms": 221929
+    },
+    {
+      "played_at": "2026-12-18T23:56:13.316Z",
+      "name": "On 2nite",
+      "artists": [
+        "Silva Bumpa"
+      ],
+      "album": "On 2nite",
+      "image": "https://i.scdn.co/image/ab67616d0000b273df5399677b85e9f581bb9833",
+      "uri": "spotify:track:2BoSbGSp2OaDBOx5NFHkrr",
+      "duration_ms": 158848
+    },
+    {
+      "played_at": "2026-12-18T23:59:48.166Z",
+      "name": "Paradise",
+      "artists": [
+        "Lewis Taylor"
+      ],
+      "album": "Paradise",
+      "image": "https://i.scdn.co/image/ab67616d0000b27311a648ec33d270b3f24f7246",
+      "uri": "spotify:track:1mjJPwJaSnj1wMWazselPS",
+      "duration_ms": 214291
+    },
+    {
+      "played_at": "2026-12-19T00:02:28.093Z",
+      "name": "Just The Way You Are",
+      "artists": [
+        "Milky",
+        "Mall Grab"
+      ],
+      "album": "Just The Way You Are",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736abc7b1d4d7fa509bb7ee2f6",
+      "uri": "spotify:track:1LepWHpwtahzEQL0vNjpEt",
+      "duration_ms": 159500
+    },
+    {
+      "played_at": "2026-12-19T00:32:19.459Z",
+      "name": "I'm Not Alone - 2019 Edit",
+      "artists": [
+        "Calvin Harris"
+      ],
+      "album": "96 Months",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738daa8ac6367fc997c1873b9b",
+      "uri": "spotify:track:6zAUCritANdhceCMLVB8xR",
+      "duration_ms": 201313
+    },
+    {
+      "played_at": "2026-12-19T00:35:04.555Z",
+      "name": "Finally (with Alicia Keys) - Morgan Seatree Remix",
+      "artists": [
+        "Swedish House Mafia",
+        "Alicia Keys",
+        "Morgan Seatree"
+      ],
+      "album": "Finally (Remixes)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f1eb8a92108c01c53ea03959",
+      "uri": "spotify:track:6phrB4MUGsGALwBfOOj8O7",
+      "duration_ms": 164571
+    },
+    {
+      "played_at": "2026-12-19T00:38:21.865Z",
+      "name": "Who do u?",
+      "artists": [
+        "JACK MARLOW",
+        "Phantom Records"
+      ],
+      "album": "Who do u?",
+      "image": "https://i.scdn.co/image/ab67616d0000b27350278aeaacd4286cf4c6cdcb",
+      "uri": "spotify:track:5oWfXmdrVX0AMwEdJ8iSBf",
+      "duration_ms": 196874
+    },
+    {
+      "played_at": "2026-12-19T00:43:13.250Z",
+      "name": "Hardcore",
+      "artists": [
+        "Ken Carson"
+      ],
+      "album": "A Great Chaos",
+      "image": "https://i.scdn.co/image/ab67616d0000b273bc2fbaa359030887a9a60d7e",
+      "uri": "spotify:track:39xDX63yonTblgoHdTKLtI",
+      "duration_ms": 124567
+    },
+    {
+      "played_at": "2026-12-19T00:45:23.648Z",
+      "name": "ORANGE SODA",
+      "artists": [
+        "Baby Keem"
+      ],
+      "album": "DIE FOR MY BITCH",
+      "image": "https://i.scdn.co/image/ab67616d0000b273683757f1fd40a7f7ef64bec1",
+      "uri": "spotify:track:5FkoSXiJPKTNyYgALRJFhD",
+      "duration_ms": 129882
+    },
+    {
+      "played_at": "2026-12-19T00:47:48.745Z",
+      "name": "Blonde",
+      "artists": [
+        "OsamaSon"
+      ],
+      "album": "Flex Musix",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c1ce808155be3a39c3b1e4cd",
+      "uri": "spotify:track:4N7HxVSOdRKlPbSWzghIyN",
+      "duration_ms": 144601
+    },
+    {
+      "played_at": "2026-12-19T01:07:50.100Z",
+      "name": "Whuss the Deal",
+      "artists": [
+        "Shoreline Mafia"
+      ],
+      "album": "ShorelineDoThatShit",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b31f6adf0da5659911b05c9b",
+      "uri": "spotify:track:64FxpKdU055iIaMDY441Qc",
+      "duration_ms": 195636
+    },
+    {
+      "played_at": "2026-12-19T01:10:07.872Z",
+      "name": "Swërved It",
+      "artists": [
+        "Yeat"
+      ],
+      "album": "Up 2 Më",
+      "image": "https://i.scdn.co/image/ab67616d0000b273fb6da6fd52ffda0dba216b66",
+      "uri": "spotify:track:6GukTiiz6sGrXEHPEqsD5Y",
+      "duration_ms": 137299
+    },
+    {
+      "played_at": "2026-12-19T01:11:39.699Z",
+      "name": "The Grinch",
+      "artists": [
+        "Trippie Redd"
+      ],
+      "album": "A Love Letter To You 4",
+      "image": "https://i.scdn.co/image/ab67616d0000b273338fabbb1729a74d655a6a85",
+      "uri": "spotify:track:2VKHWIONh47ntN7wyoSxEQ",
+      "duration_ms": 91288
+    },
+    {
+      "played_at": "2026-12-19T01:16:45.059Z",
+      "name": "I Don't Like",
+      "artists": [
+        "Chief Keef",
+        "Lil Reese"
+      ],
+      "album": "Finally Rich",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a76616abf60ce17491e95891",
+      "uri": "spotify:track:1h6kgem1ai8vUgO1rZOwfB",
+      "duration_ms": 293840
+    },
+    {
+      "played_at": "2026-12-19T01:19:23.322Z",
+      "name": "Gët Busy",
+      "artists": [
+        "Yeat"
+      ],
+      "album": "Up 2 Më",
+      "image": "https://i.scdn.co/image/ab67616d0000b273fb6da6fd52ffda0dba216b66",
+      "uri": "spotify:track:0SHO7NVnp3U5NFc9YWkPCR",
+      "duration_ms": 157779
+    },
+    {
+      "played_at": "2026-12-19T01:21:33.594Z",
+      "name": "ROCKIN",
+      "artists": [
+        "Shoreline Mafia",
+        "OHGEESY",
+        "Fenix Flexin"
+      ],
+      "album": "ROCKIN",
+      "image": "https://i.scdn.co/image/ab67616d0000b27335b588e9e25ed47ffda85274",
+      "uri": "spotify:track:6m5cyVx8qLqu69MFiBVnMI",
+      "duration_ms": 129722
+    },
+    {
+      "played_at": "2026-12-19T01:25:47.496Z",
+      "name": "CORONA CHRONICLES (feat. Seiji Oda)",
+      "artists": [
+        "lil ricefield",
+        "seiji oda"
+      ],
+      "album": "Eat Rice Dummy",
+      "image": "https://i.scdn.co/image/ab67616d0000b273d29ad369dad5e12a22185e12",
+      "uri": "spotify:track:0DIVTg7wb0732hhwOCq7N2",
+      "duration_ms": 106666
+    },
+    {
+      "played_at": "2026-12-19T01:28:25.730Z",
+      "name": "OUT WEST (feat. Young Thug)",
+      "artists": [
+        "JACKBOYS",
+        "Travis Scott",
+        "Young Thug"
+      ],
+      "album": "JACKBOYS",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b920fc01c37be38130418a34",
+      "uri": "spotify:track:6gi6y1xwmVszDWkUqab1qw",
+      "duration_ms": 157712
+    },
+    {
+      "played_at": "2026-12-19T01:31:04.387Z",
+      "name": "R.I.P.",
+      "artists": [
+        "Playboi Carti"
+      ],
+      "album": "Die Lit",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a1e867d40e7bb29ced5c0194",
+      "uri": "spotify:track:3L0IKstjUgDFVQAbQIRZRv",
+      "duration_ms": 192026
+    },
+    {
+      "played_at": "2026-12-19T02:07:06.849Z",
+      "name": "ひとり",
+      "artists": [
+        "Toshio Masuda"
+      ],
+      "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
+      "uri": "spotify:track:0gF8bDtPONdYsx7sI6TgUY",
+      "duration_ms": 102973
+    },
+    {
+      "played_at": "2026-12-19T02:08:58.377Z",
+      "name": "サスケのテーマ",
+      "artists": [
+        "Toshio Masuda"
+      ],
+      "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
+      "uri": "spotify:track:3EJhFCuGZf23tMqhMQeLNL",
+      "duration_ms": 111120
+    },
+    {
+      "played_at": "2026-12-19T02:10:56.635Z",
+      "name": "対峙",
+      "artists": [
+        "Toshio Masuda"
+      ],
+      "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
+      "uri": "spotify:track:79ptkzszTGY2idfmaz9cxZ",
+      "duration_ms": 117720
+    },
+    {
+      "played_at": "2026-12-19T02:15:21.196Z",
+      "name": "Let Go",
+      "artists": [
+        "Ark Patrol",
+        "Veronika Redd"
+      ],
+      "album": "Let Go",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731486985cbc1b7e096a32aba9",
+      "uri": "spotify:track:47ZktHjhbCcs7VNPsJTib5",
+      "duration_ms": 248056
     }
   ]
 }
