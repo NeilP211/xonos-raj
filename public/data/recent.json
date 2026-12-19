@@ -1,146 +1,6 @@
 {
-  "updated_at": "2026-12-19T16:22:43.392Z",
+  "updated_at": "2026-12-19T20:47:07.353Z",
   "plays": [
-    {
-      "played_at": "2026-10-09T02:21:43.691Z",
-      "name": "The Struggle Within (Remastered)",
-      "artists": [
-        "Metallica"
-      ],
-      "album": "Metallica (Remastered)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2731f9edf15e43f4c2f4938b869",
-      "uri": "spotify:track:4r0gODFlBlIZ12NsNf38qf",
-      "duration_ms": 232648
-    },
-    {
-      "played_at": "2026-10-09T11:16:09.408Z",
-      "name": "Chamber Of Reflection",
-      "artists": [
-        "Mac DeMarco"
-      ],
-      "album": "Salad Days",
-      "image": "https://i.scdn.co/image/ab67616d0000b2738b221f2ccf777ae0d4b0db50",
-      "uri": "spotify:track:1Snko28yJOihcRVXs9dAo9",
-      "duration_ms": 231723
-    },
-    {
-      "played_at": "2026-10-09T14:22:41.300Z",
-      "name": "Fool",
-      "artists": [
-        "OsamaSon"
-      ],
-      "album": "Jump Out",
-      "image": "https://i.scdn.co/image/ab67616d0000b2730af7d595ff17270e4895f5d3",
-      "uri": "spotify:track:2zhOFpI6w9Dyt3d5wpFWSE",
-      "duration_ms": 125562
-    },
-    {
-      "played_at": "2026-10-09T14:26:36.415Z",
-      "name": "R.I.P. Fredo (feat. Young Nudy) - Notice Me",
-      "artists": [
-        "Playboi Carti",
-        "Young Nudy"
-      ],
-      "album": "Die Lit",
-      "image": "https://i.scdn.co/image/ab67616d0000b273a1e867d40e7bb29ced5c0194",
-      "uri": "spotify:track:45Ln3F9PRPYTXBcMFkZMzS",
-      "duration_ms": 161200
-    },
-    {
-      "played_at": "2026-10-09T16:55:34.723Z",
-      "name": "Ski",
-      "artists": [
-        "Young Stoner Life",
-        "Young Thug",
-        "Gunna"
-      ],
-      "album": "Slime Language 2",
-      "image": "https://i.scdn.co/image/ab67616d0000b273f60bfdd72c27eee42bf73d54",
-      "uri": "spotify:track:6755DFiZ7CWe2WMdTGW5C1",
-      "duration_ms": 152333
-    },
-    {
-      "played_at": "2026-10-09T16:59:16.236Z",
-      "name": "Touch Down",
-      "artists": [
-        "Shoreline Mafia",
-        "OHGEESY",
-        "Fenix Flexin"
-      ],
-      "album": "Back In Bidness",
-      "image": "https://i.scdn.co/image/ab67616d0000b27397d2079a834443fc82547f3c",
-      "uri": "spotify:track:4K4GL5CVZrkQFj1xb22gRP",
-      "duration_ms": 203428
-    },
-    {
-      "played_at": "2026-10-09T17:05:18.655Z",
-      "name": "Fair Trade (with Travis Scott)",
-      "artists": [
-        "Drake",
-        "Travis Scott"
-      ],
-      "album": "Certified Lover Boy",
-      "image": "https://i.scdn.co/image/ab67616d0000b273cd945b4e3de57edd28481a3f",
-      "uri": "spotify:track:40iJIUlhi6renaREYGeIDS",
-      "duration_ms": 291175
-    },
-    {
-      "played_at": "2026-10-09T17:07:36.306Z",
-      "name": "Magic Johnson",
-      "artists": [
-        "ian"
-      ],
-      "album": "Valedictorian [Deluxe]",
-      "image": "https://i.scdn.co/image/ab67616d0000b273a3d9d6750279f6b9b9c9ead9",
-      "uri": "spotify:track:4oPLjuY1WgGTL0Ja1doDOn",
-      "duration_ms": 137158
-    },
-    {
-      "played_at": "2026-10-09T17:12:08.644Z",
-      "name": "Can't Tell Me Nothing",
-      "artists": [
-        "Kanye West"
-      ],
-      "album": "Graduation",
-      "image": "https://i.scdn.co/image/ab67616d0000b27326f7f19c7f0381e56156c94a",
-      "uri": "spotify:track:0mEdbdeRFQwBhN4xfyIeUM",
-      "duration_ms": 271600
-    },
-    {
-      "played_at": "2026-10-09T17:13:47.710Z",
-      "name": "Back In Bidness",
-      "artists": [
-        "Shoreline Mafia",
-        "OHGEESY",
-        "Fenix Flexin"
-      ],
-      "album": "Back In Bidness",
-      "image": "https://i.scdn.co/image/ab67616d0000b2734f8a059c8a1bfce103a3cb2a",
-      "uri": "spotify:track:6XUnPaGAI0W4NCzCKH0ACA",
-      "duration_ms": 137142
-    },
-    {
-      "played_at": "2026-10-09T17:46:35.828Z",
-      "name": "Boston",
-      "artists": [
-        "STELLA LEFTY"
-      ],
-      "album": "Boston",
-      "image": "https://i.scdn.co/image/ab67616d0000b273e6cb19b02e38d18246ac334f",
-      "uri": "spotify:track:36idurZmYRjJ56KQ8JD9bN",
-      "duration_ms": 170859
-    },
-    {
-      "played_at": "2026-10-09T17:50:06.868Z",
-      "name": "7 Summers",
-      "artists": [
-        "Morgan Wallen"
-      ],
-      "album": "Dangerous: The Double Album",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d11e2e1e9a84f6fbf864536d",
-      "uri": "spotify:track:58FbmtiyAlFBqFr8EorsSr",
-      "duration_ms": 210506
-    },
     {
       "played_at": "2026-10-09T17:53:47.854Z",
       "name": "Coffin",
@@ -22858,6 +22718,144 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2731486985cbc1b7e096a32aba9",
       "uri": "spotify:track:47ZktHjhbCcs7VNPsJTib5",
       "duration_ms": 248056
+    },
+    {
+      "played_at": "2026-12-19T03:10:45.116Z",
+      "name": "Cowboys from Hell",
+      "artists": [
+        "Pantera"
+      ],
+      "album": "Cowboys from Hell",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730ce52f4ba340a1e459e6a978",
+      "uri": "spotify:track:2SgbR6ttzoNlCRGQOKjrop",
+      "duration_ms": 243533
+    },
+    {
+      "played_at": "2026-12-19T17:16:06.543Z",
+      "name": "サスケ～運命～",
+      "artists": [
+        "MUSASHI PROJECT"
+      ],
+      "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
+      "uri": "spotify:track:0yiLz6MhHdCU1QEyc9zo4l",
+      "duration_ms": 136546
+    },
+    {
+      "played_at": "2026-12-19T18:58:21.545Z",
+      "name": "Die Walküre, Act III: Ride of the Valkyries",
+      "artists": [
+        "Richard Wagner",
+        "Budapest Symphony Orchestra",
+        "György Lehel"
+      ],
+      "album": "Wagner, R.: Orchestral Music From Operas",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738ed58e947731b76b2e5dbbae",
+      "uri": "spotify:track:0WHS6qbZ8EGIChqIejJph1",
+      "duration_ms": 325000
+    },
+    {
+      "played_at": "2026-12-19T19:57:52.326Z",
+      "name": "サバイバル試験",
+      "artists": [
+        "Toshio Masuda"
+      ],
+      "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
+      "uri": "spotify:track:1lgMmr3g9508sArzW63EyH",
+      "duration_ms": 104866
+    },
+    {
+      "played_at": "2026-12-19T19:59:37.734Z",
+      "name": "サバイバル試験",
+      "artists": [
+        "Toshio Masuda"
+      ],
+      "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
+      "uri": "spotify:track:1lgMmr3g9508sArzW63EyH",
+      "duration_ms": 104866
+    },
+    {
+      "played_at": "2026-12-19T20:01:23.067Z",
+      "name": "サバイバル試験",
+      "artists": [
+        "Toshio Masuda"
+      ],
+      "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
+      "uri": "spotify:track:1lgMmr3g9508sArzW63EyH",
+      "duration_ms": 104866
+    },
+    {
+      "played_at": "2026-12-19T20:03:08.376Z",
+      "name": "サバイバル試験",
+      "artists": [
+        "Toshio Masuda"
+      ],
+      "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
+      "uri": "spotify:track:1lgMmr3g9508sArzW63EyH",
+      "duration_ms": 104866
+    },
+    {
+      "played_at": "2026-12-19T20:07:13.819Z",
+      "name": "サスケ～運命～",
+      "artists": [
+        "MUSASHI PROJECT"
+      ],
+      "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
+      "uri": "spotify:track:0yiLz6MhHdCU1QEyc9zo4l",
+      "duration_ms": 136546
+    },
+    {
+      "played_at": "2026-12-19T20:10:53.513Z",
+      "name": "試練",
+      "artists": [
+        "Yasuharu Takanashi",
+        "YAIBA"
+      ],
+      "album": "NARUTO-ナルト- 疾風伝　オリジナル・サウンドトラック Ⅱ",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f9f0edfe58bbb6e3c44e574f",
+      "uri": "spotify:track:132tA4wNQIihOaINm3nl7d",
+      "duration_ms": 91760
+    },
+    {
+      "played_at": "2026-12-19T20:13:32.232Z",
+      "name": "試練",
+      "artists": [
+        "Yasuharu Takanashi",
+        "YAIBA"
+      ],
+      "album": "NARUTO-ナルト- 疾風伝　オリジナル・サウンドトラック Ⅱ",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f9f0edfe58bbb6e3c44e574f",
+      "uri": "spotify:track:132tA4wNQIihOaINm3nl7d",
+      "duration_ms": 91760
+    },
+    {
+      "played_at": "2026-12-19T20:15:04.527Z",
+      "name": "試練",
+      "artists": [
+        "Yasuharu Takanashi",
+        "YAIBA"
+      ],
+      "album": "NARUTO-ナルト- 疾風伝　オリジナル・サウンドトラック Ⅱ",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f9f0edfe58bbb6e3c44e574f",
+      "uri": "spotify:track:132tA4wNQIihOaINm3nl7d",
+      "duration_ms": 91760
+    },
+    {
+      "played_at": "2026-12-19T20:16:36.729Z",
+      "name": "試練",
+      "artists": [
+        "Yasuharu Takanashi",
+        "YAIBA"
+      ],
+      "album": "NARUTO-ナルト- 疾風伝　オリジナル・サウンドトラック Ⅱ",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f9f0edfe58bbb6e3c44e574f",
+      "uri": "spotify:track:132tA4wNQIihOaINm3nl7d",
+      "duration_ms": 91760
     }
   ]
 }
