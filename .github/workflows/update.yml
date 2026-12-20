@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    outputs:
+      refresh: ${{ steps.refresh.outcome }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -29,8 +31,9 @@ jobs:
           cache: npm
       - run: npm ci
 
-      # Pull fresh data. continue-on-error so the site still deploys with sample
-      # data before the Spotify secrets are configured.
+      # Pull fresh data. continue-on-error so the site still deploys (with sample
+      # data before the Spotify secrets are configured, or the previous data if
+      # the token stops working); the refresh-check job then fails the run.
       - name: Refresh Spotify data
         id: refresh
         continue-on-error: true
@@ -39,12 +42,6 @@ jobs:
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
           SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
         run: node scripts/fetch.mjs
-
-      # Surface a swallowed refresh failure (e.g. an expired token) instead of
-      # silently redeploying stale or sample data with a green check.
-      - name: Warn if refresh failed
-        if: steps.refresh.outcome == 'failure'
-        run: echo "::warning title=Spotify refresh failed::scripts/fetch.mjs did not succeed; deploying with the previous data. Check the secrets and refresh token."
 
       # Persist refreshed data so the recently-played log accumulates over time.
       # Rebase before pushing and retry so a concurrent push does not silently
@@ -87,3 +84,15 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # A failed refresh (e.g. a revoked or expired token) still deploys the previous
+  # data above, then turns the run red here so GitHub notifies the repo owner.
+  refresh-check:
+    needs: [build, deploy]
+    if: needs.build.outputs.refresh == 'failure'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fail the run because the Spotify refresh failed
+        run: |
+          echo "::error title=Spotify refresh failed::The site kept its previous data. Re-authorize Spotify and update the SPOTIFY_REFRESH_TOKEN secret."
+          exit 1
