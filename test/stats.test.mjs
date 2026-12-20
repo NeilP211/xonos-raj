@@ -58,3 +58,18 @@ test('dailyCounts fills days with no plays with zero', () => {
   assert.equal(days[1].ms, new Date(2026, 5, 4).getTime())
   assert.deepEqual(dailyCounts([]), [])
 })
+
+test('dailyCounts keeps later days where midnight is skipped for daylight saving', () => {
+  const saved = process.env.TZ
+  process.env.TZ = 'America/Santiago' // clocks jump from 00:00 to 01:00 on 2026-09-06
+  try {
+    const days = dailyCounts([at(2026, 8, 5, 12), at(2026, 8, 7, 12), at(2026, 8, 8, 12)])
+    assert.deepEqual(
+      days.map((d) => d.plays),
+      [1, 0, 1, 1]
+    )
+  } finally {
+    if (saved === undefined) delete process.env.TZ
+    else process.env.TZ = saved
+  }
+})

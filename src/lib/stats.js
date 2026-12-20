@@ -76,10 +76,15 @@ export function dailyCounts(plays) {
   }
   if (!map.size) return []
   const keys = [...map.keys()]
+  const first = new Date(Math.min(...keys))
   const last = Math.max(...keys)
   const out = []
-  for (let d = new Date(Math.min(...keys)); d.getTime() <= last; d.setDate(d.getDate() + 1)) {
-    out.push({ ms: d.getTime(), plays: map.get(d.getTime()) || 0 })
+  // Build each day from its calendar date instead of stepping the previous one, so a
+  // time zone that skips midnight for daylight saving cannot shift the later days.
+  for (let i = 0; ; i++) {
+    const ms = new Date(first.getFullYear(), first.getMonth(), first.getDate() + i).getTime()
+    if (ms > last) break
+    out.push({ ms, plays: map.get(ms) || 0 })
   }
   return out
 }
