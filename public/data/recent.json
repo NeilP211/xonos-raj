@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-19T23:40:35.849Z",
+  "updated_at": "2026-12-20T03:09:30.279Z",
   "plays": [
-    {
-      "played_at": "2026-10-09T18:35:07.416Z",
-      "name": "Don't Dream It's Over",
-      "artists": [
-        "Crowded House"
-      ],
-      "album": "Crowded House",
-      "image": "https://i.scdn.co/image/ab67616d0000b2733ce3e2272e25916844f10d86",
-      "uri": "spotify:track:7G7tgVYORlDuVprcYHuFJh",
-      "duration_ms": 236933
-    },
     {
       "played_at": "2026-10-09T18:40:09.701Z",
       "name": "A New Kind Of Love - Demo",
@@ -22851,6 +22840,17 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273b414c63fb435b622238c15ed",
       "uri": "spotify:track:05RgAMGypEvqhNs5hPCbMS",
       "duration_ms": 210226
+    },
+    {
+      "played_at": "2026-12-20T00:07:47.600Z",
+      "name": "Everybody Wants To Rule The World",
+      "artists": [
+        "Tears For Fears"
+      ],
+      "album": "Songs From The Big Chair (Super Deluxe Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b27322463d6939fec9e17b2a6235",
+      "uri": "spotify:track:4RvWPyQ5RL0ao9LPZeSouE",
+      "duration_ms": 251488
     }
   ]
 }
