@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { LineChart, Line, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid } from 'recharts'
 import { DOW } from '../lib/format'
-import { cellPlays } from '../lib/stats'
+import { cellPlays, dailyCounts } from '../lib/stats'
 import Thumb from './Thumb'
 import Empty from './Empty'
 
@@ -9,21 +9,16 @@ import Empty from './Empty'
 // accumulating recently-played log. Uses the viewer's local time zone.
 function buildPulse(plays) {
   const grid = Array.from({ length: 7 }, () => new Array(24).fill(0))
-  const dayMap = new Map()
   for (const p of plays) {
     const d = new Date(p.played_at)
     if (Number.isNaN(d.getTime())) continue
     grid[d.getDay()][d.getHours()] += 1
-    const dayKey = new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime()
-    dayMap.set(dayKey, (dayMap.get(dayKey) || 0) + 1)
   }
   const max = Math.max(1, ...grid.flat())
-  const series = [...dayMap.entries()]
-    .sort((a, b) => a[0] - b[0])
-    .map(([ms, count]) => ({
-      day: new Date(ms).toLocaleDateString('en-US', { month: 'numeric', day: 'numeric' }),
-      plays: count,
-    }))
+  const series = dailyCounts(plays).map(({ ms, plays: count }) => ({
+    day: new Date(ms).toLocaleDateString('en-US', { month: 'numeric', day: 'numeric' }),
+    plays: count,
+  }))
   return { grid, max, series }
 }
 

@@ -63,3 +63,23 @@ export function cellPlays(plays, dow, hour) {
   }
   return [...map.values()].sort((a, b) => b.count - a.count)
 }
+
+// Plays per local calendar day, oldest first, from the first to the last day with
+// plays. Days with no plays are included as 0 so a trend line does not skip them.
+export function dailyCounts(plays) {
+  const map = new Map()
+  for (const p of plays || []) {
+    const d = new Date(p.played_at)
+    if (Number.isNaN(d.getTime())) continue
+    const key = new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime()
+    map.set(key, (map.get(key) || 0) + 1)
+  }
+  if (!map.size) return []
+  const keys = [...map.keys()]
+  const last = Math.max(...keys)
+  const out = []
+  for (let d = new Date(Math.min(...keys)); d.getTime() <= last; d.setDate(d.getDate() + 1)) {
+    out.push({ ms: d.getTime(), plays: map.get(d.getTime()) || 0 })
+  }
+  return out
+}

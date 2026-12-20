@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { playsInRange, monthsWithData, monthRange, topTrackByPlays, cellPlays } from '../src/lib/stats.js'
+import { playsInRange, monthsWithData, monthRange, topTrackByPlays, cellPlays, dailyCounts } from '../src/lib/stats.js'
 
 // Use explicit local-time constructs so the test is timezone-independent.
 function at(y, mo, d, h) {
@@ -47,4 +47,14 @@ test('ignores unparseable timestamps', () => {
   const bad = [{ played_at: 'nonsense', name: 'x', artists: [] }]
   assert.equal(playsInRange(bad, null, null).length, 0)
   assert.equal(monthsWithData(bad).length, 0)
+})
+
+test('dailyCounts fills days with no plays with zero', () => {
+  const days = dailyCounts([at(2026, 5, 3, 9), at(2026, 5, 3, 14), at(2026, 5, 6, 8)])
+  assert.deepEqual(
+    days.map((d) => d.plays),
+    [2, 0, 0, 1]
+  )
+  assert.equal(days[1].ms, new Date(2026, 5, 4).getTime())
+  assert.deepEqual(dailyCounts([]), [])
 })
