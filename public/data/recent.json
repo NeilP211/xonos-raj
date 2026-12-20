@@ -1,52 +1,6 @@
 {
-  "updated_at": "2026-12-20T16:37:54.804Z",
+  "updated_at": "2026-12-20T20:58:43.111Z",
   "plays": [
-    {
-      "played_at": "2026-10-09T18:40:09.701Z",
-      "name": "A New Kind Of Love - Demo",
-      "artists": [
-        "Frou Frou",
-        "Imogen Heap",
-        "Guy Sigsworth"
-      ],
-      "album": "A New Kind Of Love (Demo)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d5f3de2d6bacdfe22f1f0d52",
-      "uri": "spotify:track:3fuyYaLhZ2RoP9eWpvfP1H",
-      "duration_ms": 259071
-    },
-    {
-      "played_at": "2026-10-09T18:44:35.126Z",
-      "name": "7 Summers",
-      "artists": [
-        "Morgan Wallen"
-      ],
-      "album": "Dangerous: The Double Album",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d11e2e1e9a84f6fbf864536d",
-      "uri": "spotify:track:58FbmtiyAlFBqFr8EorsSr",
-      "duration_ms": 210506
-    },
-    {
-      "played_at": "2026-10-10T17:12:19.881Z",
-      "name": "7 Summers",
-      "artists": [
-        "Morgan Wallen"
-      ],
-      "album": "Dangerous: The Double Album",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d11e2e1e9a84f6fbf864536d",
-      "uri": "spotify:track:58FbmtiyAlFBqFr8EorsSr",
-      "duration_ms": 210506
-    },
-    {
-      "played_at": "2026-10-10T17:15:20.993Z",
-      "name": "Falling Behind",
-      "artists": [
-        "Laufey"
-      ],
-      "album": "Everything I Know About Love",
-      "image": "https://i.scdn.co/image/ab67616d0000b27348341e864d4b4881f56f01b4",
-      "uri": "spotify:track:4KGGeE7RJsgLNZmnxGFlOj",
-      "duration_ms": 173640
-    },
     {
       "played_at": "2026-10-10T17:19:42.690Z",
       "name": "CORONA CHRONICLES (feat. Seiji Oda)",
@@ -22851,6 +22805,51 @@
       "image": "https://i.scdn.co/image/ab67616d0000b27322463d6939fec9e17b2a6235",
       "uri": "spotify:track:4RvWPyQ5RL0ao9LPZeSouE",
       "duration_ms": 251488
+    },
+    {
+      "played_at": "2026-12-20T20:16:18.287Z",
+      "name": "対峙",
+      "artists": [
+        "Toshio Masuda"
+      ],
+      "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
+      "uri": "spotify:track:79ptkzszTGY2idfmaz9cxZ",
+      "duration_ms": 117720
+    },
+    {
+      "played_at": "2026-12-20T20:19:31.587Z",
+      "name": "重は激",
+      "artists": [
+        "MUSASHI PROJECT"
+      ],
+      "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅲ",
+      "image": "https://i.scdn.co/image/ab67616d0000b2737b3374e8abec5bc030466572",
+      "uri": "spotify:track:2qcN1sDmlDGHQpJ265OHVm",
+      "duration_ms": 192786
+    },
+    {
+      "played_at": "2026-12-20T20:24:12.978Z",
+      "name": "サスケのテーマ",
+      "artists": [
+        "Toshio Masuda"
+      ],
+      "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
+      "uri": "spotify:track:3EJhFCuGZf23tMqhMQeLNL",
+      "duration_ms": 111120
+    },
+    {
+      "played_at": "2026-12-20T20:25:45.280Z",
+      "name": "試練",
+      "artists": [
+        "Yasuharu Takanashi",
+        "YAIBA"
+      ],
+      "album": "NARUTO-ナルト- 疾風伝　オリジナル・サウンドトラック Ⅱ",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f9f0edfe58bbb6e3c44e574f",
+      "uri": "spotify:track:132tA4wNQIihOaINm3nl7d",
+      "duration_ms": 91760
     }
   ]
 }

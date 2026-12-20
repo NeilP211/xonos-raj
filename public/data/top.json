@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T16:37:54.740Z",
+  "generated_at": "2026-12-20T20:58:42.988Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -2724,6 +2724,14 @@
         },
         {
           "rank": 22,
+          "name": "Toshio Masuda",
+          "image": "https://i.scdn.co/image/ab6761610000e5eba497ff569ac0bb5ab6fa023d",
+          "genres": [],
+          "uri": "spotify:artist:78JmbZfna6DOfhSoxccZZw",
+          "url": "https://open.spotify.com/artist/78JmbZfna6DOfhSoxccZZw"
+        },
+        {
+          "rank": 23,
           "name": "Van Halen",
           "image": "https://i.scdn.co/image/ab6761610000e5ebd8475001d2700686e1008dfb",
           "genres": [],
@@ -2731,7 +2739,7 @@
           "url": "https://open.spotify.com/artist/2cnMpRsOVqtPMfq7YiFE6K"
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "Yasuharu Takanashi",
           "image": "https://i.scdn.co/image/ab6761610000e5eba6c9c7099223a976f96e4613",
           "genres": [],
@@ -2739,7 +2747,7 @@
           "url": "https://open.spotify.com/artist/64mecceQewFCKwCK6JBW0o"
         },
         {
-          "rank": 24,
+          "rank": 25,
           "name": "Engelbert Humperdinck",
           "image": "https://i.scdn.co/image/ab6761610000e5eb0f3aa6415854de11e7d9c532",
           "genres": [],
@@ -2747,7 +2755,7 @@
           "url": "https://open.spotify.com/artist/17XXKfRBMCWvLrqGoNkJXm"
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "Slipknot",
           "image": "https://i.scdn.co/image/ab6761610000e5ebf5bd8b1496eb4fb7ca5031ad",
           "genres": [],
@@ -2755,20 +2763,12 @@
           "url": "https://open.spotify.com/artist/05fG473iIaoy82BF1aGhL8"
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "Robin Gan",
           "image": "https://i.scdn.co/image/ab6761610000e5ebf09cf91f17f33c04bb384a41",
           "genres": [],
           "uri": "spotify:artist:7dsKwts1pqLagD1gyHNCjL",
           "url": "https://open.spotify.com/artist/7dsKwts1pqLagD1gyHNCjL"
-        },
-        {
-          "rank": 27,
-          "name": "Toshio Masuda",
-          "image": "https://i.scdn.co/image/ab6761610000e5eba497ff569ac0bb5ab6fa023d",
-          "genres": [],
-          "uri": "spotify:artist:78JmbZfna6DOfhSoxccZZw",
-          "url": "https://open.spotify.com/artist/78JmbZfna6DOfhSoxccZZw"
         },
         {
           "rank": 28,
@@ -2948,11 +2948,11 @@
         },
         {
           "rank": 50,
-          "name": "Crowbar",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb7541a50126cf83b140f44d00",
+          "name": "MUSASHI PROJECT",
+          "image": "https://i.scdn.co/image/ab67616d0000b2736d1c1a631e1b46ccc32eaee2",
           "genres": [],
-          "uri": "spotify:artist:3xtIpqzIOfQUxKce8BU4Ka",
-          "url": "https://open.spotify.com/artist/3xtIpqzIOfQUxKce8BU4Ka"
+          "uri": "spotify:artist:1HNngbrg0LENVuq56iQo0m",
+          "url": "https://open.spotify.com/artist/1HNngbrg0LENVuq56iQo0m"
         }
       ]
     }
