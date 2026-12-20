@@ -112,7 +112,7 @@ export default function ListeningPulse({ recent }) {
 
       <div style={{ height: 16 }} />
       <ResponsiveContainer width="100%" height={150}>
-        <LineChart data={series} margin={{ left: -18, right: 8, top: 8, bottom: 0 }}>
+        <LineChart data={series} margin={{ left: 0, right: 8, top: 8, bottom: 0 }}>
           <CartesianGrid stroke="#1f1f1f" vertical={false} />
           <XAxis dataKey="day" tick={{ fill: '#707070', fontSize: 11 }} axisLine={false} tickLine={false} />
           <YAxis allowDecimals={false} tick={{ fill: '#707070', fontSize: 11 }} axisLine={false} tickLine={false} width={32} />
