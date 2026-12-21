@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:58:11.606Z",
+  "generated_at": "2026-12-21T20:40:42.707Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -164,18 +164,6 @@
         },
         {
           "rank": 14,
-          "name": "Destination Unknown - From \"Top Gun\" Original Soundtrack",
-          "artists": [
-            "Marietta Waters"
-          ],
-          "album": "TOP GUN/SOUNDTRACK",
-          "image": "https://i.scdn.co/image/ab67616d0000b27354c5478cbb4de237fecf5e54",
-          "uri": "spotify:track:2joErlW4ikQCOYgG6xm8By",
-          "url": "https://open.spotify.com/track/2joErlW4ikQCOYgG6xm8By",
-          "duration_ms": 224666
-        },
-        {
-          "rank": 15,
           "name": "Yung Nigga Shit",
           "artists": [
             "2wo2imes",
@@ -188,7 +176,7 @@
           "duration_ms": 135510
         },
         {
-          "rank": 16,
+          "rank": 15,
           "name": "Holy Wars...The Punishment Due - 2004 Remix",
           "artists": [
             "Megadeth"
@@ -200,7 +188,43 @@
           "duration_ms": 392600
         },
         {
+          "rank": 16,
+          "name": "Armed And Dangerous",
+          "artists": [
+            "Juice WRLD"
+          ],
+          "album": "Goodbye & Good Riddance",
+          "image": "https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4",
+          "uri": "spotify:track:5wujBwqG7INdStqGd4tRMX",
+          "url": "https://open.spotify.com/track/5wujBwqG7INdStqGd4tRMX",
+          "duration_ms": 169999
+        },
+        {
           "rank": 17,
+          "name": "サスケのテーマ",
+          "artists": [
+            "Toshio Masuda"
+          ],
+          "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
+          "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
+          "uri": "spotify:track:3EJhFCuGZf23tMqhMQeLNL",
+          "url": "https://open.spotify.com/track/3EJhFCuGZf23tMqhMQeLNL",
+          "duration_ms": 111120
+        },
+        {
+          "rank": 18,
+          "name": "Destination Unknown - From \"Top Gun\" Original Soundtrack",
+          "artists": [
+            "Marietta Waters"
+          ],
+          "album": "TOP GUN/SOUNDTRACK",
+          "image": "https://i.scdn.co/image/ab67616d0000b27354c5478cbb4de237fecf5e54",
+          "uri": "spotify:track:2joErlW4ikQCOYgG6xm8By",
+          "url": "https://open.spotify.com/track/2joErlW4ikQCOYgG6xm8By",
+          "duration_ms": 224666
+        },
+        {
+          "rank": 19,
           "name": "Bands (feat. OhGeesy, Fenix Flexin & Master Kato)",
           "artists": [
             "Shoreline Mafia",
@@ -214,30 +238,6 @@
           "uri": "spotify:track:1n8wr8tRHs5jmBxNWXedcn",
           "url": "https://open.spotify.com/track/1n8wr8tRHs5jmBxNWXedcn",
           "duration_ms": 174335
-        },
-        {
-          "rank": 18,
-          "name": "サスケのテーマ",
-          "artists": [
-            "Toshio Masuda"
-          ],
-          "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
-          "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
-          "uri": "spotify:track:3EJhFCuGZf23tMqhMQeLNL",
-          "url": "https://open.spotify.com/track/3EJhFCuGZf23tMqhMQeLNL",
-          "duration_ms": 111120
-        },
-        {
-          "rank": 19,
-          "name": "Armed And Dangerous",
-          "artists": [
-            "Juice WRLD"
-          ],
-          "album": "Goodbye & Good Riddance",
-          "image": "https://i.scdn.co/image/ab67616d0000b273f7db43292a6a99b21b51d5b4",
-          "uri": "spotify:track:5wujBwqG7INdStqGd4tRMX",
-          "url": "https://open.spotify.com/track/5wujBwqG7INdStqGd4tRMX",
-          "duration_ms": 169999
         },
         {
           "rank": 20,
@@ -290,18 +290,6 @@
         },
         {
           "rank": 24,
-          "name": "Sultans Of Swing",
-          "artists": [
-            "Dire Straits"
-          ],
-          "album": "Dire Straits",
-          "image": "https://i.scdn.co/image/ab67616d0000b273b49d49cc95564aede7998bb8",
-          "uri": "spotify:track:37Tmv4NnfQeb0ZgUC4fOJj",
-          "url": "https://open.spotify.com/track/37Tmv4NnfQeb0ZgUC4fOJj",
-          "duration_ms": 348400
-        },
-        {
-          "rank": 25,
           "name": "Bands",
           "artists": [
             "Comethazine"
@@ -313,7 +301,7 @@
           "duration_ms": 98734
         },
         {
-          "rank": 26,
+          "rank": 25,
           "name": "対峙",
           "artists": [
             "Toshio Masuda"
@@ -325,7 +313,7 @@
           "duration_ms": 117720
         },
         {
-          "rank": 27,
+          "rank": 26,
           "name": "Return to Zero Возвращайся Beztebya - Super Slowed Reverb",
           "artists": [
             "Marc Acardipane",
@@ -339,7 +327,7 @@
           "duration_ms": 163200
         },
         {
-          "rank": 28,
+          "rank": 27,
           "name": "Jumpstyle Bootleg - Slowed",
           "artists": [
             "ilyhiryu"
@@ -351,7 +339,7 @@
           "duration_ms": 243855
         },
         {
-          "rank": 29,
+          "rank": 28,
           "name": "On tha linë",
           "artists": [
             "Yeat"
@@ -361,6 +349,18 @@
           "uri": "spotify:track:37nYSBS0MfRCm913QwCCYo",
           "url": "https://open.spotify.com/track/37nYSBS0MfRCm913QwCCYo",
           "duration_ms": 154786
+        },
+        {
+          "rank": 29,
+          "name": "Drip or Drown",
+          "artists": [
+            "Gunna"
+          ],
+          "album": "Drip or Drown",
+          "image": "https://i.scdn.co/image/ab67616d0000b273340cf6dc6c0118e1458ce308",
+          "uri": "spotify:track:6ZthdsKjWtiCxnxbhs74vF",
+          "url": "https://open.spotify.com/track/6ZthdsKjWtiCxnxbhs74vF",
+          "duration_ms": 126168
         },
         {
           "rank": 30,
@@ -412,19 +412,6 @@
         },
         {
           "rank": 34,
-          "name": "Definition",
-          "artists": [
-            "2wo2imes",
-            "Glokk40Spaz"
-          ],
-          "album": "Glokk Files",
-          "image": "https://i.scdn.co/image/ab67616d0000b273efd63eb1ebcac50669974463",
-          "uri": "spotify:track:08GNAA4fM4BEZ8yG9opdFy",
-          "url": "https://open.spotify.com/track/08GNAA4fM4BEZ8yG9opdFy",
-          "duration_ms": 162560
-        },
-        {
-          "rank": 35,
           "name": "Hardcore",
           "artists": [
             "Ken Carson"
@@ -436,7 +423,7 @@
           "duration_ms": 124567
         },
         {
-          "rank": 36,
+          "rank": 35,
           "name": "Faneto",
           "artists": [
             "Chief Keef"
@@ -448,7 +435,7 @@
           "duration_ms": 206654
         },
         {
-          "rank": 37,
+          "rank": 36,
           "name": "Pain Dweller",
           "artists": [
             "Doomsday"
@@ -458,6 +445,21 @@
           "uri": "spotify:track:1CWQcc7wMXtuqnpqVc9Tbx",
           "url": "https://open.spotify.com/track/1CWQcc7wMXtuqnpqVc9Tbx",
           "duration_ms": 246517
+        },
+        {
+          "rank": 37,
+          "name": "40 - Dj Ess Mix",
+          "artists": [
+            "evilgiane",
+            "xaviersobased",
+            "Nettspend",
+            "DJ Ess"
+          ],
+          "album": "40 (Dj Ess Mix)",
+          "image": "https://i.scdn.co/image/ab67616d0000b2732f9c9b0b2db022e06914155a",
+          "uri": "spotify:track:1Ik9cfzeFLGzGPr3g6G1jz",
+          "url": "https://open.spotify.com/track/1Ik9cfzeFLGzGPr3g6G1jz",
+          "duration_ms": 81658
         },
         {
           "rank": 38,
@@ -473,32 +475,18 @@
         },
         {
           "rank": 39,
-          "name": "Rich Nigga Shit (feat. Young Thug)",
+          "name": "Sultans Of Swing",
           "artists": [
-            "21 Savage",
-            "Metro Boomin",
-            "Young Thug"
+            "Dire Straits"
           ],
-          "album": "SAVAGE MODE II",
-          "image": "https://i.scdn.co/image/ab67616d0000b2736a7e6ceda5e779fbb6ec1ba8",
-          "uri": "spotify:track:3ruoIF2UnoXdzK8mR61ebq",
-          "url": "https://open.spotify.com/track/3ruoIF2UnoXdzK8mR61ebq",
-          "duration_ms": 190331
+          "album": "Dire Straits",
+          "image": "https://i.scdn.co/image/ab67616d0000b273b49d49cc95564aede7998bb8",
+          "uri": "spotify:track:37Tmv4NnfQeb0ZgUC4fOJj",
+          "url": "https://open.spotify.com/track/37Tmv4NnfQeb0ZgUC4fOJj",
+          "duration_ms": 348400
         },
         {
           "rank": 40,
-          "name": "Drip or Drown",
-          "artists": [
-            "Gunna"
-          ],
-          "album": "Drip or Drown",
-          "image": "https://i.scdn.co/image/ab67616d0000b273340cf6dc6c0118e1458ce308",
-          "uri": "spotify:track:6ZthdsKjWtiCxnxbhs74vF",
-          "url": "https://open.spotify.com/track/6ZthdsKjWtiCxnxbhs74vF",
-          "duration_ms": 126168
-        },
-        {
-          "rank": 41,
           "name": "Breathe (In the Air)",
           "artists": [
             "Pink Floyd"
@@ -510,7 +498,7 @@
           "duration_ms": 169560
         },
         {
-          "rank": 42,
+          "rank": 41,
           "name": "Flight's Booked",
           "artists": [
             "Drake"
@@ -522,7 +510,7 @@
           "duration_ms": 254407
         },
         {
-          "rank": 43,
+          "rank": 42,
           "name": "Free Bird",
           "artists": [
             "Lynyrd Skynyrd"
@@ -534,7 +522,7 @@
           "duration_ms": 547106
         },
         {
-          "rank": 44,
+          "rank": 43,
           "name": "Ski",
           "artists": [
             "Young Stoner Life",
@@ -548,7 +536,7 @@
           "duration_ms": 152333
         },
         {
-          "rank": 45,
+          "rank": 44,
           "name": "Loving Machine",
           "artists": [
             "TV Girl"
@@ -560,7 +548,7 @@
           "duration_ms": 227000
         },
         {
-          "rank": 46,
+          "rank": 45,
           "name": "FREAK (Hardstyle) - Ultra Slowed",
           "artists": [
             "Fyex",
@@ -574,7 +562,7 @@
           "duration_ms": 187581
         },
         {
-          "rank": 47,
+          "rank": 46,
           "name": "Holier Than Thou - Remastered 2021",
           "artists": [
             "Metallica"
@@ -586,7 +574,7 @@
           "duration_ms": 227573
         },
         {
-          "rank": 48,
+          "rank": 47,
           "name": "ICEWHORE! SLOWED",
           "artists": [
             "Lumi Athena"
@@ -598,33 +586,42 @@
           "duration_ms": 123062
         },
         {
-          "rank": 49,
-          "name": "Work",
+          "rank": 48,
+          "name": "Moonlight on the River",
           "artists": [
-            "Shoreline Mafia",
-            "OHGEESY",
-            "Fenix Flexin"
+            "Mac DeMarco"
           ],
-          "album": "Work",
-          "image": "https://i.scdn.co/image/ab67616d0000b273d640d0a07c0630bd36fe59c5",
-          "uri": "spotify:track:0qtj507DWXEbfJpIxAMtB9",
-          "url": "https://open.spotify.com/track/0qtj507DWXEbfJpIxAMtB9",
-          "duration_ms": 135861
+          "album": "This Old Dog",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733f7561fb0914fb1f5f101f0a",
+          "uri": "spotify:track:2OXn0rzeFW9h2BUViGlW3A",
+          "url": "https://open.spotify.com/track/2OXn0rzeFW9h2BUViGlW3A",
+          "duration_ms": 422613
+        },
+        {
+          "rank": 49,
+          "name": "Psychosocial",
+          "artists": [
+            "Slipknot"
+          ],
+          "album": "All Hope Is Gone (10th Anniversary)",
+          "image": "https://i.scdn.co/image/ab67616d0000b273e7fbc0883149094912559f2c",
+          "uri": "spotify:track:3RAFcUBrCNaboRXoP3S5t1",
+          "url": "https://open.spotify.com/track/3RAFcUBrCNaboRXoP3S5t1",
+          "duration_ms": 284120
         },
         {
           "rank": 50,
-          "name": "40 - Dj Ess Mix",
+          "name": "Rich Nigga Shit (feat. Young Thug)",
           "artists": [
-            "evilgiane",
-            "xaviersobased",
-            "Nettspend",
-            "DJ Ess"
+            "21 Savage",
+            "Metro Boomin",
+            "Young Thug"
           ],
-          "album": "40 (Dj Ess Mix)",
-          "image": "https://i.scdn.co/image/ab67616d0000b2732f9c9b0b2db022e06914155a",
-          "uri": "spotify:track:1Ik9cfzeFLGzGPr3g6G1jz",
-          "url": "https://open.spotify.com/track/1Ik9cfzeFLGzGPr3g6G1jz",
-          "duration_ms": 81658
+          "album": "SAVAGE MODE II",
+          "image": "https://i.scdn.co/image/ab67616d0000b2736a7e6ceda5e779fbb6ec1ba8",
+          "uri": "spotify:track:3ruoIF2UnoXdzK8mR61ebq",
+          "url": "https://open.spotify.com/track/3ruoIF2UnoXdzK8mR61ebq",
+          "duration_ms": 190331
         }
       ],
       "artists": [
@@ -654,11 +651,11 @@
         },
         {
           "rank": 4,
-          "name": "Shoreline Mafia",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb0e61917e00b5ca7882477c1c",
+          "name": "Playboi Carti",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebba50ca67ffc3097f6ea1710a",
           "genres": [],
-          "uri": "spotify:artist:4tYSBptyGeVyZsk8JC4JHZ",
-          "url": "https://open.spotify.com/artist/4tYSBptyGeVyZsk8JC4JHZ"
+          "uri": "spotify:artist:699OTQXzgjhIYAHMy9RyPD",
+          "url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
         },
         {
           "rank": 5,
@@ -670,11 +667,11 @@
         },
         {
           "rank": 6,
-          "name": "Playboi Carti",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebba50ca67ffc3097f6ea1710a",
+          "name": "Shoreline Mafia",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb0e61917e00b5ca7882477c1c",
           "genres": [],
-          "uri": "spotify:artist:699OTQXzgjhIYAHMy9RyPD",
-          "url": "https://open.spotify.com/artist/699OTQXzgjhIYAHMy9RyPD"
+          "uri": "spotify:artist:4tYSBptyGeVyZsk8JC4JHZ",
+          "url": "https://open.spotify.com/artist/4tYSBptyGeVyZsk8JC4JHZ"
         },
         {
           "rank": 7,
@@ -702,19 +699,19 @@
         },
         {
           "rank": 10,
-          "name": "Drake",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
-          "genres": [],
-          "uri": "spotify:artist:3TVXtAsR1Inumwj472S9r4",
-          "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
-        },
-        {
-          "rank": 11,
           "name": "MUSASHI PROJECT",
           "image": "https://i.scdn.co/image/ab67616d0000b2736d1c1a631e1b46ccc32eaee2",
           "genres": [],
           "uri": "spotify:artist:1HNngbrg0LENVuq56iQo0m",
           "url": "https://open.spotify.com/artist/1HNngbrg0LENVuq56iQo0m"
+        },
+        {
+          "rank": 11,
+          "name": "Drake",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb4293385d324db8558179afd9",
+          "genres": [],
+          "uri": "spotify:artist:3TVXtAsR1Inumwj472S9r4",
+          "url": "https://open.spotify.com/artist/3TVXtAsR1Inumwj472S9r4"
         },
         {
           "rank": 12,
@@ -830,19 +827,19 @@
         },
         {
           "rank": 26,
-          "name": "Calvin Harris",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb8ebba5e60113b48de8c11f6b",
-          "genres": [],
-          "uri": "spotify:artist:7CajNmpbOovFoOoasH2HaY",
-          "url": "https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY"
-        },
-        {
-          "rank": 27,
           "name": "Nirvana",
           "image": "https://i.scdn.co/image/84282c28d851a700132356381fcfbadc67ff498b",
           "genres": [],
           "uri": "spotify:artist:6olE6TJLqED3rqDCT0FyPh",
           "url": "https://open.spotify.com/artist/6olE6TJLqED3rqDCT0FyPh"
+        },
+        {
+          "rank": 27,
+          "name": "Calvin Harris",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb8ebba5e60113b48de8c11f6b",
+          "genres": [],
+          "uri": "spotify:artist:7CajNmpbOovFoOoasH2HaY",
+          "url": "https://open.spotify.com/artist/7CajNmpbOovFoOoasH2HaY"
         },
         {
           "rank": 28,
@@ -2220,6 +2217,18 @@
         },
         {
           "rank": 24,
+          "name": "Drip or Drown",
+          "artists": [
+            "Gunna"
+          ],
+          "album": "Drip or Drown",
+          "image": "https://i.scdn.co/image/ab67616d0000b273340cf6dc6c0118e1458ce308",
+          "uri": "spotify:track:6ZthdsKjWtiCxnxbhs74vF",
+          "url": "https://open.spotify.com/track/6ZthdsKjWtiCxnxbhs74vF",
+          "duration_ms": 126168
+        },
+        {
+          "rank": 25,
           "name": "Tree On The Hill (Lunch Break Freestyle)",
           "artists": [
             "Lyrical Lemonade",
@@ -2232,7 +2241,7 @@
           "duration_ms": 100871
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "#CERTIFIED (feat. DJ Ess) - DJ Ess Mixx",
           "artists": [
             "BabyTron",
@@ -2243,18 +2252,6 @@
           "uri": "spotify:track:2QxYsn2ygOrfJ70JItrlCO",
           "url": "https://open.spotify.com/track/2QxYsn2ygOrfJ70JItrlCO",
           "duration_ms": 122012
-        },
-        {
-          "rank": 26,
-          "name": "Drip or Drown",
-          "artists": [
-            "Gunna"
-          ],
-          "album": "Drip or Drown",
-          "image": "https://i.scdn.co/image/ab67616d0000b273340cf6dc6c0118e1458ce308",
-          "uri": "spotify:track:6ZthdsKjWtiCxnxbhs74vF",
-          "url": "https://open.spotify.com/track/6ZthdsKjWtiCxnxbhs74vF",
-          "duration_ms": 126168
         },
         {
           "rank": 27,
