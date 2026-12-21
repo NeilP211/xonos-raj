@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:58:42.988Z",
+  "generated_at": "2026-12-21T00:14:53.831Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -217,6 +217,18 @@
         },
         {
           "rank": 18,
+          "name": "サスケのテーマ",
+          "artists": [
+            "Toshio Masuda"
+          ],
+          "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
+          "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
+          "uri": "spotify:track:3EJhFCuGZf23tMqhMQeLNL",
+          "url": "https://open.spotify.com/track/3EJhFCuGZf23tMqhMQeLNL",
+          "duration_ms": 111120
+        },
+        {
+          "rank": 19,
           "name": "Armed And Dangerous",
           "artists": [
             "Juice WRLD"
@@ -228,7 +240,7 @@
           "duration_ms": 169999
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "U could tëll",
           "artists": [
             "Yeat"
@@ -240,7 +252,7 @@
           "duration_ms": 148793
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "ss",
           "artists": [
             "Ken Carson"
@@ -252,7 +264,7 @@
           "duration_ms": 184375
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "P4RTY G1RL",
           "artists": [
             "Boy Fantasy",
@@ -265,7 +277,7 @@
           "duration_ms": 131552
         },
         {
-          "rank": 22,
+          "rank": 23,
           "name": "Rosemary",
           "artists": [
             "Deftones"
@@ -277,7 +289,7 @@
           "duration_ms": 413346
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "Sultans Of Swing",
           "artists": [
             "Dire Straits"
@@ -289,7 +301,7 @@
           "duration_ms": 348400
         },
         {
-          "rank": 24,
+          "rank": 25,
           "name": "Bands",
           "artists": [
             "Comethazine"
@@ -299,18 +311,6 @@
           "uri": "spotify:track:4p55EkzkGnWmLYDiNXc14t",
           "url": "https://open.spotify.com/track/4p55EkzkGnWmLYDiNXc14t",
           "duration_ms": 98734
-        },
-        {
-          "rank": 25,
-          "name": "サスケのテーマ",
-          "artists": [
-            "Toshio Masuda"
-          ],
-          "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅱ",
-          "image": "https://i.scdn.co/image/ab67616d0000b2738fc8a433553d6586f75d7dc1",
-          "uri": "spotify:track:3EJhFCuGZf23tMqhMQeLNL",
-          "url": "https://open.spotify.com/track/3EJhFCuGZf23tMqhMQeLNL",
-          "duration_ms": 111120
         },
         {
           "rank": 26,
@@ -710,6 +710,14 @@
         },
         {
           "rank": 11,
+          "name": "MUSASHI PROJECT",
+          "image": "https://i.scdn.co/image/ab67616d0000b2736d1c1a631e1b46ccc32eaee2",
+          "genres": [],
+          "uri": "spotify:artist:1HNngbrg0LENVuq56iQo0m",
+          "url": "https://open.spotify.com/artist/1HNngbrg0LENVuq56iQo0m"
+        },
+        {
+          "rank": 12,
           "name": "Pantera",
           "image": "https://i.scdn.co/image/ab6761610000e5ebe21999c0102c240bdf094d9b",
           "genres": [],
@@ -717,7 +725,7 @@
           "url": "https://open.spotify.com/artist/14pVkFUHDL207LzLHtSA18"
         },
         {
-          "rank": 12,
+          "rank": 13,
           "name": "Chief Keef",
           "image": "https://i.scdn.co/image/ab6761610000e5ebe816aaf5f96c04fdfa8fadc7",
           "genres": [],
@@ -725,7 +733,7 @@
           "url": "https://open.spotify.com/artist/15iVAtD3s3FsQR4w1v6M0P"
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Tay-K",
           "image": "https://i.scdn.co/image/ab67616d0000b273fbfeb7ded12a79fbd98f99e8",
           "genres": [],
@@ -733,20 +741,12 @@
           "url": "https://open.spotify.com/artist/2ODbg2404zUzTi02qIPEjB"
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Korn",
           "image": "https://i.scdn.co/image/ab6761610000e5eb29af2ffb6f4ddd6324f878bc",
           "genres": [],
           "uri": "spotify:artist:3RNrq3jvMZxD9ZyoOZbQOD",
           "url": "https://open.spotify.com/artist/3RNrq3jvMZxD9ZyoOZbQOD"
-        },
-        {
-          "rank": 15,
-          "name": "MUSASHI PROJECT",
-          "image": "https://i.scdn.co/image/ab67616d0000b2736d1c1a631e1b46ccc32eaee2",
-          "genres": [],
-          "uri": "spotify:artist:1HNngbrg0LENVuq56iQo0m",
-          "url": "https://open.spotify.com/artist/1HNngbrg0LENVuq56iQo0m"
         },
         {
           "rank": 16,
