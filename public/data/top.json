@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T00:14:53.831Z",
+  "generated_at": "2026-12-21T09:58:11.606Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -1622,19 +1622,19 @@
         },
         {
           "rank": 15,
-          "name": "Gunna",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebb99bd0e431142f2919a58276",
-          "genres": [],
-          "uri": "spotify:artist:2hlmm7s2ICUX0LVIhVFlZQ",
-          "url": "https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ"
-        },
-        {
-          "rank": 16,
           "name": "Toshio Masuda",
           "image": "https://i.scdn.co/image/ab6761610000e5eba497ff569ac0bb5ab6fa023d",
           "genres": [],
           "uri": "spotify:artist:78JmbZfna6DOfhSoxccZZw",
           "url": "https://open.spotify.com/artist/78JmbZfna6DOfhSoxccZZw"
+        },
+        {
+          "rank": 16,
+          "name": "Gunna",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebb99bd0e431142f2919a58276",
+          "genres": [],
+          "uri": "spotify:artist:2hlmm7s2ICUX0LVIhVFlZQ",
+          "url": "https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ"
         },
         {
           "rank": 17,
@@ -1766,6 +1766,14 @@
         },
         {
           "rank": 33,
+          "name": "MUSASHI PROJECT",
+          "image": "https://i.scdn.co/image/ab67616d0000b2736d1c1a631e1b46ccc32eaee2",
+          "genres": [],
+          "uri": "spotify:artist:1HNngbrg0LENVuq56iQo0m",
+          "url": "https://open.spotify.com/artist/1HNngbrg0LENVuq56iQo0m"
+        },
+        {
+          "rank": 34,
           "name": "Bon Jovi",
           "image": "https://i.scdn.co/image/ab6761610000e5eb52aade0d2ea19706074da4b9",
           "genres": [],
@@ -1773,7 +1781,7 @@
           "url": "https://open.spotify.com/artist/58lV9VcRSjABbAbfWS6skp"
         },
         {
-          "rank": 34,
+          "rank": 35,
           "name": "Engelbert Humperdinck",
           "image": "https://i.scdn.co/image/ab6761610000e5eb0f3aa6415854de11e7d9c532",
           "genres": [],
@@ -1781,7 +1789,7 @@
           "url": "https://open.spotify.com/artist/17XXKfRBMCWvLrqGoNkJXm"
         },
         {
-          "rank": 35,
+          "rank": 36,
           "name": "Lil Uzi Vert",
           "image": "https://i.scdn.co/image/ab6761610000e5eb0eb7019b6bb9ce078a9ac03b",
           "genres": [],
@@ -1789,20 +1797,12 @@
           "url": "https://open.spotify.com/artist/4O15NlyKLIASxsJ0PrXPfz"
         },
         {
-          "rank": 36,
+          "rank": 37,
           "name": "Megadeth",
           "image": "https://i.scdn.co/image/ab6761610000e5ebd5233fdc8cad84de5b366f1b",
           "genres": [],
           "uri": "spotify:artist:1Yox196W7bzVNZI7RBaPnf",
           "url": "https://open.spotify.com/artist/1Yox196W7bzVNZI7RBaPnf"
-        },
-        {
-          "rank": 37,
-          "name": "MUSASHI PROJECT",
-          "image": "https://i.scdn.co/image/ab67616d0000b2736d1c1a631e1b46ccc32eaee2",
-          "genres": [],
-          "uri": "spotify:artist:1HNngbrg0LENVuq56iQo0m",
-          "url": "https://open.spotify.com/artist/1HNngbrg0LENVuq56iQo0m"
         },
         {
           "rank": 38,

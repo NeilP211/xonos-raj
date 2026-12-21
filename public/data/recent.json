@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-21T00:14:54.103Z",
+  "updated_at": "2026-12-21T09:58:11.693Z",
   "plays": [
-    {
-      "played_at": "2026-10-10T20:25:33.436Z",
-      "name": "fukumean",
-      "artists": [
-        "Gunna"
-      ],
-      "album": "a Gift & a Curse",
-      "image": "https://i.scdn.co/image/ab67616d0000b2731e0b04676fae1205f4853706",
-      "uri": "spotify:track:4rXLjWdF2ZZpXCVTfWcshS",
-      "duration_ms": 125040
-    },
     {
       "played_at": "2026-10-10T20:38:02.675Z",
       "name": "Just the Two of Us (feat. Bill Withers) - Edit",
@@ -22847,6 +22836,17 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2734303377cd849af873d4b1f0d",
       "uri": "spotify:track:6P7sJUzkFeLq9VOqJQSBFH",
       "duration_ms": 207272
+    },
+    {
+      "played_at": "2026-12-20T22:08:34.161Z",
+      "name": "On 2nite",
+      "artists": [
+        "Silva Bumpa"
+      ],
+      "album": "On 2nite",
+      "image": "https://i.scdn.co/image/ab67616d0000b273df5399677b85e9f581bb9833",
+      "uri": "spotify:track:2BoSbGSp2OaDBOx5NFHkrr",
+      "duration_ms": 158848
     }
   ]
 }
