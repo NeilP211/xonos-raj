@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-24T09:43:35.026Z",
+  "updated_at": "2026-12-24T18:10:16.037Z",
   "plays": [
-    {
-      "played_at": "2026-10-10T23:51:34.388Z",
-      "name": "Comatose",
-      "artists": [
-        "quannnic"
-      ],
-      "album": "Stepdream",
-      "image": "https://i.scdn.co/image/ab67616d0000b2735181758e4e5b59eaa050d473",
-      "uri": "spotify:track:7A2MVNMJbVMItIlhV8e8Vq",
-      "duration_ms": 228916
-    },
     {
       "played_at": "2026-10-10T23:54:06.080Z",
       "name": "M.... She Wrote",
@@ -22856,6 +22845,17 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273c918a500a7d16e0cc57bc068",
       "uri": "spotify:track:0tKGheuEeXHSDz55C35MpL",
       "duration_ms": 185000
+    },
+    {
+      "played_at": "2026-12-23T23:18:51.340Z",
+      "name": "Aria Math",
+      "artists": [
+        "C418"
+      ],
+      "album": "Minecraft - Volume Beta",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c918a500a7d16e0cc57bc068",
+      "uri": "spotify:track:6VK8OMA2FhX4KoS3QCH7rL",
+      "duration_ms": 310000
     }
   ]
 }
