@@ -1,54 +1,6 @@
 {
-  "updated_at": "2026-12-23T18:31:22.933Z",
+  "updated_at": "2026-12-24T01:03:11.435Z",
   "plays": [
-    {
-      "played_at": "2026-10-10T23:16:12.712Z",
-      "name": "Never Stop",
-      "artists": [
-        "ian"
-      ],
-      "album": "Valedictorian [Deluxe]",
-      "image": "https://i.scdn.co/image/ab67616d0000b273a3d9d6750279f6b9b9c9ead9",
-      "uri": "spotify:track:26RFoBzKs36gTlbJCmtsFa",
-      "duration_ms": 127872
-    },
-    {
-      "played_at": "2026-10-10T23:22:11.083Z",
-      "name": "A New Kind Of Love - Demo",
-      "artists": [
-        "Frou Frou",
-        "Imogen Heap",
-        "Guy Sigsworth"
-      ],
-      "album": "A New Kind Of Love (Demo)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d5f3de2d6bacdfe22f1f0d52",
-      "uri": "spotify:track:3fuyYaLhZ2RoP9eWpvfP1H",
-      "duration_ms": 259071
-    },
-    {
-      "played_at": "2026-10-10T23:40:07.089Z",
-      "name": "A New Kind Of Love - Demo",
-      "artists": [
-        "Frou Frou",
-        "Imogen Heap",
-        "Guy Sigsworth"
-      ],
-      "album": "A New Kind Of Love (Demo)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d5f3de2d6bacdfe22f1f0d52",
-      "uri": "spotify:track:3fuyYaLhZ2RoP9eWpvfP1H",
-      "duration_ms": 259071
-    },
-    {
-      "played_at": "2026-10-10T23:47:45Z",
-      "name": "Chamber Of Reflection",
-      "artists": [
-        "Mac DeMarco"
-      ],
-      "album": "Salad Days",
-      "image": "https://i.scdn.co/image/ab67616d0000b2738b221f2ccf777ae0d4b0db50",
-      "uri": "spotify:track:1Snko28yJOihcRVXs9dAo9",
-      "duration_ms": 231723
-    },
     {
       "played_at": "2026-10-10T23:51:34.388Z",
       "name": "Comatose",
@@ -22858,6 +22810,52 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2736fce4a71d3973d3bbb12e8d7",
       "uri": "spotify:track:0v0oL77zDnGTdRwB2q6OIm",
       "duration_ms": 115360
+    },
+    {
+      "played_at": "2026-12-23T00:42:25.685Z",
+      "name": "Blue Hair",
+      "artists": [
+        "TV Girl"
+      ],
+      "album": "Death of a Party Girl",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731556d166d0ed059b34a00e1b",
+      "uri": "spotify:track:39sDitIeCMrVX2QyXHY46t",
+      "duration_ms": 217000
+    },
+    {
+      "played_at": "2026-12-23T22:19:55.477Z",
+      "name": "Notti Bop",
+      "artists": [
+        "Kyle Richh",
+        "TaTa",
+        "Jenn Carter"
+      ],
+      "album": "Notti Bop",
+      "image": "https://i.scdn.co/image/ab67616d0000b27352fd74ddcbf8da0e7a9df4fb",
+      "uri": "spotify:track:0IEpFiWXbmfpiiUHPlPkYC",
+      "duration_ms": 225875
+    },
+    {
+      "played_at": "2026-12-23T23:12:02.747Z",
+      "name": "Mice on Venus",
+      "artists": [
+        "C418"
+      ],
+      "album": "Minecraft - Volume Alpha",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a6f6056c9ded5242ca245c56",
+      "uri": "spotify:track:1gXIOLjnh36fww7bdZ1NhK",
+      "duration_ms": 281500
+    },
+    {
+      "played_at": "2026-12-23T23:15:08.183Z",
+      "name": "Mutation",
+      "artists": [
+        "C418"
+      ],
+      "album": "Minecraft - Volume Beta",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c918a500a7d16e0cc57bc068",
+      "uri": "spotify:track:0tKGheuEeXHSDz55C35MpL",
+      "duration_ms": 185000
     }
   ]
 }
