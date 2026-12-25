@@ -1,30 +1,6 @@
 {
-  "updated_at": "2026-12-25T00:59:55.284Z",
+  "updated_at": "2026-12-25T09:45:34.096Z",
   "plays": [
-    {
-      "played_at": "2026-10-12T18:52:42.224Z",
-      "name": "Down Under",
-      "artists": [
-        "Men At Work"
-      ],
-      "album": "Business As Usual",
-      "image": "https://i.scdn.co/image/ab67616d0000b273aa5e4c9da271951ac0b31fa2",
-      "uri": "spotify:track:3ZZq9396zv8pcn5GYVhxUi",
-      "duration_ms": 222320
-    },
-    {
-      "played_at": "2026-10-12T18:57:39.811Z",
-      "name": "Back In Bidness",
-      "artists": [
-        "Shoreline Mafia",
-        "OHGEESY",
-        "Fenix Flexin"
-      ],
-      "album": "Back In Bidness",
-      "image": "https://i.scdn.co/image/ab67616d0000b2734f8a059c8a1bfce103a3cb2a",
-      "uri": "spotify:track:6XUnPaGAI0W4NCzCKH0ACA",
-      "duration_ms": 137142
-    },
     {
       "played_at": "2026-10-12T19:07:12.930Z",
       "name": "Kung Fu Panda",
@@ -22849,6 +22825,29 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2731f9edf15e43f4c2f4938b869",
       "uri": "spotify:track:6e9oTF6tSrSReHI6IcHZef",
       "duration_ms": 409666
+    },
+    {
+      "played_at": "2026-12-25T00:47:46.323Z",
+      "name": "重は激",
+      "artists": [
+        "MUSASHI PROJECT"
+      ],
+      "album": "NARUTO -ナルト-　オリジナルサウンドトラック Ⅲ",
+      "image": "https://i.scdn.co/image/ab67616d0000b2737b3374e8abec5bc030466572",
+      "uri": "spotify:track:2qcN1sDmlDGHQpJ265OHVm",
+      "duration_ms": 192786
+    },
+    {
+      "played_at": "2026-12-25T02:30:47.275Z",
+      "name": "It's Everyday Bro",
+      "artists": [
+        "Jake Paul",
+        "Team 10"
+      ],
+      "album": "It's Everyday Bro",
+      "image": "https://i.scdn.co/image/ab67616d0000b273eb08a6b3ee4701755624a6ae",
+      "uri": "spotify:track:4l62h4tiuUwn7eD6hxMlVQ",
+      "duration_ms": 217678
     }
   ]
 }
