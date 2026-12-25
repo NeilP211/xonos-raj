@@ -1,180 +1,6 @@
 {
-  "updated_at": "2026-12-24T18:10:16.037Z",
+  "updated_at": "2026-12-25T00:59:55.284Z",
   "plays": [
-    {
-      "played_at": "2026-10-10T23:54:06.080Z",
-      "name": "M.... She Wrote",
-      "artists": [
-        "Tay-K"
-      ],
-      "album": "#SantanaWorld (+)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273fbfeb7ded12a79fbd98f99e8",
-      "uri": "spotify:track:1WRzux3cJRM9xRNN99QKgR",
-      "duration_ms": 112000
-    },
-    {
-      "played_at": "2026-10-11T01:08:09.581Z",
-      "name": "Catch Me Outside",
-      "artists": [
-        "Ski Mask The Slump God"
-      ],
-      "album": "You Will Regret (Reloaded)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2737dcdeb2a001a06cbd0c6a6ae",
-      "uri": "spotify:track:1hVHF4piGsHg5MKwxG7XwR",
-      "duration_ms": 145760
-    },
-    {
-      "played_at": "2026-10-11T01:12:15.328Z",
-      "name": "Succubus",
-      "artists": [
-        "Ken Carson"
-      ],
-      "album": "A Great Chaos",
-      "image": "https://i.scdn.co/image/ab67616d0000b273bc2fbaa359030887a9a60d7e",
-      "uri": "spotify:track:2pcv4nUQqaZnJk1kYvCfXV",
-      "duration_ms": 149892
-    },
-    {
-      "played_at": "2026-10-11T01:26:38.920Z",
-      "name": "wokeuplikethis*",
-      "artists": [
-        "Playboi Carti",
-        "Lil Uzi Vert"
-      ],
-      "album": "Playboi Carti",
-      "image": "https://i.scdn.co/image/ab67616d0000b273e31a279d267f3b3d8912e6f1",
-      "uri": "spotify:track:59J5nzL1KniFHnU120dQzt",
-      "duration_ms": 235535
-    },
-    {
-      "played_at": "2026-10-11T01:28:55.206Z",
-      "name": "LNLY",
-      "artists": [
-        "Destroy Lonely"
-      ],
-      "album": "NO STYLIST",
-      "image": "https://i.scdn.co/image/ab67616d0000b27316253391849ee562db8da541",
-      "uri": "spotify:track:5FKQlOVekTHG4z7IQI8gp7",
-      "duration_ms": 135732
-    },
-    {
-      "played_at": "2026-10-11T01:35:31.504Z",
-      "name": "Outstanding",
-      "artists": [
-        "The Gap Band"
-      ],
-      "album": "The Gap Band IV",
-      "image": "https://i.scdn.co/image/ab67616d0000b2731eeaabd6f72ff29707f0476f",
-      "uri": "spotify:track:2yd0XI7g0BhAgY9GkpPClU",
-      "duration_ms": 198800
-    },
-    {
-      "played_at": "2026-10-11T01:38:37.707Z",
-      "name": "CORONA CHRONICLES (feat. Seiji Oda)",
-      "artists": [
-        "lil ricefield",
-        "seiji oda"
-      ],
-      "album": "Eat Rice Dummy",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d29ad369dad5e12a22185e12",
-      "uri": "spotify:track:0DIVTg7wb0732hhwOCq7N2",
-      "duration_ms": 106666
-    },
-    {
-      "played_at": "2026-10-11T01:40:10.150Z",
-      "name": "40 - Dj Ess Mix",
-      "artists": [
-        "evilgiane",
-        "xaviersobased",
-        "Nettspend",
-        "DJ Ess"
-      ],
-      "album": "40 (Dj Ess Mix)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2732f9c9b0b2db022e06914155a",
-      "uri": "spotify:track:1Ik9cfzeFLGzGPr3g6G1jz",
-      "duration_ms": 81658
-    },
-    {
-      "played_at": "2026-10-11T01:42:25.106Z",
-      "name": "Quickest Routes",
-      "artists": [
-        "Shoreline Mafia",
-        "Disco Lines",
-        "OHGEESY",
-        "Fenix Flexin"
-      ],
-      "album": "Disco Mafia Pack",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d8cf41977c96786bee8de4b3",
-      "uri": "spotify:track:0HNYsGGjrvPQsaXR6sFnVB",
-      "duration_ms": 134400
-    },
-    {
-      "played_at": "2026-10-11T01:45:39.098Z",
-      "name": "Sky",
-      "artists": [
-        "Playboi Carti"
-      ],
-      "album": "Whole Lotta Red",
-      "image": "https://i.scdn.co/image/ab67616d0000b27398ea0e689c91f8fea726d9bb",
-      "uri": "spotify:track:29TPjc8wxfz4XMn21O7VsZ",
-      "duration_ms": 193234
-    },
-    {
-      "played_at": "2026-10-11T01:48:34.265Z",
-      "name": "Hoe Shit",
-      "artists": [
-        "Shoreline Mafia",
-        "Fenix Flexin"
-      ],
-      "album": "Mafia Bidness",
-      "image": "https://i.scdn.co/image/ab67616d0000b27374d77e97b991ad489fec28f8",
-      "uri": "spotify:track:1eNERcMwfmtiFo8qzW5enn",
-      "duration_ms": 168000
-    },
-    {
-      "played_at": "2026-10-11T01:52:20Z",
-      "name": "Mascara",
-      "artists": [
-        "Deftones"
-      ],
-      "album": "Around the Fur",
-      "image": "https://i.scdn.co/image/ab67616d0000b2730b1129853982ea17845d4eb6",
-      "uri": "spotify:track:4cLdpErILMO8Db8pQVAVcZ",
-      "duration_ms": 225293
-    },
-    {
-      "played_at": "2026-10-11T02:26:40.201Z",
-      "name": "Take It",
-      "artists": [
-        "Staind"
-      ],
-      "album": "Break the Cycle",
-      "image": "https://i.scdn.co/image/ab67616d0000b2738d148a015881b0f52cb9f99b",
-      "uri": "spotify:track:38DpmNjN5AK8sJUnB4FPLA",
-      "duration_ms": 215706
-    },
-    {
-      "played_at": "2026-10-11T14:51:05.998Z",
-      "name": "Talk",
-      "artists": [
-        "Yeat"
-      ],
-      "album": "Talk",
-      "image": "https://i.scdn.co/image/ab67616d0000b273904651e3012cc098c7d77b6c",
-      "uri": "spotify:track:0ypjMI7vHiDP4sLB1C0Qna",
-      "duration_ms": 174857
-    },
-    {
-      "played_at": "2026-10-11T19:39:31.166Z",
-      "name": "It's Been Awhile",
-      "artists": [
-        "Staind"
-      ],
-      "album": "Break the Cycle",
-      "image": "https://i.scdn.co/image/ab67616d0000b2738d148a015881b0f52cb9f99b",
-      "uri": "spotify:track:25CMmGsl22APKhfuj4Tp7j",
-      "duration_ms": 264706
-    },
     {
       "played_at": "2026-10-12T18:52:42.224Z",
       "name": "Down Under",
@@ -22856,6 +22682,173 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273c918a500a7d16e0cc57bc068",
       "uri": "spotify:track:6VK8OMA2FhX4KoS3QCH7rL",
       "duration_ms": 310000
+    },
+    {
+      "played_at": "2026-12-24T18:02:45.512Z",
+      "name": "Carolina in My Mind",
+      "artists": [
+        "James Taylor"
+      ],
+      "album": "Greatest Hits",
+      "image": "https://i.scdn.co/image/ab67616d0000b27323ed6d11c4dff5ce4c47a7e7",
+      "uri": "spotify:track:2T5Ch09nefwckOu5NQvjIk",
+      "duration_ms": 238573
+    },
+    {
+      "played_at": "2026-12-24T18:53:12.369Z",
+      "name": "Carolina in My Mind",
+      "artists": [
+        "James Taylor"
+      ],
+      "album": "Greatest Hits",
+      "image": "https://i.scdn.co/image/ab67616d0000b27323ed6d11c4dff5ce4c47a7e7",
+      "uri": "spotify:track:2T5Ch09nefwckOu5NQvjIk",
+      "duration_ms": 238573
+    },
+    {
+      "played_at": "2026-12-24T18:56:06.455Z",
+      "name": "Moog City 2",
+      "artists": [
+        "C418"
+      ],
+      "album": "Minecraft - Volume Beta",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c918a500a7d16e0cc57bc068",
+      "uri": "spotify:track:4ZN7u9FmQa7Lp1TCafAgsn",
+      "duration_ms": 180000
+    },
+    {
+      "played_at": "2026-12-24T19:48:49.019Z",
+      "name": "Carolina in My Mind",
+      "artists": [
+        "James Taylor"
+      ],
+      "album": "Greatest Hits",
+      "image": "https://i.scdn.co/image/ab67616d0000b27323ed6d11c4dff5ce4c47a7e7",
+      "uri": "spotify:track:2T5Ch09nefwckOu5NQvjIk",
+      "duration_ms": 238573
+    },
+    {
+      "played_at": "2026-12-24T22:09:03.937Z",
+      "name": "Rodeo",
+      "artists": [
+        "Lil Nas X",
+        "Cardi B"
+      ],
+      "album": "7",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736239187793c9e492e687db01",
+      "uri": "spotify:track:4ak7xjvBeBOcJGWFDX9w5n",
+      "duration_ms": 158706
+    },
+    {
+      "played_at": "2026-12-24T23:22:06.168Z",
+      "name": "Carolina in My Mind",
+      "artists": [
+        "James Taylor"
+      ],
+      "album": "Greatest Hits",
+      "image": "https://i.scdn.co/image/ab67616d0000b27323ed6d11c4dff5ce4c47a7e7",
+      "uri": "spotify:track:2T5Ch09nefwckOu5NQvjIk",
+      "duration_ms": 238573
+    },
+    {
+      "played_at": "2026-12-24T23:29:40.329Z",
+      "name": "Carolina in My Mind",
+      "artists": [
+        "James Taylor"
+      ],
+      "album": "Greatest Hits",
+      "image": "https://i.scdn.co/image/ab67616d0000b27323ed6d11c4dff5ce4c47a7e7",
+      "uri": "spotify:track:2T5Ch09nefwckOu5NQvjIk",
+      "duration_ms": 238573
+    },
+    {
+      "played_at": "2026-12-24T23:40:26.416Z",
+      "name": "Dark Beach",
+      "artists": [
+        "Pastel Ghost"
+      ],
+      "album": "Abyss",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736bbea59f1d07d69f8ca5350b",
+      "uri": "spotify:track:7fqjWHXf330QwnfaAWB2Dr",
+      "duration_ms": 222000
+    },
+    {
+      "played_at": "2026-12-24T23:44:59.317Z",
+      "name": "Rivet Gun - Slowed Down",
+      "artists": [
+        "Mother Soki"
+      ],
+      "album": "Rivet Gun (Slowed Down)",
+      "image": "https://i.scdn.co/image/ab67616d0000b27315c7b134ed19d56a8cbb100c",
+      "uri": "spotify:track:3d0KltVlWeJtZVtkT4gyPb",
+      "duration_ms": 232293
+    },
+    {
+      "played_at": "2026-12-24T23:49:27.009Z",
+      "name": "Breathe (In the Air)",
+      "artists": [
+        "Pink Floyd"
+      ],
+      "album": "The Dark Side of the Moon",
+      "image": "https://i.scdn.co/image/ab67616d0000b273db216ca805faf5fe35df4ee6",
+      "uri": "spotify:track:2ctvdKmETyOzPb2GiJJT53",
+      "duration_ms": 169560
+    },
+    {
+      "played_at": "2026-12-24T23:58:58.136Z",
+      "name": "Mary Had a Little Lamb",
+      "artists": [
+        "Stevie Ray Vaughan"
+      ],
+      "album": "Texas Flood (Legacy Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f7143c00741b94bb62025340",
+      "uri": "spotify:track:0nFZ2HQRnIxiwraCm2X6Uq",
+      "duration_ms": 166960
+    },
+    {
+      "played_at": "2026-12-25T00:10:58.750Z",
+      "name": "lilacs - slowed",
+      "artists": [
+        "azrxel",
+        "abxddon"
+      ],
+      "album": "lilacs - slowed",
+      "image": "https://i.scdn.co/image/ab67616d0000b273fa2d6890d16898c1723b5a9e",
+      "uri": "spotify:track:0ccbLXnIFSRzHcALyvPtde",
+      "duration_ms": 70866
+    },
+    {
+      "played_at": "2026-12-25T00:23:02.295Z",
+      "name": "Sultans of Swing",
+      "artists": [
+        "Dire Straits"
+      ],
+      "album": "Dire Straits",
+      "image": "https://i.scdn.co/image/ab67616d0000b27305b07080bdc2dd0e2cf6f008",
+      "uri": "spotify:track:6cr6UDpkjEaMQ80OjWqEBQ",
+      "duration_ms": 348760
+    },
+    {
+      "played_at": "2026-12-25T00:34:53.886Z",
+      "name": "Check My Brain",
+      "artists": [
+        "Alice In Chains"
+      ],
+      "album": "Black Gives Way To Blue",
+      "image": "https://i.scdn.co/image/ab67616d0000b2732aac6b7dae4a8813f5e28454",
+      "uri": "spotify:track:2liwbAaiYRiJB2H286u1zS",
+      "duration_ms": 237906
+    },
+    {
+      "played_at": "2026-12-25T00:40:04.094Z",
+      "name": "My Friend of Misery (Remastered)",
+      "artists": [
+        "Metallica"
+      ],
+      "album": "Metallica (Remastered)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731f9edf15e43f4c2f4938b869",
+      "uri": "spotify:track:6e9oTF6tSrSReHI6IcHZef",
+      "duration_ms": 409666
     }
   ]
 }
