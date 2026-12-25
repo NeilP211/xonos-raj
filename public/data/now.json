@@ -1,15 +1,14 @@
 {
-  "updated_at": "2026-12-25T09:45:34.209Z",
-  "is_playing": false,
+  "updated_at": "2026-12-25T18:11:01.840Z",
+  "is_playing": true,
   "track": {
-    "name": "It's Everyday Bro",
+    "name": "Strad",
     "artists": [
-      "Jake Paul",
-      "Team 10"
+      "C418"
     ],
-    "album": "It's Everyday Bro",
-    "image": "https://i.scdn.co/image/ab67616d0000b273eb08a6b3ee4701755624a6ae",
-    "uri": "spotify:track:4l62h4tiuUwn7eD6hxMlVQ"
+    "album": "Minecraft - Volume Beta",
+    "image": "https://i.scdn.co/image/ab67616d0000b273c918a500a7d16e0cc57bc068",
+    "uri": "spotify:track:6ZPP7JxKbhh7iUOHyL0Bog"
   },
-  "played_at": "2026-12-25T02:30:47.275Z"
+  "played_at": "2026-12-25T18:11:01.840Z"
 }
