@@ -1,14 +1,15 @@
 {
-  "updated_at": "2026-12-26T17:13:14.925Z",
-  "is_playing": true,
+  "updated_at": "2026-12-26T21:16:08.776Z",
+  "is_playing": false,
   "track": {
-    "name": "Wokeup",
+    "name": "Thinking About You (feat. Ayah Marar)",
     "artists": [
-      "Kankan"
+      "Calvin Harris",
+      "Ayah Marar"
     ],
-    "album": "Wokeup",
-    "image": "https://i.scdn.co/image/ab67616d0000b273d90782720551abcee417a005",
-    "uri": "spotify:track:3jM9VzF2d1AMUyTD8sTmPu"
+    "album": "18 Months",
+    "image": "https://i.scdn.co/image/ab67616d0000b273dcef905cb144d4867119850b",
+    "uri": "spotify:track:1KtD0xaLAikgIt5tPbteZQ"
   },
-  "played_at": "2026-12-26T17:13:14.925Z"
+  "played_at": "2026-12-26T20:57:33.796Z"
 }

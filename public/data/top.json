@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:13:14.645Z",
+  "generated_at": "2026-12-26T21:16:08.356Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -103,18 +103,6 @@
         },
         {
           "rank": 9,
-          "name": "Carolina in My Mind - 2019 Remaster",
-          "artists": [
-            "James Taylor"
-          ],
-          "album": "James Taylor's Greatest Hits (2019 Remaster)",
-          "image": "https://i.scdn.co/image/ab67616d0000b2734804a16d5e82a774036a811b",
-          "uri": "spotify:track:0JFvRINCFEnKLnlKeA9fIZ",
-          "url": "https://open.spotify.com/track/0JFvRINCFEnKLnlKeA9fIZ",
-          "duration_ms": 241653
-        },
-        {
-          "rank": 10,
           "name": "KITTY RALLY TWO - SLOW",
           "artists": [
             "drexxst"
@@ -126,7 +114,7 @@
           "duration_ms": 182243
         },
         {
-          "rank": 11,
+          "rank": 10,
           "name": "Coffin",
           "artists": [
             "Lil Yachty"
@@ -136,6 +124,18 @@
           "uri": "spotify:track:5vDNippoMr52KpXBO9b9KQ",
           "url": "https://open.spotify.com/track/5vDNippoMr52KpXBO9b9KQ",
           "duration_ms": 89535
+        },
+        {
+          "rank": 11,
+          "name": "Carolina in My Mind - 2019 Remaster",
+          "artists": [
+            "James Taylor"
+          ],
+          "album": "James Taylor's Greatest Hits (2019 Remaster)",
+          "image": "https://i.scdn.co/image/ab67616d0000b2734804a16d5e82a774036a811b",
+          "uri": "spotify:track:0JFvRINCFEnKLnlKeA9fIZ",
+          "url": "https://open.spotify.com/track/0JFvRINCFEnKLnlKeA9fIZ",
+          "duration_ms": 241653
         },
         {
           "rank": 12,
@@ -2040,18 +2040,6 @@
         },
         {
           "rank": 11,
-          "name": "NUEVAYoL",
-          "artists": [
-            "Bad Bunny"
-          ],
-          "album": "DeBÍ TiRAR MáS FOToS",
-          "image": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411",
-          "uri": "spotify:track:5TFD2bmFKGhoCRbX61nXY5",
-          "url": "https://open.spotify.com/track/5TFD2bmFKGhoCRbX61nXY5",
-          "duration_ms": 183685
-        },
-        {
-          "rank": 12,
           "name": "Dark Knight Dummo (feat. Travis Scott)",
           "artists": [
             "Trippie Redd",
@@ -2062,6 +2050,18 @@
           "uri": "spotify:track:1pfwOQKJsRRBf6NdYO4Qog",
           "url": "https://open.spotify.com/track/1pfwOQKJsRRBf6NdYO4Qog",
           "duration_ms": 256161
+        },
+        {
+          "rank": 12,
+          "name": "NUEVAYoL",
+          "artists": [
+            "Bad Bunny"
+          ],
+          "album": "DeBÍ TiRAR MáS FOToS",
+          "image": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411",
+          "uri": "spotify:track:5TFD2bmFKGhoCRbX61nXY5",
+          "url": "https://open.spotify.com/track/5TFD2bmFKGhoCRbX61nXY5",
+          "duration_ms": 183685
         },
         {
           "rank": 13,
@@ -2091,6 +2091,20 @@
         },
         {
           "rank": 15,
+          "name": "Back In Bidness",
+          "artists": [
+            "Shoreline Mafia",
+            "OHGEESY",
+            "Fenix Flexin"
+          ],
+          "album": "Back In Bidness",
+          "image": "https://i.scdn.co/image/ab67616d0000b2734f8a059c8a1bfce103a3cb2a",
+          "uri": "spotify:track:6XUnPaGAI0W4NCzCKH0ACA",
+          "url": "https://open.spotify.com/track/6XUnPaGAI0W4NCzCKH0ACA",
+          "duration_ms": 137142
+        },
+        {
+          "rank": 16,
           "name": "Pressure (feat. OhGeesy & Fenix Flexin)",
           "artists": [
             "Shoreline Mafia",
@@ -2104,7 +2118,7 @@
           "duration_ms": 164400
         },
         {
-          "rank": 16,
+          "rank": 17,
           "name": "Recover Artist",
           "artists": [
             "devLfg"
@@ -2116,7 +2130,7 @@
           "duration_ms": 127477
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "ZEZE (feat. Travis Scott & Offset)",
           "artists": [
             "Kodak Black",
@@ -2128,20 +2142,6 @@
           "uri": "spotify:track:0FZ4Dmg8jJJAPJnvBIzD9z",
           "url": "https://open.spotify.com/track/0FZ4Dmg8jJJAPJnvBIzD9z",
           "duration_ms": 228759
-        },
-        {
-          "rank": 18,
-          "name": "Back In Bidness",
-          "artists": [
-            "Shoreline Mafia",
-            "OHGEESY",
-            "Fenix Flexin"
-          ],
-          "album": "Back In Bidness",
-          "image": "https://i.scdn.co/image/ab67616d0000b2734f8a059c8a1bfce103a3cb2a",
-          "uri": "spotify:track:6XUnPaGAI0W4NCzCKH0ACA",
-          "url": "https://open.spotify.com/track/6XUnPaGAI0W4NCzCKH0ACA",
-          "duration_ms": 137142
         },
         {
           "rank": 19,
@@ -2409,6 +2409,18 @@
         },
         {
           "rank": 40,
+          "name": "Faneto",
+          "artists": [
+            "Chief Keef"
+          ],
+          "album": "Back from the Dead 2",
+          "image": "https://i.scdn.co/image/ab67616d0000b273589138eb4f42c9abcf848ba0",
+          "uri": "spotify:track:6fL8iaSdwmSTQiUv9K6L4h",
+          "url": "https://open.spotify.com/track/6fL8iaSdwmSTQiUv9K6L4h",
+          "duration_ms": 206654
+        },
+        {
+          "rank": 41,
           "name": "RATHER LIE (with The Weeknd)",
           "artists": [
             "Playboi Carti",
@@ -2421,7 +2433,7 @@
           "duration_ms": 209680
         },
         {
-          "rank": 41,
+          "rank": 42,
           "name": "Answer My Prayers",
           "artists": [
             "Lil Tony Official"
@@ -2433,7 +2445,7 @@
           "duration_ms": 117736
         },
         {
-          "rank": 42,
+          "rank": 43,
           "name": "ss",
           "artists": [
             "Ken Carson"
@@ -2445,7 +2457,7 @@
           "duration_ms": 184375
         },
         {
-          "rank": 43,
+          "rank": 44,
           "name": "hakuna matata",
           "artists": [
             "Gunna"
@@ -2457,7 +2469,7 @@
           "duration_ms": 127853
         },
         {
-          "rank": 44,
+          "rank": 45,
           "name": "OUT WEST (feat. Young Thug)",
           "artists": [
             "JACKBOYS",
@@ -2471,7 +2483,7 @@
           "duration_ms": 157712
         },
         {
-          "rank": 45,
+          "rank": 46,
           "name": "Can't Tell Me Nothing",
           "artists": [
             "Kanye West"
@@ -2483,7 +2495,7 @@
           "duration_ms": 271600
         },
         {
-          "rank": 46,
+          "rank": 47,
           "name": "Moonlight on the River",
           "artists": [
             "Mac DeMarco"
@@ -2495,19 +2507,19 @@
           "duration_ms": 422613
         },
         {
-          "rank": 47,
-          "name": "Faneto",
+          "rank": 48,
+          "name": "Wokeup",
           "artists": [
-            "Chief Keef"
+            "Kankan"
           ],
-          "album": "Back from the Dead 2",
-          "image": "https://i.scdn.co/image/ab67616d0000b273589138eb4f42c9abcf848ba0",
-          "uri": "spotify:track:6fL8iaSdwmSTQiUv9K6L4h",
-          "url": "https://open.spotify.com/track/6fL8iaSdwmSTQiUv9K6L4h",
-          "duration_ms": 206654
+          "album": "Wokeup",
+          "image": "https://i.scdn.co/image/ab67616d0000b273d90782720551abcee417a005",
+          "uri": "spotify:track:3jM9VzF2d1AMUyTD8sTmPu",
+          "url": "https://open.spotify.com/track/3jM9VzF2d1AMUyTD8sTmPu",
+          "duration_ms": 115347
         },
         {
-          "rank": 48,
+          "rank": 49,
           "name": "The Grinch",
           "artists": [
             "Trippie Redd"
@@ -2519,7 +2531,7 @@
           "duration_ms": 91288
         },
         {
-          "rank": 49,
+          "rank": 50,
           "name": "Dark Thoughts",
           "artists": [
             "Lil Tecca"
@@ -2529,18 +2541,6 @@
           "uri": "spotify:track:7lv4SU2ATVjQJp6Jia0x7N",
           "url": "https://open.spotify.com/track/7lv4SU2ATVjQJp6Jia0x7N",
           "duration_ms": 136991
-        },
-        {
-          "rank": 50,
-          "name": "Wokeup",
-          "artists": [
-            "Kankan"
-          ],
-          "album": "Wokeup",
-          "image": "https://i.scdn.co/image/ab67616d0000b273d90782720551abcee417a005",
-          "uri": "spotify:track:3jM9VzF2d1AMUyTD8sTmPu",
-          "url": "https://open.spotify.com/track/3jM9VzF2d1AMUyTD8sTmPu",
-          "duration_ms": 115347
         }
       ],
       "artists": [
@@ -2570,6 +2570,14 @@
         },
         {
           "rank": 4,
+          "name": "Ken Carson",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb35033cc5f61a8529cb15f1de",
+          "genres": [],
+          "uri": "spotify:artist:3gBZUcNeVumkeeJ19CY2sX",
+          "url": "https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX"
+        },
+        {
+          "rank": 5,
           "name": "Nirvana",
           "image": "https://i.scdn.co/image/84282c28d851a700132356381fcfbadc67ff498b",
           "genres": [],
@@ -2577,20 +2585,12 @@
           "url": "https://open.spotify.com/artist/6olE6TJLqED3rqDCT0FyPh"
         },
         {
-          "rank": 5,
+          "rank": 6,
           "name": "Metallica",
           "image": "https://i.scdn.co/image/ab6761610000e5eb69ca98dd3083f1082d740e44",
           "genres": [],
           "uri": "spotify:artist:2ye2Wgw4gimLv2eAKyk1NB",
           "url": "https://open.spotify.com/artist/2ye2Wgw4gimLv2eAKyk1NB"
-        },
-        {
-          "rank": 6,
-          "name": "Ken Carson",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb35033cc5f61a8529cb15f1de",
-          "genres": [],
-          "uri": "spotify:artist:3gBZUcNeVumkeeJ19CY2sX",
-          "url": "https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX"
         },
         {
           "rank": 7,
