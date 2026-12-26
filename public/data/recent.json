@@ -1,17 +1,6 @@
 {
-  "updated_at": "2026-12-26T09:18:09.343Z",
+  "updated_at": "2026-12-26T17:13:14.784Z",
   "plays": [
-    {
-      "played_at": "2026-10-13T17:02:44.055Z",
-      "name": "I <3 My Choppa",
-      "artists": [
-        "Tay-K"
-      ],
-      "album": "#SantanaWorld (+)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273fbfeb7ded12a79fbd98f99e8",
-      "uri": "spotify:track:0Dk9lP1YnOqssHH0oCeq9u",
-      "duration_ms": 105000
-    },
     {
       "played_at": "2026-10-13T17:05:28.958Z",
       "name": "Pressure (feat. OhGeesy & Fenix Flexin)",
@@ -22833,6 +22822,17 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2733c7dd3a3ab7a830c608989fc",
       "uri": "spotify:track:5mPYpdMqKtiJRMQSmp6T0n",
       "duration_ms": 129854
+    },
+    {
+      "played_at": "2026-12-26T17:11:44.419Z",
+      "name": "Out thë way",
+      "artists": [
+        "Yeat"
+      ],
+      "album": "Lyfë",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738373f87eba4f2880e92fb962",
+      "uri": "spotify:track:6IyoLWzljeR3ldQo4KWHT6",
+      "duration_ms": 150241
     }
   ]
 }

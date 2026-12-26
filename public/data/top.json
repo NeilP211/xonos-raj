@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:18:09.201Z",
+  "generated_at": "2026-12-26T17:13:14.645Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -1184,18 +1184,6 @@
         },
         {
           "rank": 26,
-          "name": "I'll Wait For You",
-          "artists": [
-            "Frankie Avalon"
-          ],
-          "album": "A Whole Lotta Frankie",
-          "image": "https://i.scdn.co/image/ab67616d0000b2735eecc920324cd6f17cfddb7f",
-          "uri": "spotify:track:1WsLTImrHpuxenqh0fchva",
-          "url": "https://open.spotify.com/track/1WsLTImrHpuxenqh0fchva",
-          "duration_ms": 174940
-        },
-        {
-          "rank": 27,
           "name": "Good Looking",
           "artists": [
             "Suki Waterhouse"
@@ -1205,6 +1193,18 @@
           "uri": "spotify:track:026wpXkLAjImiWOzzcJBHj",
           "url": "https://open.spotify.com/track/026wpXkLAjImiWOzzcJBHj",
           "duration_ms": 214800
+        },
+        {
+          "rank": 27,
+          "name": "I'll Wait For You",
+          "artists": [
+            "Frankie Avalon"
+          ],
+          "album": "A Whole Lotta Frankie",
+          "image": "https://i.scdn.co/image/ab67616d0000b2735eecc920324cd6f17cfddb7f",
+          "uri": "spotify:track:1WsLTImrHpuxenqh0fchva",
+          "url": "https://open.spotify.com/track/1WsLTImrHpuxenqh0fchva",
+          "duration_ms": 174940
         },
         {
           "rank": 28,
