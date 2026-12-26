@@ -1,133 +1,6 @@
 {
-  "updated_at": "2026-12-26T00:47:34.534Z",
+  "updated_at": "2026-12-26T09:18:09.343Z",
   "plays": [
-    {
-      "played_at": "2026-10-13T16:11:43.296Z",
-      "name": "Passionfruit",
-      "artists": [
-        "Drake"
-      ],
-      "album": "More Life",
-      "image": "https://i.scdn.co/image/ab67616d0000b2734f0fd9dad63977146e685700",
-      "uri": "spotify:track:5mCPDVBb16L4XQwDdbRUpz",
-      "duration_ms": 298940
-    },
-    {
-      "played_at": "2026-10-13T16:14:00.787Z",
-      "name": "Dark Thoughts",
-      "artists": [
-        "Lil Tecca"
-      ],
-      "album": "DOPAMINE",
-      "image": "https://i.scdn.co/image/ab67616d0000b27386c8cd0e15776fa1e18715ec",
-      "uri": "spotify:track:7lv4SU2ATVjQJp6Jia0x7N",
-      "duration_ms": 136991
-    },
-    {
-      "played_at": "2026-10-13T16:15:53.292Z",
-      "name": "M.... She Wrote",
-      "artists": [
-        "Tay-K"
-      ],
-      "album": "#SantanaWorld (+)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273fbfeb7ded12a79fbd98f99e8",
-      "uri": "spotify:track:1WRzux3cJRM9xRNN99QKgR",
-      "duration_ms": 112000
-    },
-    {
-      "played_at": "2026-10-13T16:19:19.503Z",
-      "name": "Everything BoZ (feat. Coi Leray)",
-      "artists": [
-        "Trippie Redd",
-        "Coi Leray"
-      ],
-      "album": "!",
-      "image": "https://i.scdn.co/image/ab67616d0000b273da0e5478a5892a16818a13b5",
-      "uri": "spotify:track:7uWJbF2gmQlcuhLrFnxGsV",
-      "duration_ms": 205701
-    },
-    {
-      "played_at": "2026-10-13T16:24:52.548Z",
-      "name": "Dark Knight Dummo (feat. Travis Scott)",
-      "artists": [
-        "Trippie Redd",
-        "Travis Scott"
-      ],
-      "album": "LIFE'S A TRIP",
-      "image": "https://i.scdn.co/image/ab67616d0000b273e71ccb392305961631deb63b",
-      "uri": "spotify:track:1pfwOQKJsRRBf6NdYO4Qog",
-      "duration_ms": 256161
-    },
-    {
-      "played_at": "2026-10-13T16:27:42.395Z",
-      "name": "Transportin'",
-      "artists": [
-        "Kodak Black"
-      ],
-      "album": "Project Baby 2: All Grown Up",
-      "image": "https://i.scdn.co/image/ab67616d0000b273583ce93dc89d84218f233ea7",
-      "uri": "spotify:track:1WIZiOuNO3woKfdlSK2gNn",
-      "duration_ms": 169344
-    },
-    {
-      "played_at": "2026-10-13T16:30:00.091Z",
-      "name": "Magic Johnson",
-      "artists": [
-        "ian"
-      ],
-      "album": "Valedictorian [Deluxe]",
-      "image": "https://i.scdn.co/image/ab67616d0000b273a3d9d6750279f6b9b9c9ead9",
-      "uri": "spotify:track:4oPLjuY1WgGTL0Ja1doDOn",
-      "duration_ms": 137158
-    },
-    {
-      "played_at": "2026-10-13T16:33:16.226Z",
-      "name": "Need It (feat. YoungBoy Never Broke Again)",
-      "artists": [
-        "Migos",
-        "YoungBoy Never Broke Again"
-      ],
-      "album": "Culture III",
-      "image": "https://i.scdn.co/image/ab67616d0000b273f89d00155b6a066650e5460d",
-      "uri": "spotify:track:1cMMVJ4FDqhCci9efd1BU6",
-      "duration_ms": 195680
-    },
-    {
-      "played_at": "2026-10-13T16:55:35.865Z",
-      "name": "40 - Dj Ess Mix",
-      "artists": [
-        "evilgiane",
-        "xaviersobased",
-        "Nettspend",
-        "DJ Ess"
-      ],
-      "album": "40 (Dj Ess Mix)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2732f9c9b0b2db022e06914155a",
-      "uri": "spotify:track:1Ik9cfzeFLGzGPr3g6G1jz",
-      "duration_ms": 81658
-    },
-    {
-      "played_at": "2026-10-13T16:58:50.562Z",
-      "name": "if looks could kill",
-      "artists": [
-        "Destroy Lonely"
-      ],
-      "album": "If Looks Could Kill",
-      "image": "https://i.scdn.co/image/ab67616d0000b2735887b3f4481d39becbebffbc",
-      "uri": "spotify:track:7cFLFmj3fLV5wxhcFfol7u",
-      "duration_ms": 194213
-    },
-    {
-      "played_at": "2026-10-13T17:00:58.559Z",
-      "name": "Recover Artist",
-      "artists": [
-        "devLfg"
-      ],
-      "album": "Recover Artist",
-      "image": "https://i.scdn.co/image/ab67616d0000b2734c2c637dc7e4daeea8874dfe",
-      "uri": "spotify:track:18QWiiCbP3Y5s4Xn4OB74O",
-      "duration_ms": 127477
-    },
     {
       "played_at": "2026-10-13T17:02:44.055Z",
       "name": "I <3 My Choppa",
@@ -22837,6 +22710,129 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273069a93617a916760ab88ffea",
       "uri": "spotify:track:696DnlkuDOXcMAnKlTgXXK",
       "duration_ms": 163636
+    },
+    {
+      "played_at": "2026-12-26T00:09:40.194Z",
+      "name": "Sunset",
+      "artists": [
+        "LUCKI"
+      ],
+      "album": "Sunset",
+      "image": "https://i.scdn.co/image/ab67616d0000b2738afe05439fd7b3d4a6b79bb9",
+      "uri": "spotify:track:0zXnqruuTKhV7dTmbaO52L",
+      "duration_ms": 125021
+    },
+    {
+      "played_at": "2026-12-26T02:02:02.586Z",
+      "name": "rises the moon",
+      "artists": [
+        "Liana Flores"
+      ],
+      "album": "recently",
+      "image": "https://i.scdn.co/image/ab67616d0000b273effe26bfdf05230a512f68f2",
+      "uri": "spotify:track:2k47MKPoBLFbKwqP796ZAA",
+      "duration_ms": 161929
+    },
+    {
+      "played_at": "2026-12-26T04:23:26.691Z",
+      "name": "Jumpstyle Bootleg - Slowed",
+      "artists": [
+        "ilyhiryu"
+      ],
+      "album": "Jumpstyle Bootleg (Slowed)",
+      "image": "https://i.scdn.co/image/ab67616d0000b27337b5ad8cf9293d470ba9c622",
+      "uri": "spotify:track:2r0ijEIfsAVDYiKewz7RWJ",
+      "duration_ms": 243855
+    },
+    {
+      "played_at": "2026-12-26T04:29:16.321Z",
+      "name": "repeat - Slowed",
+      "artists": [
+        "DJ ZUP RAlii"
+      ],
+      "album": "repeat",
+      "image": "https://i.scdn.co/image/ab67616d0000b273b183657fe2c30a06dd5c92d6",
+      "uri": "spotify:track:7KJM8DID0ddM8mCmkqfdO9",
+      "duration_ms": 91977
+    },
+    {
+      "played_at": "2026-12-26T04:33:01.974Z",
+      "name": "Good Looking",
+      "artists": [
+        "Suki Waterhouse"
+      ],
+      "album": "Good Looking",
+      "image": "https://i.scdn.co/image/ab67616d0000b27310542e1524cbfe41bdb82ad3",
+      "uri": "spotify:track:026wpXkLAjImiWOzzcJBHj",
+      "duration_ms": 214800
+    },
+    {
+      "played_at": "2026-12-26T04:39:12.934Z",
+      "name": "SMOKE IT OFF!",
+      "artists": [
+        "Lumi Athena",
+        "jnhygs"
+      ],
+      "album": "SMOKE IT OFF!",
+      "image": "https://i.scdn.co/image/ab67616d0000b273f8687c2b6a7a900d9d859733",
+      "uri": "spotify:track:1KEv0es8xWsrPU7VSFiZym",
+      "duration_ms": 117528
+    },
+    {
+      "played_at": "2026-12-26T04:43:01.233Z",
+      "name": "Bumble Bee - Slowed + Reverb",
+      "artists": [
+        "Velocite"
+      ],
+      "album": "Bumble Bee",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730251239f91aa924ca49c1371",
+      "uri": "spotify:track:4Sdw6S1AeItcwjJZ4rzzAS",
+      "duration_ms": 227831
+    },
+    {
+      "played_at": "2026-12-26T04:51:32.450Z",
+      "name": "Scooby Doo Pa Pa - Hardtekk Version Slowed",
+      "artists": [
+        "DJ SÃO FUNK",
+        "Itz Daksh Music"
+      ],
+      "album": "Scooby Doo Pa Pa (Hardtekk Version)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2734021bd20de2e5676f5564f11",
+      "uri": "spotify:track:5IqspHXcLUm6QcNolhglm8",
+      "duration_ms": 148946
+    },
+    {
+      "played_at": "2026-12-26T04:53:33.024Z",
+      "name": "Модель (Model)",
+      "artists": [
+        "DJ ZUP RAlii"
+      ],
+      "album": "Модель (Model)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2737aa4a221251b5c72ae889379",
+      "uri": "spotify:track:5WsD5OMGUE9VT3Aak04sNO",
+      "duration_ms": 120067
+    },
+    {
+      "played_at": "2026-12-26T04:57:23.222Z",
+      "name": "AcTuGmAtU3M.. - Viral Edit",
+      "artists": [
+        "AV3RN1X"
+      ],
+      "album": "AcTuGmAtU3M.. (Versions)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273322a7283667f313f0629f138",
+      "uri": "spotify:track:0vu3muMSBqzF9wpGjWzIeA",
+      "duration_ms": 114656
+    },
+    {
+      "played_at": "2026-12-26T04:57:34.278Z",
+      "name": "byebye.wav - Slowed",
+      "artists": [
+        "SXCREDMANE"
+      ],
+      "album": "byebye.wav (Remixes)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2733c7dd3a3ab7a830c608989fc",
+      "uri": "spotify:track:5mPYpdMqKtiJRMQSmp6T0n",
+      "duration_ms": 129854
     }
   ]
 }
