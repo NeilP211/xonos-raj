@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:28:47.486Z",
+  "generated_at": "2026-12-27T19:21:17.148Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -1083,6 +1083,18 @@
         },
         {
           "rank": 17,
+          "name": "Good Looking",
+          "artists": [
+            "Suki Waterhouse"
+          ],
+          "album": "Good Looking",
+          "image": "https://i.scdn.co/image/ab67616d0000b27310542e1524cbfe41bdb82ad3",
+          "uri": "spotify:track:026wpXkLAjImiWOzzcJBHj",
+          "url": "https://open.spotify.com/track/026wpXkLAjImiWOzzcJBHj",
+          "duration_ms": 214800
+        },
+        {
+          "rank": 18,
           "name": "Breathe (In the Air)",
           "artists": [
             "Pink Floyd"
@@ -1094,7 +1106,7 @@
           "duration_ms": 169560
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "OLYMPIAN",
           "artists": [
             "Playboi Carti"
@@ -1106,7 +1118,7 @@
           "duration_ms": 174733
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "ORANGE SODA",
           "artists": [
             "Baby Keem"
@@ -1118,7 +1130,7 @@
           "duration_ms": 129882
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "ball hard",
           "artists": [
             "ksuuvi"
@@ -1130,7 +1142,7 @@
           "duration_ms": 160731
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "fukumean",
           "artists": [
             "Gunna"
@@ -1142,7 +1154,7 @@
           "duration_ms": 125040
         },
         {
-          "rank": 22,
+          "rank": 23,
           "name": "Definition",
           "artists": [
             "2wo2imes",
@@ -1155,7 +1167,7 @@
           "duration_ms": 162560
         },
         {
-          "rank": 23,
+          "rank": 24,
           "name": "mud",
           "artists": [
             "Destroy Lonely"
@@ -1167,7 +1179,7 @@
           "duration_ms": 107951
         },
         {
-          "rank": 24,
+          "rank": 25,
           "name": "Out thë way",
           "artists": [
             "Yeat"
@@ -1179,7 +1191,7 @@
           "duration_ms": 150241
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "Rotten Apple",
           "artists": [
             "Alice In Chains"
@@ -1191,7 +1203,7 @@
           "duration_ms": 418466
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "Special",
           "artists": [
             "xaviersobased"
@@ -1201,18 +1213,6 @@
           "uri": "spotify:track:0OmWHmUFbHC2xHNNsSHHKN",
           "url": "https://open.spotify.com/track/0OmWHmUFbHC2xHNNsSHHKN",
           "duration_ms": 104650
-        },
-        {
-          "rank": 27,
-          "name": "Good Looking",
-          "artists": [
-            "Suki Waterhouse"
-          ],
-          "album": "Good Looking",
-          "image": "https://i.scdn.co/image/ab67616d0000b27310542e1524cbfe41bdb82ad3",
-          "uri": "spotify:track:026wpXkLAjImiWOzzcJBHj",
-          "url": "https://open.spotify.com/track/026wpXkLAjImiWOzzcJBHj",
-          "duration_ms": 214800
         },
         {
           "rank": 28,
@@ -1868,6 +1868,14 @@
         },
         {
           "rank": 46,
+          "name": "Blueface",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb9ee6c8739ef1f20553231132",
+          "genres": [],
+          "uri": "spotify:artist:3Fl1V19tmjt57oBdxXKAjJ",
+          "url": "https://open.spotify.com/artist/3Fl1V19tmjt57oBdxXKAjJ"
+        },
+        {
+          "rank": 47,
           "name": "Michael Jackson",
           "image": "https://i.scdn.co/image/ab6761610000e5eb997cc9a4aec335d46c9481fd",
           "genres": [],
@@ -1875,7 +1883,7 @@
           "url": "https://open.spotify.com/artist/3fMbdgg4jU18AjLCKBhRSm"
         },
         {
-          "rank": 47,
+          "rank": 48,
           "name": "Kanye West",
           "image": "https://i.scdn.co/image/ab6761610000e5eb6e835a500e791bf9c27a422a",
           "genres": [],
@@ -1883,7 +1891,7 @@
           "url": "https://open.spotify.com/artist/5K4W6rqBFWDnAN6FQUkS6x"
         },
         {
-          "rank": 48,
+          "rank": 49,
           "name": "Ricegum",
           "image": "https://i.scdn.co/image/ab6761610000e5eb08aff4aa86fd1c47cf877176",
           "genres": [],
@@ -1891,20 +1899,12 @@
           "url": "https://open.spotify.com/artist/5RQqbE8uh2NwotXk6wvYa6"
         },
         {
-          "rank": 49,
+          "rank": 50,
           "name": "Paul Desmond",
           "image": "https://i.scdn.co/image/87db29f66c8b57d93f06887967bbe325e40f7e49",
           "genres": [],
           "uri": "spotify:artist:68l2i6GeNtwQlhKS59u5bu",
           "url": "https://open.spotify.com/artist/68l2i6GeNtwQlhKS59u5bu"
-        },
-        {
-          "rank": 50,
-          "name": "Eagles",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb0767e116a2307495e37cd7fb",
-          "genres": [],
-          "uri": "spotify:artist:0ECwFtbIWEVNwjlrfc6xoL",
-          "url": "https://open.spotify.com/artist/0ECwFtbIWEVNwjlrfc6xoL"
         }
       ]
     },
