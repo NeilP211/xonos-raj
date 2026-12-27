@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:16:08.356Z",
+  "generated_at": "2026-12-27T03:48:46.424Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -30,18 +30,6 @@
         },
         {
           "rank": 3,
-          "name": "Chris",
-          "artists": [
-            "C418"
-          ],
-          "album": "Minecraft - Volume Alpha",
-          "image": "https://i.scdn.co/image/ab67616d0000b273a6f6056c9ded5242ca245c56",
-          "uri": "spotify:track:6DWDh2228j0yXcDQBQtq2t",
-          "url": "https://open.spotify.com/track/6DWDh2228j0yXcDQBQtq2t",
-          "duration_ms": 87750
-        },
-        {
-          "rank": 4,
           "name": "repeat - Slowed",
           "artists": [
             "DJ ZUP RAlii"
@@ -53,7 +41,7 @@
           "duration_ms": 91977
         },
         {
-          "rank": 5,
+          "rank": 4,
           "name": "Good Looking",
           "artists": [
             "Suki Waterhouse"
@@ -65,7 +53,7 @@
           "duration_ms": 214800
         },
         {
-          "rank": 6,
+          "rank": 5,
           "name": "Dark Knight Dummo (feat. Travis Scott)",
           "artists": [
             "Trippie Redd",
@@ -78,7 +66,7 @@
           "duration_ms": 256161
         },
         {
-          "rank": 7,
+          "rank": 6,
           "name": "ひとり",
           "artists": [
             "Toshio Masuda"
@@ -90,7 +78,7 @@
           "duration_ms": 102973
         },
         {
-          "rank": 8,
+          "rank": 7,
           "name": "サバイバル試験",
           "artists": [
             "Toshio Masuda"
@@ -102,7 +90,7 @@
           "duration_ms": 104866
         },
         {
-          "rank": 9,
+          "rank": 8,
           "name": "KITTY RALLY TWO - SLOW",
           "artists": [
             "drexxst"
@@ -114,7 +102,7 @@
           "duration_ms": 182243
         },
         {
-          "rank": 10,
+          "rank": 9,
           "name": "Coffin",
           "artists": [
             "Lil Yachty"
@@ -126,7 +114,7 @@
           "duration_ms": 89535
         },
         {
-          "rank": 11,
+          "rank": 10,
           "name": "Carolina in My Mind - 2019 Remaster",
           "artists": [
             "James Taylor"
@@ -138,19 +126,7 @@
           "duration_ms": 241653
         },
         {
-          "rank": 12,
-          "name": "Blueberry Faygo",
-          "artists": [
-            "Lil Mosey"
-          ],
-          "album": "Certified Hitmaker",
-          "image": "https://i.scdn.co/image/ab67616d0000b2730824105a6282782aaabb0584",
-          "uri": "spotify:track:22LAwLoDA5b4AaGSkg6bKW",
-          "url": "https://open.spotify.com/track/22LAwLoDA5b4AaGSkg6bKW",
-          "duration_ms": 162546
-        },
-        {
-          "rank": 13,
+          "rank": 11,
           "name": "Faneto",
           "artists": [
             "Chief Keef"
@@ -162,7 +138,19 @@
           "duration_ms": 206654
         },
         {
-          "rank": 14,
+          "rank": 12,
+          "name": "Chris",
+          "artists": [
+            "C418"
+          ],
+          "album": "Minecraft - Volume Alpha",
+          "image": "https://i.scdn.co/image/ab67616d0000b273a6f6056c9ded5242ca245c56",
+          "uri": "spotify:track:6DWDh2228j0yXcDQBQtq2t",
+          "url": "https://open.spotify.com/track/6DWDh2228j0yXcDQBQtq2t",
+          "duration_ms": 87750
+        },
+        {
+          "rank": 13,
           "name": "Armed And Dangerous",
           "artists": [
             "Juice WRLD"
@@ -174,7 +162,7 @@
           "duration_ms": 169999
         },
         {
-          "rank": 15,
+          "rank": 14,
           "name": "Bands (feat. OhGeesy, Fenix Flexin & Master Kato)",
           "artists": [
             "Shoreline Mafia",
@@ -190,7 +178,7 @@
           "duration_ms": 174335
         },
         {
-          "rank": 16,
+          "rank": 15,
           "name": "Holy Wars...The Punishment Due - 2004 Remix",
           "artists": [
             "Megadeth"
@@ -202,7 +190,7 @@
           "duration_ms": 392600
         },
         {
-          "rank": 17,
+          "rank": 16,
           "name": "Make No Sense",
           "artists": [
             "YoungBoy Never Broke Again"
@@ -214,7 +202,7 @@
           "duration_ms": 148629
         },
         {
-          "rank": 18,
+          "rank": 17,
           "name": "Jumpstyle Bootleg - Slowed",
           "artists": [
             "ilyhiryu"
@@ -226,7 +214,7 @@
           "duration_ms": 243855
         },
         {
-          "rank": 19,
+          "rank": 18,
           "name": "サスケのテーマ",
           "artists": [
             "Toshio Masuda"
@@ -238,7 +226,7 @@
           "duration_ms": 111120
         },
         {
-          "rank": 20,
+          "rank": 19,
           "name": "P4RTY G1RL",
           "artists": [
             "Boy Fantasy",
@@ -251,7 +239,7 @@
           "duration_ms": 131552
         },
         {
-          "rank": 21,
+          "rank": 20,
           "name": "Destination Unknown - From \"Top Gun\" Original Soundtrack",
           "artists": [
             "Marietta Waters"
@@ -263,7 +251,7 @@
           "duration_ms": 224666
         },
         {
-          "rank": 22,
+          "rank": 21,
           "name": "Mrs Magic (Strings Version)",
           "artists": [
             "Strawberry Guy"
@@ -275,7 +263,7 @@
           "duration_ms": 221929
         },
         {
-          "rank": 23,
+          "rank": 22,
           "name": "Yung Nigga Shit",
           "artists": [
             "2wo2imes",
@@ -288,7 +276,33 @@
           "duration_ms": 135510
         },
         {
+          "rank": 23,
+          "name": "Blueberry Faygo",
+          "artists": [
+            "Lil Mosey"
+          ],
+          "album": "Certified Hitmaker",
+          "image": "https://i.scdn.co/image/ab67616d0000b2730824105a6282782aaabb0584",
+          "uri": "spotify:track:22LAwLoDA5b4AaGSkg6bKW",
+          "url": "https://open.spotify.com/track/22LAwLoDA5b4AaGSkg6bKW",
+          "duration_ms": 162546
+        },
+        {
           "rank": 24,
+          "name": "Rich Nigga Shit (feat. Young Thug)",
+          "artists": [
+            "21 Savage",
+            "Metro Boomin",
+            "Young Thug"
+          ],
+          "album": "SAVAGE MODE II",
+          "image": "https://i.scdn.co/image/ab67616d0000b2736a7e6ceda5e779fbb6ec1ba8",
+          "uri": "spotify:track:3ruoIF2UnoXdzK8mR61ebq",
+          "url": "https://open.spotify.com/track/3ruoIF2UnoXdzK8mR61ebq",
+          "duration_ms": 190331
+        },
+        {
+          "rank": 25,
           "name": "Bands",
           "artists": [
             "Comethazine"
@@ -300,7 +314,7 @@
           "duration_ms": 98734
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "Bumble Bee - Slowed + Reverb",
           "artists": [
             "Velocite"
@@ -312,7 +326,7 @@
           "duration_ms": 227831
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "対峙",
           "artists": [
             "Toshio Masuda"
@@ -324,7 +338,7 @@
           "duration_ms": 117720
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "Return to Zero Возвращайся Beztebya - Super Slowed Reverb",
           "artists": [
             "Marc Acardipane",
@@ -336,18 +350,6 @@
           "uri": "spotify:track:05UjWWY6i9mdeD7RluuV08",
           "url": "https://open.spotify.com/track/05UjWWY6i9mdeD7RluuV08",
           "duration_ms": 163200
-        },
-        {
-          "rank": 28,
-          "name": "Sultans Of Swing",
-          "artists": [
-            "Dire Straits"
-          ],
-          "album": "Dire Straits",
-          "image": "https://i.scdn.co/image/ab67616d0000b273b49d49cc95564aede7998bb8",
-          "uri": "spotify:track:37Tmv4NnfQeb0ZgUC4fOJj",
-          "url": "https://open.spotify.com/track/37Tmv4NnfQeb0ZgUC4fOJj",
-          "duration_ms": 348400
         },
         {
           "rank": 29,
@@ -539,20 +541,6 @@
         },
         {
           "rank": 44,
-          "name": "Rich Nigga Shit (feat. Young Thug)",
-          "artists": [
-            "21 Savage",
-            "Metro Boomin",
-            "Young Thug"
-          ],
-          "album": "SAVAGE MODE II",
-          "image": "https://i.scdn.co/image/ab67616d0000b2736a7e6ceda5e779fbb6ec1ba8",
-          "uri": "spotify:track:3ruoIF2UnoXdzK8mR61ebq",
-          "url": "https://open.spotify.com/track/3ruoIF2UnoXdzK8mR61ebq",
-          "duration_ms": 190331
-        },
-        {
-          "rank": 45,
           "name": "Location",
           "artists": [
             "Playboi Carti"
@@ -564,7 +552,7 @@
           "duration_ms": 168783
         },
         {
-          "rank": 46,
+          "rank": 45,
           "name": "OLYMPIAN",
           "artists": [
             "Playboi Carti"
@@ -576,7 +564,7 @@
           "duration_ms": 174733
         },
         {
-          "rank": 47,
+          "rank": 46,
           "name": "MAXILLA",
           "artists": [
             "YXMI"
@@ -588,7 +576,7 @@
           "duration_ms": 82714
         },
         {
-          "rank": 48,
+          "rank": 47,
           "name": "Money Twërk",
           "artists": [
             "Yeat"
@@ -600,7 +588,7 @@
           "duration_ms": 139311
         },
         {
-          "rank": 49,
+          "rank": 48,
           "name": "Whuss the Deal",
           "artists": [
             "Shoreline Mafia"
@@ -612,7 +600,7 @@
           "duration_ms": 195636
         },
         {
-          "rank": 50,
+          "rank": 49,
           "name": "彩霞",
           "artists": [
             "Yasuharu Takanashi",
@@ -623,6 +611,18 @@
           "uri": "spotify:track:6JCkLyhLxufrb10cem9WA6",
           "url": "https://open.spotify.com/track/6JCkLyhLxufrb10cem9WA6",
           "duration_ms": 134053
+        },
+        {
+          "rank": 50,
+          "name": "For Whom The Bell Tolls - Remastered",
+          "artists": [
+            "Metallica"
+          ],
+          "album": "Ride The Lightning (Remastered)",
+          "image": "https://i.scdn.co/image/ab67616d0000b2739ad3e9959f48d513886b8933",
+          "uri": "spotify:track:2dXsILW8gzkosqleHAvl0v",
+          "url": "https://open.spotify.com/track/2dXsILW8gzkosqleHAvl0v",
+          "duration_ms": 309973
         }
       ],
       "artists": [
@@ -1160,6 +1160,18 @@
         },
         {
           "rank": 24,
+          "name": "Out thë way",
+          "artists": [
+            "Yeat"
+          ],
+          "album": "Lyfë",
+          "image": "https://i.scdn.co/image/ab67616d0000b2738373f87eba4f2880e92fb962",
+          "uri": "spotify:track:6IyoLWzljeR3ldQo4KWHT6",
+          "url": "https://open.spotify.com/track/6IyoLWzljeR3ldQo4KWHT6",
+          "duration_ms": 150241
+        },
+        {
+          "rank": 25,
           "name": "Rotten Apple",
           "artists": [
             "Alice In Chains"
@@ -1171,7 +1183,7 @@
           "duration_ms": 418466
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "Special",
           "artists": [
             "xaviersobased"
@@ -1183,7 +1195,7 @@
           "duration_ms": 104650
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "Good Looking",
           "artists": [
             "Suki Waterhouse"
@@ -1195,7 +1207,7 @@
           "duration_ms": 214800
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "I'll Wait For You",
           "artists": [
             "Frankie Avalon"
@@ -1207,7 +1219,7 @@
           "duration_ms": 174940
         },
         {
-          "rank": 28,
+          "rank": 29,
           "name": "Yung Nigga Shit",
           "artists": [
             "2wo2imes",
@@ -1218,18 +1230,6 @@
           "uri": "spotify:track:1UsARqNRpvwChZb4ZOrF35",
           "url": "https://open.spotify.com/track/1UsARqNRpvwChZb4ZOrF35",
           "duration_ms": 135510
-        },
-        {
-          "rank": 29,
-          "name": "Out thë way",
-          "artists": [
-            "Yeat"
-          ],
-          "album": "Lyfë",
-          "image": "https://i.scdn.co/image/ab67616d0000b2738373f87eba4f2880e92fb962",
-          "uri": "spotify:track:6IyoLWzljeR3ldQo4KWHT6",
-          "url": "https://open.spotify.com/track/6IyoLWzljeR3ldQo4KWHT6",
-          "duration_ms": 150241
         },
         {
           "rank": 30,
@@ -1321,6 +1321,20 @@
         },
         {
           "rank": 37,
+          "name": "Rich Nigga Shit (feat. Young Thug)",
+          "artists": [
+            "21 Savage",
+            "Metro Boomin",
+            "Young Thug"
+          ],
+          "album": "SAVAGE MODE II",
+          "image": "https://i.scdn.co/image/ab67616d0000b2736a7e6ceda5e779fbb6ec1ba8",
+          "uri": "spotify:track:3ruoIF2UnoXdzK8mR61ebq",
+          "url": "https://open.spotify.com/track/3ruoIF2UnoXdzK8mR61ebq",
+          "duration_ms": 190331
+        },
+        {
+          "rank": 38,
           "name": "Everything In Its Right Place",
           "artists": [
             "Radiohead"
@@ -1332,7 +1346,7 @@
           "duration_ms": 251426
         },
         {
-          "rank": 38,
+          "rank": 39,
           "name": "I Don't Like",
           "artists": [
             "Chief Keef",
@@ -1345,7 +1359,7 @@
           "duration_ms": 293840
         },
         {
-          "rank": 39,
+          "rank": 40,
           "name": "RATHER LIE (with The Weeknd)",
           "artists": [
             "Playboi Carti",
@@ -1358,7 +1372,7 @@
           "duration_ms": 209680
         },
         {
-          "rank": 40,
+          "rank": 41,
           "name": "Hoe Shit",
           "artists": [
             "Shoreline Mafia",
@@ -1371,7 +1385,7 @@
           "duration_ms": 168000
         },
         {
-          "rank": 41,
+          "rank": 42,
           "name": "Whuss the Deal",
           "artists": [
             "Shoreline Mafia"
@@ -1383,7 +1397,7 @@
           "duration_ms": 195636
         },
         {
-          "rank": 42,
+          "rank": 43,
           "name": "Pressure (feat. OhGeesy & Fenix Flexin)",
           "artists": [
             "Shoreline Mafia",
@@ -1397,7 +1411,7 @@
           "duration_ms": 164400
         },
         {
-          "rank": 43,
+          "rank": 44,
           "name": "Too Many Nights (feat. Don Toliver & with Future)",
           "artists": [
             "Metro Boomin",
@@ -1411,7 +1425,7 @@
           "duration_ms": 199920
         },
         {
-          "rank": 44,
+          "rank": 45,
           "name": "Falling Behind",
           "artists": [
             "Laufey"
@@ -1423,7 +1437,7 @@
           "duration_ms": 173640
         },
         {
-          "rank": 45,
+          "rank": 46,
           "name": "3.5",
           "artists": [
             "ian"
@@ -1435,7 +1449,7 @@
           "duration_ms": 156444
         },
         {
-          "rank": 46,
+          "rank": 47,
           "name": "Beach leak",
           "artists": [
             "Nettspend"
@@ -1447,7 +1461,7 @@
           "duration_ms": 106169
         },
         {
-          "rank": 47,
+          "rank": 48,
           "name": "Talk",
           "artists": [
             "Yeat"
@@ -1459,7 +1473,7 @@
           "duration_ms": 174857
         },
         {
-          "rank": 48,
+          "rank": 49,
           "name": "Every Breath You Take",
           "artists": [
             "The Police"
@@ -1471,7 +1485,7 @@
           "duration_ms": 253920
         },
         {
-          "rank": 49,
+          "rank": 50,
           "name": "Lemonade",
           "artists": [
             "Tay-K"
@@ -1481,20 +1495,6 @@
           "uri": "spotify:track:26qQf1Wmyy3ZZkagqCu5kp",
           "url": "https://open.spotify.com/track/26qQf1Wmyy3ZZkagqCu5kp",
           "duration_ms": 132000
-        },
-        {
-          "rank": 50,
-          "name": "Rich Nigga Shit (feat. Young Thug)",
-          "artists": [
-            "21 Savage",
-            "Metro Boomin",
-            "Young Thug"
-          ],
-          "album": "SAVAGE MODE II",
-          "image": "https://i.scdn.co/image/ab67616d0000b2736a7e6ceda5e779fbb6ec1ba8",
-          "uri": "spotify:track:3ruoIF2UnoXdzK8mR61ebq",
-          "url": "https://open.spotify.com/track/3ruoIF2UnoXdzK8mR61ebq",
-          "duration_ms": 190331
         }
       ],
       "artists": [
