@@ -1,28 +1,6 @@
 {
-  "updated_at": "2026-12-27T19:21:17.278Z",
+  "updated_at": "2026-12-28T00:28:12.824Z",
   "plays": [
-    {
-      "played_at": "2026-10-13T21:48:27.692Z",
-      "name": "OLYMPIAN",
-      "artists": [
-        "Playboi Carti"
-      ],
-      "album": "MUSIC",
-      "image": "https://i.scdn.co/image/ab67616d0000b2736b219c8d8462bfe254a20469",
-      "uri": "spotify:track:4uoADk7q83CHvXHW3k1etM",
-      "duration_ms": 174733
-    },
-    {
-      "played_at": "2026-10-14T10:54:14.163Z",
-      "name": "Sky",
-      "artists": [
-        "Playboi Carti"
-      ],
-      "album": "Whole Lotta Red",
-      "image": "https://i.scdn.co/image/ab67616d0000b27398ea0e689c91f8fea726d9bb",
-      "uri": "spotify:track:29TPjc8wxfz4XMn21O7VsZ",
-      "duration_ms": 193234
-    },
     {
       "played_at": "2026-10-14T11:06:30.110Z",
       "name": "Warmth",
@@ -22832,6 +22810,29 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2736b219c8d8462bfe254a20469",
       "uri": "spotify:track:4uoADk7q83CHvXHW3k1etM",
       "duration_ms": 174733
+    },
+    {
+      "played_at": "2026-12-27T19:42:21.933Z",
+      "name": "It's Everyday Bro",
+      "artists": [
+        "Jake Paul",
+        "Team 10"
+      ],
+      "album": "It's Everyday Bro",
+      "image": "https://i.scdn.co/image/ab67616d0000b273eb08a6b3ee4701755624a6ae",
+      "uri": "spotify:track:4l62h4tiuUwn7eD6hxMlVQ",
+      "duration_ms": 217678
+    },
+    {
+      "played_at": "2026-12-27T22:31:08.568Z",
+      "name": "Thotiana",
+      "artists": [
+        "Blueface"
+      ],
+      "album": "Famous Cryp",
+      "image": "https://i.scdn.co/image/ab67616d0000b27309e3d83c690146fa8b006a9d",
+      "uri": "spotify:track:1rBjexQsgqXpsS2BrCxaDX",
+      "duration_ms": 129264
     }
   ]
 }
