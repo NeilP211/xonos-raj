@@ -1,51 +1,6 @@
 {
-  "updated_at": "2026-12-28T00:28:12.824Z",
+  "updated_at": "2026-12-28T10:43:02.235Z",
   "plays": [
-    {
-      "played_at": "2026-10-14T11:06:30.110Z",
-      "name": "Warmth",
-      "artists": [
-        "C418"
-      ],
-      "album": "Minecraft - Volume Beta",
-      "image": "https://i.scdn.co/image/ab67616d0000b273c918a500a7d16e0cc57bc068",
-      "uri": "spotify:track:5tcpY8RPLxJ9X7O5AFFZLQ",
-      "duration_ms": 239379
-    },
-    {
-      "played_at": "2026-10-14T11:10:01.092Z",
-      "name": "7 Summers",
-      "artists": [
-        "Morgan Wallen"
-      ],
-      "album": "Dangerous: The Double Album",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d11e2e1e9a84f6fbf864536d",
-      "uri": "spotify:track:58FbmtiyAlFBqFr8EorsSr",
-      "duration_ms": 210506
-    },
-    {
-      "played_at": "2026-10-14T11:14:53.313Z",
-      "name": "Work",
-      "artists": [
-        "Rihanna",
-        "Drake"
-      ],
-      "album": "ANTI (Deluxe)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2736be9bac15995f089579074de",
-      "uri": "spotify:track:72TFWvU3wUYdUuxejTTIzt",
-      "duration_ms": 219320
-    },
-    {
-      "played_at": "2026-10-14T11:20:52.880Z",
-      "name": "Banana Pancakes",
-      "artists": [
-        "Jack Johnson"
-      ],
-      "album": "In Between Dreams",
-      "image": "https://i.scdn.co/image/ab67616d0000b27306b42768ebe736eec21336ea",
-      "uri": "spotify:track:451GvHwY99NKV4zdKPRWmv",
-      "duration_ms": 191906
-    },
     {
       "played_at": "2026-10-14T12:56:33.243Z",
       "name": "Hoe Shit",
@@ -22833,6 +22788,50 @@
       "image": "https://i.scdn.co/image/ab67616d0000b27309e3d83c690146fa8b006a9d",
       "uri": "spotify:track:1rBjexQsgqXpsS2BrCxaDX",
       "duration_ms": 129264
+    },
+    {
+      "played_at": "2026-12-28T00:28:47.504Z",
+      "name": "Bruce Wayne",
+      "artists": [
+        "YoungBoy Never Broke Again"
+      ],
+      "album": "Bruce Wayne",
+      "image": "https://i.scdn.co/image/ab6742d3000053b77af8a0269a33d6e646e45b29",
+      "uri": "spotify:track:1EMMBfiuAyFGDEuYGkJiyh",
+      "duration_ms": 193770
+    },
+    {
+      "played_at": "2026-12-28T00:31:54.421Z",
+      "name": "Make No Sense",
+      "artists": [
+        "YoungBoy Never Broke Again"
+      ],
+      "album": "AI YoungBoy 2",
+      "image": "https://i.scdn.co/image/ab67616d0000b2734a92eb0e4fcbe2fb6e1208e5",
+      "uri": "spotify:track:6klLvorLoo1sxvZcjJIY8I",
+      "duration_ms": 148629
+    },
+    {
+      "played_at": "2026-12-28T02:03:49.621Z",
+      "name": "in china",
+      "artists": [
+        "Robin Gan"
+      ],
+      "album": "in china",
+      "image": "https://i.scdn.co/image/ab67616d0000b273c9e5a01e55f9699917475562",
+      "uri": "spotify:track:0z7Wb7rruUrOJVvmtIEbZ9",
+      "duration_ms": 65061
+    },
+    {
+      "played_at": "2026-12-28T02:04:51.873Z",
+      "name": "Soul Train",
+      "artists": [
+        "YBN Nahmir"
+      ],
+      "album": "VISIONLAND",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ad39c8db0b95962ced9478f3",
+      "uri": "spotify:track:1zrmtymT2qkj2AQLNVemAh",
+      "duration_ms": 135688
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:28:12.707Z",
+  "generated_at": "2026-12-28T10:43:01.833Z",
   "ranges": {
     "short_term": {
       "tracks": [
@@ -139,6 +139,18 @@
         },
         {
           "rank": 12,
+          "name": "Make No Sense",
+          "artists": [
+            "YoungBoy Never Broke Again"
+          ],
+          "album": "AI YoungBoy 2",
+          "image": "https://i.scdn.co/image/ab67616d0000b2734a92eb0e4fcbe2fb6e1208e5",
+          "uri": "spotify:track:6klLvorLoo1sxvZcjJIY8I",
+          "url": "https://open.spotify.com/track/6klLvorLoo1sxvZcjJIY8I",
+          "duration_ms": 148629
+        },
+        {
+          "rank": 13,
           "name": "Chris",
           "artists": [
             "C418"
@@ -150,7 +162,7 @@
           "duration_ms": 87750
         },
         {
-          "rank": 13,
+          "rank": 14,
           "name": "Armed And Dangerous",
           "artists": [
             "Juice WRLD"
@@ -162,7 +174,7 @@
           "duration_ms": 169999
         },
         {
-          "rank": 14,
+          "rank": 15,
           "name": "Bands (feat. OhGeesy, Fenix Flexin & Master Kato)",
           "artists": [
             "Shoreline Mafia",
@@ -178,7 +190,7 @@
           "duration_ms": 174335
         },
         {
-          "rank": 15,
+          "rank": 16,
           "name": "Holy Wars...The Punishment Due - 2004 Remix",
           "artists": [
             "Megadeth"
@@ -188,18 +200,6 @@
           "uri": "spotify:track:5LyRtsQLhcXmy50VXhQXXS",
           "url": "https://open.spotify.com/track/5LyRtsQLhcXmy50VXhQXXS",
           "duration_ms": 392600
-        },
-        {
-          "rank": 16,
-          "name": "Make No Sense",
-          "artists": [
-            "YoungBoy Never Broke Again"
-          ],
-          "album": "AI YoungBoy 2",
-          "image": "https://i.scdn.co/image/ab67616d0000b2734a92eb0e4fcbe2fb6e1208e5",
-          "uri": "spotify:track:6klLvorLoo1sxvZcjJIY8I",
-          "url": "https://open.spotify.com/track/6klLvorLoo1sxvZcjJIY8I",
-          "duration_ms": 148629
         },
         {
           "rank": 17,
@@ -240,18 +240,6 @@
         },
         {
           "rank": 20,
-          "name": "Destination Unknown - From \"Top Gun\" Original Soundtrack",
-          "artists": [
-            "Marietta Waters"
-          ],
-          "album": "TOP GUN/SOUNDTRACK",
-          "image": "https://i.scdn.co/image/ab67616d0000b27354c5478cbb4de237fecf5e54",
-          "uri": "spotify:track:2joErlW4ikQCOYgG6xm8By",
-          "url": "https://open.spotify.com/track/2joErlW4ikQCOYgG6xm8By",
-          "duration_ms": 224666
-        },
-        {
-          "rank": 21,
           "name": "Mrs Magic (Strings Version)",
           "artists": [
             "Strawberry Guy"
@@ -263,7 +251,7 @@
           "duration_ms": 221929
         },
         {
-          "rank": 22,
+          "rank": 21,
           "name": "Yung Nigga Shit",
           "artists": [
             "2wo2imes",
@@ -274,6 +262,18 @@
           "uri": "spotify:track:1UsARqNRpvwChZb4ZOrF35",
           "url": "https://open.spotify.com/track/1UsARqNRpvwChZb4ZOrF35",
           "duration_ms": 135510
+        },
+        {
+          "rank": 22,
+          "name": "Thotiana",
+          "artists": [
+            "Blueface"
+          ],
+          "album": "Famous Cryp",
+          "image": "https://i.scdn.co/image/ab67616d0000b27309e3d83c690146fa8b006a9d",
+          "uri": "spotify:track:1rBjexQsgqXpsS2BrCxaDX",
+          "url": "https://open.spotify.com/track/1rBjexQsgqXpsS2BrCxaDX",
+          "duration_ms": 129264
         },
         {
           "rank": 23,
@@ -341,6 +341,30 @@
         },
         {
           "rank": 28,
+          "name": "ss",
+          "artists": [
+            "Ken Carson"
+          ],
+          "album": "A Great Chaos (Deluxe)",
+          "image": "https://i.scdn.co/image/ab67616d0000b2733b494c1b464d41ef641de442",
+          "uri": "spotify:track:26QJuQfM8PVAWkIm1JRyqq",
+          "url": "https://open.spotify.com/track/26QJuQfM8PVAWkIm1JRyqq",
+          "duration_ms": 184375
+        },
+        {
+          "rank": 29,
+          "name": "Destination Unknown - From \"Top Gun\" Original Soundtrack",
+          "artists": [
+            "Marietta Waters"
+          ],
+          "album": "TOP GUN/SOUNDTRACK",
+          "image": "https://i.scdn.co/image/ab67616d0000b27354c5478cbb4de237fecf5e54",
+          "uri": "spotify:track:2joErlW4ikQCOYgG6xm8By",
+          "url": "https://open.spotify.com/track/2joErlW4ikQCOYgG6xm8By",
+          "duration_ms": 224666
+        },
+        {
+          "rank": 30,
           "name": "Pain Dweller",
           "artists": [
             "Doomsday"
@@ -352,7 +376,7 @@
           "duration_ms": 246517
         },
         {
-          "rank": 29,
+          "rank": 31,
           "name": "40 - Dj Ess Mix",
           "artists": [
             "evilgiane",
@@ -367,19 +391,7 @@
           "duration_ms": 81658
         },
         {
-          "rank": 30,
-          "name": "Thotiana",
-          "artists": [
-            "Blueface"
-          ],
-          "album": "Famous Cryp",
-          "image": "https://i.scdn.co/image/ab67616d0000b27309e3d83c690146fa8b006a9d",
-          "uri": "spotify:track:1rBjexQsgqXpsS2BrCxaDX",
-          "url": "https://open.spotify.com/track/1rBjexQsgqXpsS2BrCxaDX",
-          "duration_ms": 129264
-        },
-        {
-          "rank": 31,
+          "rank": 32,
           "name": "Blueberry Faygo",
           "artists": [
             "Lil Mosey"
@@ -391,19 +403,20 @@
           "duration_ms": 162546
         },
         {
-          "rank": 32,
-          "name": "ss",
+          "rank": 33,
+          "name": "It's Everyday Bro",
           "artists": [
-            "Ken Carson"
+            "Jake Paul",
+            "Team 10"
           ],
-          "album": "A Great Chaos (Deluxe)",
-          "image": "https://i.scdn.co/image/ab67616d0000b2733b494c1b464d41ef641de442",
-          "uri": "spotify:track:26QJuQfM8PVAWkIm1JRyqq",
-          "url": "https://open.spotify.com/track/26QJuQfM8PVAWkIm1JRyqq",
-          "duration_ms": 184375
+          "album": "It's Everyday Bro",
+          "image": "https://i.scdn.co/image/ab67616d0000b273eb08a6b3ee4701755624a6ae",
+          "uri": "spotify:track:4l62h4tiuUwn7eD6hxMlVQ",
+          "url": "https://open.spotify.com/track/4l62h4tiuUwn7eD6hxMlVQ",
+          "duration_ms": 217678
         },
         {
-          "rank": 33,
+          "rank": 34,
           "name": "Ski",
           "artists": [
             "Young Stoner Life",
@@ -417,7 +430,7 @@
           "duration_ms": 152333
         },
         {
-          "rank": 34,
+          "rank": 35,
           "name": "Drip or Drown",
           "artists": [
             "Gunna"
@@ -429,7 +442,19 @@
           "duration_ms": 126168
         },
         {
-          "rank": 35,
+          "rank": 36,
+          "name": "Switches",
+          "artists": [
+            "YoungBoy Never Broke Again"
+          ],
+          "album": "ML2",
+          "image": "https://i.scdn.co/image/ab67616d0000b273c2d5ad2ec914d0fda6194fdb",
+          "uri": "spotify:track:6dxnh3T7CESIRxsSSYbHvl",
+          "url": "https://open.spotify.com/track/6dxnh3T7CESIRxsSSYbHvl",
+          "duration_ms": 189463
+        },
+        {
+          "rank": 37,
           "name": "SMOKE IT OFF!",
           "artists": [
             "Lumi Athena",
@@ -442,7 +467,7 @@
           "duration_ms": 117528
         },
         {
-          "rank": 36,
+          "rank": 38,
           "name": "FREAK (Hardstyle) - Ultra Slowed",
           "artists": [
             "Fyex",
@@ -456,19 +481,7 @@
           "duration_ms": 187581
         },
         {
-          "rank": 37,
-          "name": "Free Bird",
-          "artists": [
-            "Lynyrd Skynyrd"
-          ],
-          "album": "Pronounced' Leh-'Nerd 'Skin-'Nerd",
-          "image": "https://i.scdn.co/image/ab67616d0000b273128450651c9f0442780d8eb8",
-          "uri": "spotify:track:5EWPGh7jbTNO2wakv8LjUI",
-          "url": "https://open.spotify.com/track/5EWPGh7jbTNO2wakv8LjUI",
-          "duration_ms": 547106
-        },
-        {
-          "rank": 38,
+          "rank": 39,
           "name": "God Church",
           "artists": [
             "Ricegum"
@@ -480,7 +493,7 @@
           "duration_ms": 150622
         },
         {
-          "rank": 39,
+          "rank": 40,
           "name": "Loving Machine",
           "artists": [
             "TV Girl"
@@ -492,7 +505,7 @@
           "duration_ms": 227000
         },
         {
-          "rank": 40,
+          "rank": 41,
           "name": "ROXANNE",
           "artists": [
             "Arizona Zervas"
@@ -504,7 +517,7 @@
           "duration_ms": 163636
         },
         {
-          "rank": 41,
+          "rank": 42,
           "name": "Holier Than Thou - Remastered 2021",
           "artists": [
             "Metallica"
@@ -516,7 +529,7 @@
           "duration_ms": 227573
         },
         {
-          "rank": 42,
+          "rank": 43,
           "name": "ICEWHORE! SLOWED",
           "artists": [
             "Lumi Athena"
@@ -528,7 +541,19 @@
           "duration_ms": 123062
         },
         {
-          "rank": 43,
+          "rank": 44,
+          "name": "Soul Train",
+          "artists": [
+            "YBN Nahmir"
+          ],
+          "album": "VISIONLAND",
+          "image": "https://i.scdn.co/image/ab67616d0000b273ad39c8db0b95962ced9478f3",
+          "uri": "spotify:track:1zrmtymT2qkj2AQLNVemAh",
+          "url": "https://open.spotify.com/track/1zrmtymT2qkj2AQLNVemAh",
+          "duration_ms": 135688
+        },
+        {
+          "rank": 45,
           "name": "Flight's Booked",
           "artists": [
             "Drake"
@@ -540,7 +565,7 @@
           "duration_ms": 254407
         },
         {
-          "rank": 44,
+          "rank": 46,
           "name": "Psychosocial",
           "artists": [
             "Slipknot"
@@ -552,7 +577,7 @@
           "duration_ms": 284120
         },
         {
-          "rank": 45,
+          "rank": 47,
           "name": "Location",
           "artists": [
             "Playboi Carti"
@@ -564,7 +589,7 @@
           "duration_ms": 168783
         },
         {
-          "rank": 46,
+          "rank": 48,
           "name": "OLYMPIAN",
           "artists": [
             "Playboi Carti"
@@ -576,7 +601,19 @@
           "duration_ms": 174733
         },
         {
-          "rank": 47,
+          "rank": 49,
+          "name": "Free Bird",
+          "artists": [
+            "Lynyrd Skynyrd"
+          ],
+          "album": "Pronounced' Leh-'Nerd 'Skin-'Nerd",
+          "image": "https://i.scdn.co/image/ab67616d0000b273128450651c9f0442780d8eb8",
+          "uri": "spotify:track:5EWPGh7jbTNO2wakv8LjUI",
+          "url": "https://open.spotify.com/track/5EWPGh7jbTNO2wakv8LjUI",
+          "duration_ms": 547106
+        },
+        {
+          "rank": 50,
           "name": "MAXILLA",
           "artists": [
             "YXMI"
@@ -586,43 +623,6 @@
           "uri": "spotify:track:5oCgwwJWYfo4L2RfYoV392",
           "url": "https://open.spotify.com/track/5oCgwwJWYfo4L2RfYoV392",
           "duration_ms": 82714
-        },
-        {
-          "rank": 48,
-          "name": "Money Twërk",
-          "artists": [
-            "Yeat"
-          ],
-          "album": "4L",
-          "image": "https://i.scdn.co/image/ab67616d0000b273c3b6e029c7313c6d0f9ccc4b",
-          "uri": "spotify:track:5swUIbecpzLt2yR8gTsx0b",
-          "url": "https://open.spotify.com/track/5swUIbecpzLt2yR8gTsx0b",
-          "duration_ms": 139311
-        },
-        {
-          "rank": 49,
-          "name": "Whuss the Deal",
-          "artists": [
-            "Shoreline Mafia"
-          ],
-          "album": "ShorelineDoThatShit",
-          "image": "https://i.scdn.co/image/ab67616d0000b273b31f6adf0da5659911b05c9b",
-          "uri": "spotify:track:64FxpKdU055iIaMDY441Qc",
-          "url": "https://open.spotify.com/track/64FxpKdU055iIaMDY441Qc",
-          "duration_ms": 195636
-        },
-        {
-          "rank": 50,
-          "name": "彩霞",
-          "artists": [
-            "Yasuharu Takanashi",
-            "YAIBA"
-          ],
-          "album": "NARUTO-ナルト- 疾風伝　オリジナル・サウンドトラック Ⅱ",
-          "image": "https://i.scdn.co/image/ab67616d0000b273f9f0edfe58bbb6e3c44e574f",
-          "uri": "spotify:track:6JCkLyhLxufrb10cem9WA6",
-          "url": "https://open.spotify.com/track/6JCkLyhLxufrb10cem9WA6",
-          "duration_ms": 134053
         }
       ],
       "artists": [
@@ -668,6 +668,14 @@
         },
         {
           "rank": 6,
+          "name": "Ken Carson",
+          "image": "https://i.scdn.co/image/ab6761610000e5eb35033cc5f61a8529cb15f1de",
+          "genres": [],
+          "uri": "spotify:artist:3gBZUcNeVumkeeJ19CY2sX",
+          "url": "https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX"
+        },
+        {
+          "rank": 7,
           "name": "Yeat",
           "image": "https://i.scdn.co/image/ab6761610000e5ebfc759f7938b4c65bfe41c4ff",
           "genres": [],
@@ -675,20 +683,12 @@
           "url": "https://open.spotify.com/artist/3qiHUAX7zY4Qnjx8TNUzVx"
         },
         {
-          "rank": 7,
+          "rank": 8,
           "name": "Yasuharu Takanashi",
           "image": "https://i.scdn.co/image/ab6761610000e5eba6c9c7099223a976f96e4613",
           "genres": [],
           "uri": "spotify:artist:64mecceQewFCKwCK6JBW0o",
           "url": "https://open.spotify.com/artist/64mecceQewFCKwCK6JBW0o"
-        },
-        {
-          "rank": 8,
-          "name": "Ken Carson",
-          "image": "https://i.scdn.co/image/ab6761610000e5eb35033cc5f61a8529cb15f1de",
-          "genres": [],
-          "uri": "spotify:artist:3gBZUcNeVumkeeJ19CY2sX",
-          "url": "https://open.spotify.com/artist/3gBZUcNeVumkeeJ19CY2sX"
         },
         {
           "rank": 9,
@@ -1269,18 +1269,6 @@
         },
         {
           "rank": 32,
-          "name": "Wokeup",
-          "artists": [
-            "Kankan"
-          ],
-          "album": "Wokeup",
-          "image": "https://i.scdn.co/image/ab67616d0000b273d90782720551abcee417a005",
-          "uri": "spotify:track:3jM9VzF2d1AMUyTD8sTmPu",
-          "url": "https://open.spotify.com/track/3jM9VzF2d1AMUyTD8sTmPu",
-          "duration_ms": 115347
-        },
-        {
-          "rank": 33,
           "name": "ss",
           "artists": [
             "Ken Carson"
@@ -1290,6 +1278,18 @@
           "uri": "spotify:track:26QJuQfM8PVAWkIm1JRyqq",
           "url": "https://open.spotify.com/track/26QJuQfM8PVAWkIm1JRyqq",
           "duration_ms": 184375
+        },
+        {
+          "rank": 33,
+          "name": "Wokeup",
+          "artists": [
+            "Kankan"
+          ],
+          "album": "Wokeup",
+          "image": "https://i.scdn.co/image/ab67616d0000b273d90782720551abcee417a005",
+          "uri": "spotify:track:3jM9VzF2d1AMUyTD8sTmPu",
+          "url": "https://open.spotify.com/track/3jM9VzF2d1AMUyTD8sTmPu",
+          "duration_ms": 115347
         },
         {
           "rank": 34,
@@ -1772,6 +1772,14 @@
         },
         {
           "rank": 34,
+          "name": "Robin Gan",
+          "image": "https://i.scdn.co/image/ab6761610000e5ebf09cf91f17f33c04bb384a41",
+          "genres": [],
+          "uri": "spotify:artist:7dsKwts1pqLagD1gyHNCjL",
+          "url": "https://open.spotify.com/artist/7dsKwts1pqLagD1gyHNCjL"
+        },
+        {
+          "rank": 35,
           "name": "MUSASHI PROJECT",
           "image": "https://i.scdn.co/image/ab67616d0000b2736d1c1a631e1b46ccc32eaee2",
           "genres": [],
@@ -1779,7 +1787,7 @@
           "url": "https://open.spotify.com/artist/1HNngbrg0LENVuq56iQo0m"
         },
         {
-          "rank": 35,
+          "rank": 36,
           "name": "Megadeth",
           "image": "https://i.scdn.co/image/ab6761610000e5ebd5233fdc8cad84de5b366f1b",
           "genres": [],
@@ -1787,7 +1795,7 @@
           "url": "https://open.spotify.com/artist/1Yox196W7bzVNZI7RBaPnf"
         },
         {
-          "rank": 36,
+          "rank": 37,
           "name": "Bon Jovi",
           "image": "https://i.scdn.co/image/ab6761610000e5eb52aade0d2ea19706074da4b9",
           "genres": [],
@@ -1795,7 +1803,7 @@
           "url": "https://open.spotify.com/artist/58lV9VcRSjABbAbfWS6skp"
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "Crowbar",
           "image": "https://i.scdn.co/image/ab6761610000e5eb7541a50126cf83b140f44d00",
           "genres": [],
@@ -1803,20 +1811,12 @@
           "url": "https://open.spotify.com/artist/3xtIpqzIOfQUxKce8BU4Ka"
         },
         {
-          "rank": 38,
+          "rank": 39,
           "name": "Dean Martin",
           "image": "https://i.scdn.co/image/ab6761610000e5eb6cd6243f252c50b89eee1bbc",
           "genres": [],
           "uri": "spotify:artist:49e4v89VmlDcFCMyDv9wQ9",
           "url": "https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9"
-        },
-        {
-          "rank": 39,
-          "name": "Robin Gan",
-          "image": "https://i.scdn.co/image/ab6761610000e5ebf09cf91f17f33c04bb384a41",
-          "genres": [],
-          "uri": "spotify:artist:7dsKwts1pqLagD1gyHNCjL",
-          "url": "https://open.spotify.com/artist/7dsKwts1pqLagD1gyHNCjL"
         },
         {
           "rank": 40,
