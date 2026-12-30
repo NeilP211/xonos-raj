@@ -1,134 +1,6 @@
 {
-  "updated_at": "2026-12-29T21:40:42.076Z",
+  "updated_at": "2026-12-30T04:31:18.054Z",
   "plays": [
-    {
-      "played_at": "2026-10-14T17:17:20.335Z",
-      "name": "Passionfruit",
-      "artists": [
-        "Drake"
-      ],
-      "album": "More Life",
-      "image": "https://i.scdn.co/image/ab67616d0000b2734f0fd9dad63977146e685700",
-      "uri": "spotify:track:5mCPDVBb16L4XQwDdbRUpz",
-      "duration_ms": 298940
-    },
-    {
-      "played_at": "2026-10-14T17:19:37.878Z",
-      "name": "Dark Thoughts",
-      "artists": [
-        "Lil Tecca"
-      ],
-      "album": "DOPAMINE",
-      "image": "https://i.scdn.co/image/ab67616d0000b27386c8cd0e15776fa1e18715ec",
-      "uri": "spotify:track:7lv4SU2ATVjQJp6Jia0x7N",
-      "duration_ms": 136991
-    },
-    {
-      "played_at": "2026-10-14T17:23:09.570Z",
-      "name": "Location",
-      "artists": [
-        "Playboi Carti"
-      ],
-      "album": "Playboi Carti",
-      "image": "https://i.scdn.co/image/ab67616d0000b273e31a279d267f3b3d8912e6f1",
-      "uri": "spotify:track:3yk7PJnryiJ8mAPqsrujzf",
-      "duration_ms": 168783
-    },
-    {
-      "played_at": "2026-10-14T17:26:55.266Z",
-      "name": "Jimmy Cooks (feat. 21 Savage)",
-      "artists": [
-        "Drake",
-        "21 Savage"
-      ],
-      "album": "Honestly, Nevermind",
-      "image": "https://i.scdn.co/image/ab67616d0000b2738dc0d801766a5aa6a33cbe37",
-      "uri": "spotify:track:3F5CgOj3wFlRv51JsHbxhe",
-      "duration_ms": 218364
-    },
-    {
-      "played_at": "2026-10-14T17:34:15.581Z",
-      "name": "Catch Me Outside",
-      "artists": [
-        "Ski Mask The Slump God"
-      ],
-      "album": "You Will Regret (Reloaded)",
-      "image": "https://i.scdn.co/image/ab67616d0000b2737dcdeb2a001a06cbd0c6a6ae",
-      "uri": "spotify:track:1hVHF4piGsHg5MKwxG7XwR",
-      "duration_ms": 145760
-    },
-    {
-      "played_at": "2026-10-14T17:37:19.721Z",
-      "name": "Pressure (feat. OhGeesy & Fenix Flexin)",
-      "artists": [
-        "Shoreline Mafia",
-        "Fenix Flexin",
-        "OHGEESY"
-      ],
-      "album": "OTXmas",
-      "image": "https://i.scdn.co/image/ab67616d0000b273b71a41133179195e0d2a73f6",
-      "uri": "spotify:track:7oW5YZZVeesParmVY7gx6s",
-      "duration_ms": 164400
-    },
-    {
-      "played_at": "2026-10-14T17:40:45.965Z",
-      "name": "Gët Busy",
-      "artists": [
-        "Yeat"
-      ],
-      "album": "Up 2 Më",
-      "image": "https://i.scdn.co/image/ab67616d0000b273fb6da6fd52ffda0dba216b66",
-      "uri": "spotify:track:0SHO7NVnp3U5NFc9YWkPCR",
-      "duration_ms": 157779
-    },
-    {
-      "played_at": "2026-10-14T17:42:31.515Z",
-      "name": "I <3 My Choppa",
-      "artists": [
-        "Tay-K"
-      ],
-      "album": "#SantanaWorld (+)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273fbfeb7ded12a79fbd98f99e8",
-      "uri": "spotify:track:0Dk9lP1YnOqssHH0oCeq9u",
-      "duration_ms": 105000
-    },
-    {
-      "played_at": "2026-10-14T17:46:27.510Z",
-      "name": "wokeuplikethis*",
-      "artists": [
-        "Playboi Carti",
-        "Lil Uzi Vert"
-      ],
-      "album": "Playboi Carti",
-      "image": "https://i.scdn.co/image/ab67616d0000b273e31a279d267f3b3d8912e6f1",
-      "uri": "spotify:track:59J5nzL1KniFHnU120dQzt",
-      "duration_ms": 235535
-    },
-    {
-      "played_at": "2026-10-14T17:48:57.258Z",
-      "name": "Quickest Routes",
-      "artists": [
-        "Shoreline Mafia",
-        "Disco Lines",
-        "OHGEESY",
-        "Fenix Flexin"
-      ],
-      "album": "Disco Mafia Pack",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d8cf41977c96786bee8de4b3",
-      "uri": "spotify:track:0HNYsGGjrvPQsaXR6sFnVB",
-      "duration_ms": 134400
-    },
-    {
-      "played_at": "2026-10-14T17:50:53.112Z",
-      "name": "Wokeup",
-      "artists": [
-        "Kankan"
-      ],
-      "album": "Wokeup",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d90782720551abcee417a005",
-      "uri": "spotify:track:3jM9VzF2d1AMUyTD8sTmPu",
-      "duration_ms": 115347
-    },
     {
       "played_at": "2026-10-14T17:53:43.606Z",
       "name": "Armed And Dangerous",
@@ -22825,6 +22697,130 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273fb6da6fd52ffda0dba216b66",
       "uri": "spotify:track:0SHO7NVnp3U5NFc9YWkPCR",
       "duration_ms": 157779
+    },
+    {
+      "played_at": "2026-12-29T19:26:42.084Z",
+      "name": "HALLUCINATION - Slowed",
+      "artists": [
+        "HUSSVRX",
+        "$werve"
+      ],
+      "album": "HALLUCINATION",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a24d0e1b6785c60941e168ad",
+      "uri": "spotify:track:6MbFAv6WG6OuKq05hOHjWP",
+      "duration_ms": 143656
+    },
+    {
+      "played_at": "2026-12-29T22:24:41.004Z",
+      "name": "Holier Than Thou (Remastered)",
+      "artists": [
+        "Metallica"
+      ],
+      "album": "Metallica (Remastered)",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731f9edf15e43f4c2f4938b869",
+      "uri": "spotify:track:5VJ05rDJ2O4cECGNbWPi64",
+      "duration_ms": 227573
+    },
+    {
+      "played_at": "2026-12-29T22:28:16.207Z",
+      "name": "My Own Summer (Shove It)",
+      "artists": [
+        "Deftones"
+      ],
+      "album": "Around the Fur",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730b1129853982ea17845d4eb6",
+      "uri": "spotify:track:1158ckiB5S4cpsdYHDB9IF",
+      "duration_ms": 214760
+    },
+    {
+      "played_at": "2026-12-29T22:32:10.203Z",
+      "name": "I Hate Everything About You",
+      "artists": [
+        "Three Days Grace"
+      ],
+      "album": "Three Days Grace (Expanded Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273447bdb4eab501ce0a15811c0",
+      "uri": "spotify:track:6rUp7v3l8yC4TKxAAR5Bmx",
+      "duration_ms": 231480
+    },
+    {
+      "played_at": "2026-12-29T22:41:11.202Z",
+      "name": "HALLUCINATION - Slowed",
+      "artists": [
+        "HUSSVRX",
+        "$werve"
+      ],
+      "album": "HALLUCINATION",
+      "image": "https://i.scdn.co/image/ab67616d0000b273a24d0e1b6785c60941e168ad",
+      "uri": "spotify:track:6MbFAv6WG6OuKq05hOHjWP",
+      "duration_ms": 143656
+    },
+    {
+      "played_at": "2026-12-29T22:47:29.242Z",
+      "name": "Hardcore",
+      "artists": [
+        "Ken Carson"
+      ],
+      "album": "A Great Chaos",
+      "image": "https://i.scdn.co/image/ab67616d0000b273bc2fbaa359030887a9a60d7e",
+      "uri": "spotify:track:39xDX63yonTblgoHdTKLtI",
+      "duration_ms": 124567
+    },
+    {
+      "played_at": "2026-12-29T22:53:42.926Z",
+      "name": "Bluesette",
+      "artists": [
+        "Toots Thielemans"
+      ],
+      "album": "The Jazz Harmonica",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e3f0d7744b15a4587c388020",
+      "uri": "spotify:track:7E5pDQN3D93OxPak6Esnw7",
+      "duration_ms": 172386
+    },
+    {
+      "played_at": "2026-12-29T22:55:18.230Z",
+      "name": "scars",
+      "artists": [
+        "Novulent"
+      ],
+      "album": "VOL. 1",
+      "image": "https://i.scdn.co/image/ab67616d0000b273af056e4a79380f04e4fe00fc",
+      "uri": "spotify:track:7vzynTbEUXZgYni0XmOLBb",
+      "duration_ms": 95002
+    },
+    {
+      "played_at": "2026-12-29T23:08:47.405Z",
+      "name": "Black Beatles",
+      "artists": [
+        "Rae Sremmurd",
+        "Gucci Mane"
+      ],
+      "album": "SremmLife 2 (Deluxe)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273881fb62d913fe712fc2e1c95",
+      "uri": "spotify:track:6fujklziTHa8uoM5OQSfIo",
+      "duration_ms": 291893
+    },
+    {
+      "played_at": "2026-12-29T23:10:32.512Z",
+      "name": "Special",
+      "artists": [
+        "xaviersobased"
+      ],
+      "album": "Keep it goin xav",
+      "image": "https://i.scdn.co/image/ab67616d0000b273beb7e537258a5ad2acd19d30",
+      "uri": "spotify:track:0OmWHmUFbHC2xHNNsSHHKN",
+      "duration_ms": 104650
+    },
+    {
+      "played_at": "2026-12-29T23:11:57.037Z",
+      "name": "POP OUT",
+      "artists": [
+        "Playboi Carti"
+      ],
+      "album": "MUSIC",
+      "image": "https://i.scdn.co/image/ab67616d0000b2736b219c8d8462bfe254a20469",
+      "uri": "spotify:track:3j3SfV4hAcR4XjCvW393Gr",
+      "duration_ms": 161738
     }
   ]
 }
