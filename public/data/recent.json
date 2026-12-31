@@ -1,66 +1,6 @@
 {
-  "updated_at": "2026-12-30T20:59:29.055Z",
+  "updated_at": "2026-12-31T01:33:17.593Z",
   "plays": [
-    {
-      "played_at": "2026-10-14T18:24:16.370Z",
-      "name": "CORONA CHRONICLES (feat. Seiji Oda)",
-      "artists": [
-        "lil ricefield",
-        "seiji oda"
-      ],
-      "album": "Eat Rice Dummy",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d29ad369dad5e12a22185e12",
-      "uri": "spotify:track:0DIVTg7wb0732hhwOCq7N2",
-      "duration_ms": 106666
-    },
-    {
-      "played_at": "2026-10-14T21:19:29.766Z",
-      "name": "Bands (feat. OhGeesy, Fenix Flexin & Master Kato)",
-      "artists": [
-        "Shoreline Mafia",
-        "Rob Vicious",
-        "Fenix Flexin",
-        "Master Kato",
-        "OHGEESY"
-      ],
-      "album": "Bands (feat. Ohgeesy, Fenix Flexin & Master Kato)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d6bac8c3edf77fbb1d8bf13d",
-      "uri": "spotify:track:5SPFs9BVtMVJWFpkNcQDB8",
-      "duration_ms": 174335
-    },
-    {
-      "played_at": "2026-10-14T21:21:54.811Z",
-      "name": "Blonde",
-      "artists": [
-        "OsamaSon"
-      ],
-      "album": "Flex Musix",
-      "image": "https://i.scdn.co/image/ab67616d0000b273c1ce808155be3a39c3b1e4cd",
-      "uri": "spotify:track:4N7HxVSOdRKlPbSWzghIyN",
-      "duration_ms": 144601
-    },
-    {
-      "played_at": "2026-10-14T21:24:03.210Z",
-      "name": "Never Stop",
-      "artists": [
-        "ian"
-      ],
-      "album": "Valedictorian [Deluxe]",
-      "image": "https://i.scdn.co/image/ab67616d0000b273a3d9d6750279f6b9b9c9ead9",
-      "uri": "spotify:track:26RFoBzKs36gTlbJCmtsFa",
-      "duration_ms": 127872
-    },
-    {
-      "played_at": "2026-10-14T21:26:40.178Z",
-      "name": "3.5",
-      "artists": [
-        "ian"
-      ],
-      "album": "Goodbye Horses",
-      "image": "https://i.scdn.co/image/ab67616d0000b273c213d06355de005be245b29c",
-      "uri": "spotify:track:6YvCWIlMBJgQEm6i0POVbZ",
-      "duration_ms": 156444
-    },
     {
       "played_at": "2026-10-14T21:28:46.803Z",
       "name": "Drip or Drown",
@@ -22820,6 +22760,61 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2734c2c637dc7e4daeea8874dfe",
       "uri": "spotify:track:18QWiiCbP3Y5s4Xn4OB74O",
       "duration_ms": 127477
+    },
+    {
+      "played_at": "2026-12-30T21:03:53.293Z",
+      "name": "Gonna Be",
+      "artists": [
+        "Daniel Wolf"
+      ],
+      "album": "Gonna Be",
+      "image": "https://i.scdn.co/image/ab67616d0000b27381da6d2284aa777ba97b1d7b",
+      "uri": "spotify:track:3zQnZ82zxF5dFSfRDkO5d7",
+      "duration_ms": 213750
+    },
+    {
+      "played_at": "2026-12-30T22:52:27.828Z",
+      "name": "NUEVAYoL",
+      "artists": [
+        "Bad Bunny"
+      ],
+      "album": "DeBÍ TiRAR MáS FOToS",
+      "image": "https://i.scdn.co/image/ab67616d0000b273bbd45c8d36e0e045ef640411",
+      "uri": "spotify:track:5TFD2bmFKGhoCRbX61nXY5",
+      "duration_ms": 183685
+    },
+    {
+      "played_at": "2026-12-30T23:08:01.986Z",
+      "name": "Cowboys from Hell",
+      "artists": [
+        "Pantera"
+      ],
+      "album": "Cowboys from Hell",
+      "image": "https://i.scdn.co/image/ab67616d0000b2730ce52f4ba340a1e459e6a978",
+      "uri": "spotify:track:2SgbR6ttzoNlCRGQOKjrop",
+      "duration_ms": 243533
+    },
+    {
+      "played_at": "2026-12-30T23:15:52.564Z",
+      "name": "Holy Wars...The Punishment Due - 2004 Remix",
+      "artists": [
+        "Megadeth"
+      ],
+      "album": "Rust In Peace (2004 Remix / Expanded Edition)",
+      "image": "https://i.scdn.co/image/ab67616d0000b273be9fa5a89479b6af481938a0",
+      "uri": "spotify:track:5LyRtsQLhcXmy50VXhQXXS",
+      "duration_ms": 392600
+    },
+    {
+      "played_at": "2026-12-30T23:23:12.733Z",
+      "name": "Coffin",
+      "artists": [
+        "Lil Yachty"
+      ],
+      "album": "Lil Boat 3.5",
+      "image": "https://i.scdn.co/image/ab67616d0000b273789e7bbd2cc0ae4085b4d59f",
+      "uri": "spotify:track:5vDNippoMr52KpXBO9b9KQ",
+      "duration_ms": 89535
     }
   ]
 }
