@@ -1,19 +1,6 @@
 {
-  "updated_at": "2026-12-31T10:01:36.447Z",
+  "updated_at": "2026-12-31T19:21:44.775Z",
   "plays": [
-    {
-      "played_at": "2026-10-15T13:03:12.538Z",
-      "name": "A New Kind Of Love - Demo",
-      "artists": [
-        "Frou Frou",
-        "Imogen Heap",
-        "Guy Sigsworth"
-      ],
-      "album": "A New Kind Of Love (Demo)",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d5f3de2d6bacdfe22f1f0d52",
-      "uri": "spotify:track:3fuyYaLhZ2RoP9eWpvfP1H",
-      "duration_ms": 259071
-    },
     {
       "played_at": "2026-10-15T13:06:55.388Z",
       "name": "Down Under",
@@ -22812,6 +22799,17 @@
       "image": "https://i.scdn.co/image/ab67616d0000b2731556d166d0ed059b34a00e1b",
       "uri": "spotify:track:39sDitIeCMrVX2QyXHY46t",
       "duration_ms": 217000
+    },
+    {
+      "played_at": "2026-12-31T18:16:51.906Z",
+      "name": "Bluesette",
+      "artists": [
+        "Toots Thielemans"
+      ],
+      "album": "The Jazz Harmonica",
+      "image": "https://i.scdn.co/image/ab67616d0000b273e3f0d7744b15a4587c388020",
+      "uri": "spotify:track:7E5pDQN3D93OxPak6Esnw7",
+      "duration_ms": 172386
     }
   ]
 }
