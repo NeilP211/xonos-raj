@@ -1,64 +1,6 @@
 {
-  "updated_at": "2026-12-31T01:33:17.593Z",
+  "updated_at": "2026-12-31T10:01:36.447Z",
   "plays": [
-    {
-      "played_at": "2026-10-14T21:28:46.803Z",
-      "name": "Drip or Drown",
-      "artists": [
-        "Gunna"
-      ],
-      "album": "Drip or Drown",
-      "image": "https://i.scdn.co/image/ab67616d0000b273340cf6dc6c0118e1458ce308",
-      "uri": "spotify:track:6ZthdsKjWtiCxnxbhs74vF",
-      "duration_ms": 126168
-    },
-    {
-      "played_at": "2026-10-14T21:33:49.452Z",
-      "name": "The Grinch",
-      "artists": [
-        "Trippie Redd"
-      ],
-      "album": "A Love Letter To You 4",
-      "image": "https://i.scdn.co/image/ab67616d0000b273338fabbb1729a74d655a6a85",
-      "uri": "spotify:track:2VKHWIONh47ntN7wyoSxEQ",
-      "duration_ms": 91288
-    },
-    {
-      "played_at": "2026-10-15T12:50:33.428Z",
-      "name": "Porsches In The Rain",
-      "artists": [
-        "YBN Nahmir",
-        "Almighty Jay"
-      ],
-      "album": "YBN: The Mixtape",
-      "image": "https://i.scdn.co/image/ab67616d0000b273097cc77bfb747599e241643f",
-      "uri": "spotify:track:0WMgVB4OEm5JEj08lBtBgf",
-      "duration_ms": 180389
-    },
-    {
-      "played_at": "2026-10-15T12:57:05.830Z",
-      "name": "Kung Fu Panda",
-      "artists": [
-        "Young Yayo",
-        "We$"
-      ],
-      "album": "Kung Fu Panda",
-      "image": "https://i.scdn.co/image/ab67616d0000b273089b07dd773eef337cbb1c8a",
-      "uri": "spotify:track:0FSC21k8ZDEFenJb1H8tHN",
-      "duration_ms": 111699
-    },
-    {
-      "played_at": "2026-10-15T12:58:52.998Z",
-      "name": "CORONA CHRONICLES (feat. Seiji Oda)",
-      "artists": [
-        "lil ricefield",
-        "seiji oda"
-      ],
-      "album": "Eat Rice Dummy",
-      "image": "https://i.scdn.co/image/ab67616d0000b273d29ad369dad5e12a22185e12",
-      "uri": "spotify:track:0DIVTg7wb0732hhwOCq7N2",
-      "duration_ms": 106666
-    },
     {
       "played_at": "2026-10-15T13:03:12.538Z",
       "name": "A New Kind Of Love - Demo",
@@ -22815,6 +22757,61 @@
       "image": "https://i.scdn.co/image/ab67616d0000b273789e7bbd2cc0ae4085b4d59f",
       "uri": "spotify:track:5vDNippoMr52KpXBO9b9KQ",
       "duration_ms": 89535
+    },
+    {
+      "played_at": "2026-12-30T23:23:15.270Z",
+      "name": "hakuna matata",
+      "artists": [
+        "Gunna"
+      ],
+      "album": "One of Wun",
+      "image": "https://i.scdn.co/image/ab67616d0000b2739a0cbe7c93bc691f48f356ed",
+      "uri": "spotify:track:32TTewBmtmhUmYxS1ajqaJ",
+      "duration_ms": 127853
+    },
+    {
+      "played_at": "2026-12-31T03:19:25.866Z",
+      "name": "Funny How Time Slips Away",
+      "artists": [
+        "Billy Walker"
+      ],
+      "album": "The Country Hits: 1954-1962",
+      "image": "https://i.scdn.co/image/ab67616d0000b27327e3a267b1d98d22b743e4a2",
+      "uri": "spotify:track:7cEuO0YVWxFNNsXiYPSW1M",
+      "duration_ms": 173240
+    },
+    {
+      "played_at": "2026-12-31T03:22:27.268Z",
+      "name": "I Don't Want To Set The World On Fire",
+      "artists": [
+        "The Ink Spots"
+      ],
+      "album": "The Anthology",
+      "image": "https://i.scdn.co/image/ab67616d0000b273383811a9b3081023c612fb7b",
+      "uri": "spotify:track:777zXDJpBufzttU4AJ2dGO",
+      "duration_ms": 181066
+    },
+    {
+      "played_at": "2026-12-31T03:24:46.330Z",
+      "name": "Coffee",
+      "artists": [
+        "beabadoobee"
+      ],
+      "album": "Coffee",
+      "image": "https://i.scdn.co/image/ab67616d0000b273ad2c1e1bcbc8d7415636691b",
+      "uri": "spotify:track:429NtPmr12aypzFH3FkN9l",
+      "duration_ms": 126824
+    },
+    {
+      "played_at": "2026-12-31T03:37:06.078Z",
+      "name": "Blue Hair",
+      "artists": [
+        "TV Girl"
+      ],
+      "album": "Death of a Party Girl",
+      "image": "https://i.scdn.co/image/ab67616d0000b2731556d166d0ed059b34a00e1b",
+      "uri": "spotify:track:39sDitIeCMrVX2QyXHY46t",
+      "duration_ms": 217000
     }
   ]
 }
